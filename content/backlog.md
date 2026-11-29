@@ -2,6 +2,18 @@
 
 Researched or half-researched topics waiting to be written. Newest first. Reels are links only (inspiration, never copied).
 
+## 2026-11-29
+
+### 成都 · 家乡必做（进行中）
+- 已写：第2集 揭晓“一百岁的鹤鸣”（1923年大邑龚姓商人在少城公园开茶社；盖碗茶三件；掺茶师傅高冲；反转：马识途在鹤鸣听来的龙门阵→《盗官记》→《让子弹飞》）。
+- 没用的线索：1940年转给熊绰云、茶座扩到500余个只有成都发布一个来源，正文没写；鹤鸣旧时客群（文士）、朱自清和叶圣陶常在鹤鸣见面、陈寅恪去鹤鸣喝茶、1984年鹤鸣里的生产资料市场，都只有成都发布（澎湃2023-08-22）一个来源，可以以后做彩蛋；营业时间“8点到10点”说法不清，没用。马识途在鹤鸣听故事这件事只找到成都发布一个来源，正文写了“根据成都官方的介绍”。
+- 下一集 第3集 深挖：成都有多少茶馆（王笛的数字，还要找第二个来源），茶馆是“公共客厅”。
+
+### 新的 刷一刷 选题
+- 中国人平均身高 → 已写（content/feed/pingjun-shengao.md）。🎬 https://www.instagram.com/pengpengxiaohui/reel/DgJ3nODglnF/ 。没用的线索：“山东人最高”只作为结尾问题，没找到可靠的分省数据，以后可以查。
+- 都江堰街头采访（🎬 https://www.instagram.com/joemi.in.chengdu/reel/DgTnfV9tj9y/ ，成都小朋友给外国游客讲都江堰）：百科 dujiangyan-gongcheng 已经用了“没有大坝”的角度；卡片可以换成“李冰为什么变成了神”或“宝瓶口火烧水浇”。
+- 本次 Instagram #家乡必去 标签搜索没有结果，以后试试别的标签。
+
 ## 2026-11-28
 
 ### 成都 · 家乡必做（新系列，进行中：content/series/chengdu）
@@ -110,3 +122,4 @@ Researched or half-researched topics waiting to be written. Newest first. Reels 
 - 2026-11-26 西贝预制菜 → content/feed/xibei-yuzhicai.md
 - 2026-11-27 太湖三白与禁捕 → content/feed/taihu-sanbai.md
 - 2026-11-28 小雪腊肉 → content/feed/larou-xiaoxue.md
+- 2026-11-29 中国人平均身高 → content/feed/pingjun-shengao.md

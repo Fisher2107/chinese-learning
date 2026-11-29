@@ -12,6 +12,7 @@ sources:
   - { title: "澎湃：在成都，有一群人靠给你掏耳朵生存（2018-10-24）", url: "https://www.thepaper.cn/newsDetail_forward_2556584" }
   - { title: "36氪：5年4万家店，采耳挠中服务业的爽点了吗？（2025-03-03）", url: "https://www.36kr.com/p/3188878013303170" }
   - { title: "澎湃：成都的茶馆有多少家（王笛）、鹤鸣开分店（2026-03-12）", url: "https://m.thepaper.cn/newsDetail_forward_32749915" }
+  - { title: "人民网（人民文摘）：《让子弹飞》改编自马识途《盗官记》（2011-03-01）", url: "https://paper.people.com.cn/rmwz/html/2011-03/01/content_795610.htm" }
 inspiration:
   - https://www.instagram.com/joemi.in.chengdu/reel/DgBk-mVts9v/
   - https://www.instagram.com/p/Dfv5PVhvO_w/
