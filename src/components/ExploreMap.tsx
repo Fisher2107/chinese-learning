@@ -16,6 +16,18 @@ export type MapSight = { id: string; name: string; x: number; y: number; person?
 /** sights show from this zoom on (all of China = 1) */
 const SIGHT_Z = 2.4
 
+/**
+ * How much the map draws, least to most: each step adds to the one before.
+ * 省份 just the provinces · 省会 + capitals · 城市 + every city · 地理 + rivers, lakes, mountains,
+ * seas and other countries · 全部 + the 百科 pins.
+ */
+export const MAP_LEVELS = ['省份', '省会', '城市', '地理', '全部'] as const
+export const FULL_LEVEL = MAP_LEVELS.length - 1
+const L_CAPITALS = 1
+const L_CITIES = 2
+const L_GEO = 3
+const L_SIGHTS = 4
+
 /** screen = map · k + (x, y) */
 interface View {
   k: number
@@ -64,8 +76,11 @@ export function ExploreMap({
   sights = [],
   onSight,
   layer,
+  level = FULL_LEVEL,
   api,
 }: {
+  /** how much to draw, an index into MAP_LEVELS (the selection always shows) */
+  level?: number
   /** open looking at this box instead of where the user left off */
   initialBox?: Box
   /** province id → name */
@@ -453,7 +468,10 @@ export function ExploreMap({
       return 2.7
     }
     const labelZ = (c: MapCity) => (c.rank === 1 ? 0 : c.rank === 2 ? 1.45 : c.rank === 3 ? 2.1 : stories.has(c.id) ? 2.5 : 3.2)
-    const dots = CITIES.filter((c) => z >= minZ(c) && onScreen(sx(c.x), sy(c.y)))
+    // 省份 draws no cities, 省会 only the capitals (rank 1–2); a picked city shows either way
+    const shown = (c: MapCity) =>
+      level >= L_CITIES || (level >= L_CAPITALS && c.rank <= 2) || (selected?.kind === 'city' && selected.id === c.id)
+    const dots = CITIES.filter((c) => shown(c) && z >= minZ(c) && onScreen(sx(c.x), sy(c.y)))
     const selCity = selected?.kind === 'city' ? dots.find((c) => c.id === selected.id) : undefined
 
     type Label = { key: string; x: number; y: number; text: string; size: number; anchor: Anchor; cls: string; color?: string }
@@ -532,7 +550,8 @@ export function ExploreMap({
     const selProvince = selected?.kind === 'province' ? PROVINCE_CENTRE.get(selected.id) : undefined
     if (selProvince) provinceLabel(selProvince, true)
     for (const c of dots.filter((c) => c.rank === 1)) if (c !== selCity) cityLabel(c)
-    if (z < 2.9 && z >= 0.6 && !layer)
+    // zoomed in, province names make way for cities; with no cities to show they stay
+    if ((z < 2.9 || level < L_CITIES) && z >= 0.6 && !layer)
       for (const p of MAP.provinces)
         if (p !== selProvince && (!p.small || z >= 1.6)) provinceLabel(p)
     if (z < 0.6 && fits(textBox(sx(W * 0.55), sy(H * 0.55), '中国', 20, 'middle', 0.2)))
@@ -543,7 +562,7 @@ export function ExploreMap({
     // 百科 pins: once zoomed in, after cities, before the background geography
     const pins: (MapSight & { px: number; py: number })[] = []
     const sightHits: CityHit[] = []
-    if (z >= SIGHT_Z && onSight)
+    if (z >= SIGHT_Z && onSight && level >= L_SIGHTS)
       for (const p of sights) {
         const px = sx(p.x)
         const py = sy(p.y)
@@ -560,8 +579,9 @@ export function ExploreMap({
         }
       }
 
+    const geo = level >= L_GEO
     for (const l of DETAIL.labels)
-      if (l.kind === 'sea' && z >= 0.6 && onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), l.zh, 13, 'middle', 0.4)))
+      if (geo && l.kind === 'sea' && z >= 0.6 && onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), l.zh, 13, 'middle', 0.4)))
         labels.push({ key: `l-${l.zh}`, x: sx(l.x), y: sy(l.y), text: l.zh, size: 13, anchor: 'middle', cls: 'map-sea' })
     // countries: China's neighbours always, the rest of the world as there's room (big ones first)
     const selCountry = selected?.kind === 'country' ? DETAIL.neighbours.find((n) => n.id === selected.id) : undefined
@@ -570,7 +590,7 @@ export function ExploreMap({
     if (z < 6)
       for (const n of countries) {
         const active = n === selCountry
-        if (!active && z < countryZ(n.rank)) continue
+        if (!active && (!geo || z < countryZ(n.rank))) continue
         const size = active ? 17 : 12
         const box = textBox(sx(n.x), sy(n.y), n.zh, size, 'middle', 0.15)
         if (onScreen(sx(n.x), sy(n.y)) && fits(box)) {
@@ -583,26 +603,28 @@ export function ExploreMap({
         if (onScreen(sx(r.x), sy(r.y)) && fits(textBox(sx(r.x), sy(r.y) - 6, r.name, 12, 'middle')))
           labels.push({ key: `route-${r.name}`, x: sx(r.x), y: sy(r.y) - 6, text: r.name, size: 12, anchor: 'middle', cls: 'map-route' })
     // water and land last: they give way to cities
-    for (const r of DETAIL.rivers)
-      if (z >= r.lz && onScreen(sx(r.x), sy(r.y)) && fits(textBox(sx(r.x), sy(r.y) - 4, r.zh, 11, 'middle')))
-        labels.push({ key: `r-${r.zh}`, x: sx(r.x), y: sy(r.y) - 4, text: r.zh, size: 11, anchor: 'middle', cls: 'map-water' })
-    if (z >= 1.8)
-      for (const l of DETAIL.lakes.labels)
-        if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y) + 14, l.zh, 11, 'middle')))
-          labels.push({ key: `k-${l.zh}`, x: sx(l.x), y: sy(l.y) + 14, text: l.zh, size: 11, anchor: 'middle', cls: 'map-water' })
-    for (const l of DETAIL.labels) {
-      if (l.kind === 'sea') continue
-      if (l.kind === 'peak' && z < 2.4) continue
-      if (l.kind === 'shan' && z < 1.15) continue
-      if (l.kind === 'land' && z < 0.7) continue
-      const text = l.kind === 'peak' ? `▲${l.zh}` : l.zh
-      const size = l.kind === 'land' ? 12 : 11
-      if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), text, size, 'middle', l.kind === 'land' ? 0.3 : 0)))
-        labels.push({ key: `g-${l.zh}`, x: sx(l.x), y: sy(l.y), text, size, anchor: 'middle', cls: l.kind === 'land' ? 'map-land' : 'map-shan' })
+    if (geo) {
+      for (const r of DETAIL.rivers)
+        if (z >= r.lz && onScreen(sx(r.x), sy(r.y)) && fits(textBox(sx(r.x), sy(r.y) - 4, r.zh, 11, 'middle')))
+          labels.push({ key: `r-${r.zh}`, x: sx(r.x), y: sy(r.y) - 4, text: r.zh, size: 11, anchor: 'middle', cls: 'map-water' })
+      if (z >= 1.8)
+        for (const l of DETAIL.lakes.labels)
+          if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y) + 14, l.zh, 11, 'middle')))
+            labels.push({ key: `k-${l.zh}`, x: sx(l.x), y: sy(l.y) + 14, text: l.zh, size: 11, anchor: 'middle', cls: 'map-water' })
+      for (const l of DETAIL.labels) {
+        if (l.kind === 'sea') continue
+        if (l.kind === 'peak' && z < 2.4) continue
+        if (l.kind === 'shan' && z < 1.15) continue
+        if (l.kind === 'land' && z < 0.7) continue
+        const text = l.kind === 'peak' ? `▲${l.zh}` : l.zh
+        const size = l.kind === 'land' ? 12 : 11
+        if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), text, size, 'middle', l.kind === 'land' ? 0.3 : 0)))
+          labels.push({ key: `g-${l.zh}`, x: sx(l.x), y: sy(l.y), text, size, anchor: 'middle', cls: l.kind === 'land' ? 'map-land' : 'map-shan' })
+      }
     }
     return { z, dots, pins, labels, hits: { labels: labelHits, cities: cityHits, sights: sightHits } }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, learnt, stories, names, areas, sights, onSight, layer])
+  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, learnt, stories, names, areas, sights, onSight, layer, level])
 
   useLayoutEffect(() => {
     if (layout) hits.current = layout.hits
@@ -647,8 +669,8 @@ export function ExploreMap({
                 vectorEffect="non-scaling-stroke"
               />
             ))}
-            <path d={DETAIL.lakes.d} className="map-lake" />
-            {DETAIL.rivers.map((r) =>
+            {level >= L_GEO && <path d={DETAIL.lakes.d} className="map-lake" />}
+            {level >= L_GEO && DETAIL.rivers.map((r) =>
               isCanal(r.zh) ? (
                 <path key={r.zh} d={r.d} fill="none" className="map-canal" strokeWidth={riverW(false) + 0.4} strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
               ) : (
