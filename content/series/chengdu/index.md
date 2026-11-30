@@ -13,6 +13,9 @@ sources:
   - { title: "36氪：5年4万家店，采耳挠中服务业的爽点了吗？（2025-03-03）", url: "https://www.36kr.com/p/3188878013303170" }
   - { title: "澎湃：成都的茶馆有多少家（王笛）、鹤鸣开分店（2026-03-12）", url: "https://m.thepaper.cn/newsDetail_forward_32749915" }
   - { title: "人民网（人民文摘）：《让子弹飞》改编自马识途《盗官记》（2011-03-01）", url: "https://paper.people.com.cn/rmwz/html/2011-03/01/content_795610.htm" }
+  - { title: "爱思想（王笛讲座）：成都茶馆的数量、吃讲茶、休谈国事（2005）", url: "https://www.aisixiang.com/data/13784.html" }
+  - { title: "川观新闻：王笛谈成都茶馆，改革开放后三四千家、2019年宣传片说近万家（2026-01-22）", url: "https://cbgc.scol.com.cn/news/7206344" }
+  - { title: "中国知网（期刊摘要）：“支那”语源研究综述，认为成都说最合理（2012年第4期）", url: "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/918e86b29bc2a054cdf54226c486823c" }
 inspiration:
   - https://www.instagram.com/joemi.in.chengdu/reel/DgBk-mVts9v/
   - https://www.instagram.com/p/Dfv5PVhvO_w/
