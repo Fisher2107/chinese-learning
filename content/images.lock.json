@@ -3146,6 +3146,28 @@
   "w": 640,
   "h": 426
  },
+ "wiki/benbangcai": {
+  "spec": "File:Food 老吉士, 上海菜, 滬菜, 本幫菜, 上海, 中華人民共和國, 中國, Shanghai, People's Republic of China, PRC, China (30166079710).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Food 老吉士, 上海菜, 滬菜, 本幫菜, 上海, 中華人民共和國, 中國, Shanghai, People's Republic of China, PRC, China (30166079710).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_%E8%80%81%E5%90%89%E5%A3%AB,_%E4%B8%8A%E6%B5%B7%E8%8F%9C,_%E6%BB%AC%E8%8F%9C,_%E6%9C%AC%E5%B9%AB%E8%8F%9C,_%E4%B8%8A%E6%B5%B7,_%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B,_%E4%B8%AD%E5%9C%8B,_Shanghai,_People%27s_Republic_of_China,_PRC,_China_(30166079710).jpg",
+  "artist": "bryan... from Taipei, Taiwan",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 640
+ },
+ "wiki/benbangcai/1": {
+  "spec": "File:Red braised pork (20141106191221).JPG",
+  "label": "",
+  "desc": "",
+  "file": "Red braised pork (20141106191221).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_braised_pork_(20141106191221).JPG",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 478
+ },
  "wiki/biangbiangmian": {
   "spec": "File:Biangbiang noodles.jpg",
   "label": "",
@@ -3387,6 +3409,40 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/chunshenjun": {
+  "spec": "File:2023-08-22 湖州黄歇像 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "2023-08-22 湖州黄歇像 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-08-22_%E6%B9%96%E5%B7%9E%E9%BB%84%E6%AD%87%E5%83%8F_01.jpg",
+  "artist": "源義信",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/chunshenjun/1": {
+  "spec": "File:Chu Lacquer Wares (10162864483).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chu Lacquer Wares (10162864483).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chu_Lacquer_Wares_(10162864483).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/chunshenjun/2": {
+  "spec": "申报",
+  "qid": "Q919710",
+  "label": "申报",
+  "desc": "曾經營77年的上海報紙",
+  "file": "申报创刊号.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%94%B3%E6%8A%A5%E5%88%9B%E5%88%8A%E5%8F%B7.jpg",
+  "artist": "申报",
+  "license": "Public domain",
+  "w": 640,
+  "h": 946
  },
  "wiki/citonggang": {
   "spec": "File:Quanzhou Qingjing Si 20120229-03.jpg",
@@ -3782,6 +3838,40 @@
   "w": 640,
   "h": 460
  },
+ "wiki/duyuesheng": {
+  "spec": "杜月笙",
+  "qid": "Q699442",
+  "label": "杜月笙",
+  "desc": "上海青幫頭目",
+  "file": "Du Yuesheng2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Du_Yuesheng2.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 453
+ },
+ "wiki/duyuesheng/1": {
+  "spec": "File:Shiliupu, Shanghai.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shiliupu, Shanghai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shiliupu,_Shanghai.jpg",
+  "artist": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/duyuesheng/2": {
+  "spec": "File:Gaoqiao Zhidetang.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Gaoqiao Zhidetang.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaoqiao_Zhidetang.JPG",
+  "artist": "Fayhoo",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
+ },
  "wiki/emeishan": {
   "spec": "峨眉山",
   "qid": "Q134927",
@@ -4157,6 +4247,28 @@
   "w": 640,
   "h": 427
  },
+ "wiki/haipai": {
+  "spec": "File:Wu Changshuo - Red plum blossoms and rock - Google Art Project.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wu Changshuo - Red plum blossoms and rock - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wu_Changshuo_-_Red_plum_blossoms_and_rock_-_Google_Art_Project.jpg",
+  "artist": "Wu Chang-shuo",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1680
+ },
+ "wiki/haipai/1": {
+  "spec": "File:Wu Changshuo - Chrysanthemums - 2002.142.2 - Yale University Art Gallery.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wu Changshuo - Chrysanthemums - 2002.142.2 - Yale University Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wu_Changshuo_-_Chrysanthemums_-_2002.142.2_-_Yale_University_Art_Gallery.jpg",
+  "artist": "Wu Chang-shuo",
+  "license": "Public domain",
+  "w": 330,
+  "h": 1421
+ },
  "wiki/hani-titian": {
   "spec": "File:Yuanyang Hani Rice Terraces at Sunrise.jpg",
   "label": "",
@@ -4410,6 +4522,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/huangdaopo": {
+  "spec": "File:Huangdaopo Memorial.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Huangdaopo Memorial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huangdaopo_Memorial.jpg",
+  "artist": "Tigerzeng",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/huangdaopo/1": {
+  "spec": "File:Traditional weaveing of the Li Ethnic Group.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Traditional weaveing of the Li Ethnic Group.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_weaveing_of_the_Li_Ethnic_Group.jpg",
+  "artist": "Zhou Guanhuai",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 651
+ },
+ "wiki/huangdaopo/2": {
+  "spec": "File:黃道婆墓.jpg",
+  "label": "",
+  "desc": "",
+  "file": "黃道婆墓.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E9%81%93%E5%A9%86%E5%A2%93.jpg",
+  "artist": "Michele",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 428
+ },
  "wiki/huangfeihong": {
   "spec": "File:Wong Fei-hung Memorial Hall.jpg",
   "label": "",
@@ -4467,6 +4612,18 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 395
+ },
+ "wiki/huangpujiang": {
+  "spec": "黄浦江",
+  "qid": "Q99785",
+  "label": "黄浦江",
+  "desc": "上海境內的最大河流",
+  "file": "Shanghai the bund from Jin Mao.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Shanghai_the_bund_from_Jin_Mao.JPG",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 426
  },
  "wiki/huaqingchi": {
   "spec": "华清池",
@@ -5002,6 +5159,40 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 424
+ },
+ "wiki/jingkang-zhibian": {
+  "spec": "File:瑞鹤图（亮版）.jpg",
+  "label": "",
+  "desc": "",
+  "file": "瑞鹤图（亮版）.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E9%B9%A4%E5%9B%BE%EF%BC%88%E4%BA%AE%E7%89%88%EF%BC%89.jpg",
+  "artist": "Emperor Huizong of Song",
+  "license": "Public domain",
+  "w": 640,
+  "h": 437
+ },
+ "wiki/jingkang-zhibian/1": {
+  "spec": "宋徽宗",
+  "qid": "Q7486",
+  "label": "宋徽宗",
+  "desc": "宋朝第8位皇帝",
+  "file": "HuizongHui.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HuizongHui.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1100
+ },
+ "wiki/jingkang-zhibian/2": {
+  "spec": "File:20140419 Kaifeng City Wall.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20140419 Kaifeng City Wall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20140419_Kaifeng_City_Wall.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/jingzhun-fupin": {
   "spec": "File:Mountains at Dehang - panoramio.jpg",
@@ -5899,6 +6090,30 @@
   "w": 640,
   "h": 838
  },
+ "wiki/lujiazui": {
+  "spec": "陆家嘴",
+  "qid": "Q1074628",
+  "label": "陆家嘴",
+  "desc": "地名",
+  "file": "Pudong Shanghai November 2017 panorama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 320
+ },
+ "wiki/lujiazui/1": {
+  "spec": "东方明珠电视塔",
+  "qid": "Q223207",
+  "label": "东方明珠电视塔",
+  "desc": "位於上海陸家嘴的廣播電視塔",
+  "file": "Oriental Pearl Tower 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_2012.jpg",
+  "artist": "Dottie Day",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 960
+ },
  "wiki/luoyang-mudan": {
   "spec": "File:Wangcheng park during the Peony festival.jpg",
   "label": "",
@@ -6070,6 +6285,30 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/maodun": {
+  "spec": "茅盾",
+  "qid": "Q358494",
+  "label": "茅盾",
+  "desc": "中國作家（1896－1981）",
+  "file": "茅盾沈雁冰.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8C%85%E7%9B%BE%E6%B2%88%E9%9B%81%E5%86%B0.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 701
+ },
+ "wiki/maodun/1": {
+  "spec": "商务印书馆",
+  "qid": "Q5152520",
+  "label": "商务印书馆",
+  "desc": "位於中國北京的出版社",
+  "file": "The Commercial Press headquarters (20240417153837).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Commercial_Press_headquarters_(20240417153837).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/maoyisheng": {
   "spec": "Q6753608",
@@ -6851,6 +7090,42 @@
   "w": 224,
   "h": 235
  },
+ "wiki/qiujin": {
+  "spec": "秋瑾",
+  "qid": "Q465324",
+  "label": "秋瑾",
+  "desc": "清末革命家 (1875-1907)",
+  "file": "Qiu jin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qiu_jin.jpg",
+  "artist": "Unknown, photographed in Qing Dynasty china",
+  "license": "Public domain",
+  "w": 330,
+  "h": 471
+ },
+ "wiki/qiujin/1": {
+  "spec": "秋瑾",
+  "qid": "Q465324",
+  "label": "秋瑾",
+  "desc": "清末革命家 (1875-1907)",
+  "file": "Qiu jin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qiu_jin.jpg",
+  "artist": "Unknown, photographed in Qing Dynasty china",
+  "license": "Public domain",
+  "w": 500,
+  "h": 714
+ },
+ "wiki/qiujin/2": {
+  "spec": "秋瑾墓",
+  "qid": "Q17163569",
+  "label": "秋瑾墓",
+  "desc": "",
+  "file": "Hangzhou Qiu Jin Mu 20120520-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hangzhou_Qiu_Jin_Mu_20120520-02.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/quanzhou-kaiyuansi": {
   "spec": "File:Zhenguo Pagoda of Kaiyuan Temple (Quanzhou) 20170727.jpg",
   "label": "",
@@ -6990,6 +7265,39 @@
   "w": 213,
   "h": 300
  },
+ "wiki/shanghai-zujie": {
+  "spec": "File:Nanking Road, Shanghai, c. 1930s.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nanking Road, Shanghai, c. 1930s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanking_Road,_Shanghai,_c._1930s.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 412
+ },
+ "wiki/shanghai-zujie/1": {
+  "spec": "File:Shanghai. The Bund, circa 1935.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shanghai. The Bund, circa 1935.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shanghai._The_Bund,_circa_1935.jpg",
+  "artist": "Anonymous, circa 1935",
+  "license": "Public domain",
+  "w": 500,
+  "h": 821
+ },
+ "wiki/shanghai-zujie/2": {
+  "spec": "File:May Thirtieth Movement Monument, Shanghai (2015) - 1.JPG",
+  "label": "",
+  "desc": "",
+  "file": "May Thirtieth Movement Monument, Shanghai (2015) - 1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:May_Thirtieth_Movement_Monument,_Shanghai_(2015)_-_1.JPG",
+  "artist": "Another Believer",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/shangshan-xiaxiang": {
   "spec": "File:1964-12 1964年 在北大荒的北京的知识青年纪德贵、李红旗、王宝林、张有.jpg",
   "label": "",
@@ -7056,6 +7364,63 @@
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 956
+ },
+ "wiki/shengjianbao": {
+  "spec": "File:Shengjian Mantou on a Pan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shengjian Mantou on a Pan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shengjian_Mantou_on_a_Pan.jpg",
+  "artist": "Luca Mascaro",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/shengjianbao/1": {
+  "spec": "File:Shengjian mantou shop by ToastyKen in Shanghai.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shengjian mantou shop by ToastyKen in Shanghai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shengjian_mantou_shop_by_ToastyKen_in_Shanghai.jpg",
+  "artist": "ToastyKen from Sheng jian bao shop in Shanghai",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/shikumen": {
+  "spec": "石库门",
+  "qid": "Q2582036",
+  "label": "石库门",
+  "desc": "建筑风格",
+  "file": "Site of the First National Congress of the Communist Party of China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Site_of_the_First_National_Congress_of_the_Communist_Party_of_China.jpg",
+  "artist": "https://www.flickr.com/photos/verkhovensky/",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 469
+ },
+ "wiki/shikumen/1": {
+  "spec": "File:Tingzijian, Shikumen Open House Museum 1.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Tingzijian, Shikumen Open House Museum 1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tingzijian,_Shikumen_Open_House_Museum_1.JPG",
+  "artist": "BrokenSphere",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/shikumen/2": {
+  "spec": "新天地",
+  "qid": "Q1326515",
+  "label": "新天地",
+  "desc": "上海商圈",
+  "file": "Xintiandi6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xintiandi6.jpg",
+  "artist": "azureisle",
+  "license": "CC BY 2.0",
+  "w": 330,
+  "h": 220
  },
  "wiki/shilin": {
   "spec": "File:Shilin Yunnan China Shilin-Stone-Forest-01.jpg",
@@ -7202,6 +7567,42 @@
   "page": "https://commons.wikimedia.org/wiki/File:20250601_Yingtian_Shuyuan.jpg",
   "artist": "Yumeto",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/songqingling": {
+  "spec": "宋庆龄",
+  "qid": "Q17132",
+  "label": "宋庆龄",
+  "desc": "孫中山夫人，中華人民共和國名譽主席 (1893–1981)",
+  "file": "Soong Ching-ling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 382
+ },
+ "wiki/songqingling/1": {
+  "spec": "宋氏三姐妹",
+  "qid": "Q714663",
+  "label": "宋氏三姐妹",
+  "desc": "",
+  "file": "Soong sisters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soong_sisters.jpg",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "w": 294,
+  "h": 352
+ },
+ "wiki/songqingling/2": {
+  "spec": "上海宋庆龄故居",
+  "qid": "Q4165412",
+  "label": "上海宋庆龄故居",
+  "desc": "",
+  "file": "Soong Ching-ling house.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling_house.jpg",
+  "artist": "Jun from Taiwan",
+  "license": "CC BY 2.0",
   "w": 640,
   "h": 480
  },
@@ -7448,6 +7849,29 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 853
+ },
+ "wiki/waitan": {
+  "spec": "外滩",
+  "qid": "Q125474",
+  "label": "外滩",
+  "desc": "上海地名",
+  "file": "Promenade du Bund.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Promenade_du_Bund.jpg",
+  "artist": "Georgio",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
+ },
+ "wiki/waitan/1": {
+  "spec": "File:2015 Shanghai Bund- Customs House, 1927 (center).jpg",
+  "label": "",
+  "desc": "",
+  "file": "2015 Shanghai Bund- Customs House, 1927 (center).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_Shanghai_Bund-_Customs_House,_1927_(center).jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
  },
  "wiki/wanganshi": {
   "spec": "File:Wang Anshi.jpg",
@@ -7932,6 +8356,29 @@
   "w": 640,
   "h": 358
  },
+ "wiki/xiaolongbao": {
+  "spec": "小笼包",
+  "qid": "Q702662",
+  "label": "小笼包",
+  "desc": "江南名小吃",
+  "file": "Xiao Long Bao by Junhao!.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiao_Long_Bao_by_Junhao!.jpg",
+  "artist": "Junhao!",
+  "license": "CC BY 2.0",
+  "w": 250,
+  "h": 187
+ },
+ "wiki/xiaolongbao/1": {
+  "spec": "File:Xiaolongbao-01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xiaolongbao-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiaolongbao-01.jpg",
+  "artist": "Traveler100",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 349
+ },
  "wiki/xihu": {
   "spec": "西湖",
   "qid": "Q502371",
@@ -8201,6 +8648,65 @@
   "license": "Public domain",
   "w": 640,
   "h": 1432
+ },
+ "wiki/xuguangqi": {
+  "spec": "徐光启",
+  "qid": "Q420427",
+  "label": "徐光启",
+  "desc": "明末思想家、学者、翻译家、大臣、天主教教友领袖（1562～1633）",
+  "file": "徐光啟.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E5%85%89%E5%95%9F.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1231
+ },
+ "wiki/xuguangqi/1": {
+  "spec": "利玛窦",
+  "qid": "Q233340",
+  "label": "利玛窦",
+  "desc": "意大利耶穌會傳教士",
+  "file": "利玛窦像，游文辉绘.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg",
+  "artist": "Chinese brother Emmanuel Pereira (born Yu Wen-hui 游文辉)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 824
+ },
+ "wiki/xuguangqi/2": {
+  "spec": "徐光启墓",
+  "qid": "Q19825547",
+  "label": "徐光启墓",
+  "desc": "",
+  "file": "Tomb of Xu Guangqi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Xu_Guangqi.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xujiahui": {
+  "spec": "徐家汇天主堂",
+  "qid": "Q49633",
+  "label": "徐家汇天主堂",
+  "desc": "",
+  "file": "St. Ignatius Cathedral, Shanghai 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:St._Ignatius_Cathedral,_Shanghai_2.jpg",
+  "artist": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xujiahui/1": {
+  "spec": "File:Xujiahui Library 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xujiahui Library 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xujiahui_Library_1.jpg",
+  "artist": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/xuxiake": {
   "spec": "File:Xu Xiake.png",
@@ -8668,6 +9174,40 @@
   "w": 640,
   "h": 423
  },
+ "wiki/yuyuan": {
+  "spec": "豫园",
+  "qid": "Q1328025",
+  "label": "豫园",
+  "desc": "上海的古典园林",
+  "file": "2024-Apr Shanghai Yu Yuan Garden 豫园 - img 20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_Yu_Yuan_Garden_%E8%B1%AB%E5%9B%AD_-_img_20.jpg",
+  "artist": "Chainwit.",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yuyuan/1": {
+  "spec": "File:上海豫园玉玲珑-1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "上海豫园玉玲珑-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E8%B1%AB%E5%9B%AD%E7%8E%89%E7%8E%B2%E7%8F%91-1.jpg",
+  "artist": "Gisling",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/yuyuan/2": {
+  "spec": "File:上海城隍庙， Shanghai Yu Garden - panoramio (1).jpg",
+  "label": "",
+  "desc": "",
+  "file": "上海城隍庙， Shanghai Yu Garden - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BA%99%EF%BC%8C_Shanghai_Yu_Garden_-_panoramio_(1).jpg",
+  "artist": "Aaron Zhu",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 382
+ },
  "wiki/zaocha": {
   "spec": "File:Three dim sum in steamer basket.jpg",
   "label": "",
@@ -8737,6 +9277,41 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 853
+ },
+ "wiki/zhangailing": {
+  "spec": "张爱玲",
+  "qid": "Q197155",
+  "label": "张爱玲",
+  "desc": "散文家、小說家、劇本作家及劇本評論家",
+  "file": "1944年的张爱玲.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1944%E5%B9%B4%E7%9A%84%E5%BC%A0%E7%88%B1%E7%8E%B2.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/zhangailing/1": {
+  "spec": "File:Main Building HKU 20100926 03.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Main Building HKU 20100926 03.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Main_Building_HKU_20100926_03.JPG",
+  "artist": "Ka-Fai,So",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/zhangailing/2": {
+  "spec": "常德公寓",
+  "qid": "Q15921548",
+  "label": "常德公寓",
+  "desc": "",
+  "file": "Edingburgh House2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Edingburgh_House2.JPG",
+  "artist": "Livelikerw",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
  },
  "wiki/zhangheng": {
   "spec": "File:20251004 Tomb of Zhang Heng 05.jpg",
