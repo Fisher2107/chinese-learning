@@ -15,6 +15,7 @@ import {
   SealCheckIcon,
   SpeakerHighIcon,
   SquaresFourIcon,
+  StackIcon,
   XIcon,
 } from '@phosphor-icons/react'
 import { loadCities, loadEra, loadFeed, loadHistory, loadIndex, loadPlaces, loadRegions, loadWikiIndex, useLoad } from '../lib/content.ts'
@@ -25,7 +26,7 @@ import { markKey, setLearnt, useMarks } from '../lib/learn.ts'
 import { LIGHT, MAP_BY_ID, REGIONS, regionColor, usePlaceStats } from '../lib/places.ts'
 import { go } from '../lib/router.ts'
 import type { CitiesFile, Place, PlacesFile } from '../lib/types.ts'
-import { ExploreMap, WORLD_BOX, type Area, type MapApi, type MapSight, type Selection } from '../components/ExploreMap.tsx'
+import { ExploreMap, FULL_LEVEL, MAP_LEVELS, WORLD_BOX, type Area, type MapApi, type MapSight, type Selection } from '../components/ExploreMap.tsx'
 import { BlocksCard } from '../components/Regions.tsx'
 import { blockBox, blockCentre, blockColor, blocksOf } from '../lib/regions.ts'
 import { DETAIL } from '../lib/cities.ts'
@@ -41,6 +42,18 @@ const STEPS = ['读完介绍', '考一考盖章', '再读两篇', '存三个词'
 let remembered: Selection | undefined
 let rememberedBlocks: { on: boolean; id?: string } = { on: false }
 let rememberedHistory: { on: boolean; era?: string } = { on: false }
+
+/** How much the map shows (an index into MAP_LEVELS), remembered on this device. */
+const LEVEL_KEY = 'zgt-map-level'
+const LEVEL_HINTS = ['只看省、自治区和直辖市', '再加上省会', '再加上所有城市', '再加上河流、山脉、海和邻国', '再加上百科里的名胜和人物']
+let rememberedLevel = FULL_LEVEL
+try {
+  const raw = localStorage.getItem(LEVEL_KEY)
+  const n = Number(raw)
+  if (raw !== null && Number.isInteger(n) && n >= 0 && n <= FULL_LEVEL) rememberedLevel = n
+} catch {
+  // no storage: start with everything
+}
 
 /** 卷二 is written first: the map opens on 晚清 until you pick another era. */
 const FIRST_ERA = 'late-qing'
@@ -92,8 +105,29 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
   const [initialBox] = useState(() => (focus ? boxFor(focus) : undefined))
   const [searching, setSearching] = useState(false)
   const [cardH, setCardH] = useState(120)
+  const [level, setLevelState] = useState(rememberedLevel)
+  const [levelOpen, setLevelOpen] = useState(false)
+  const levelBox = useRef<HTMLDivElement>(null)
   const api = useRef<MapApi>(null)
   const card = useRef<HTMLDivElement>(null)
+
+  const setLevel = (n: number) => {
+    setLevelState((rememberedLevel = n))
+    try {
+      localStorage.setItem(LEVEL_KEY, String(n))
+    } catch {
+      // private mode: remembered until the app closes
+    }
+  }
+  // the slider folds away when you touch anything else
+  useEffect(() => {
+    if (!levelOpen) return
+    const away = (e: PointerEvent) => {
+      if (!levelBox.current?.contains(e.target as Node)) setLevelOpen(false)
+    }
+    document.addEventListener('pointerdown', away, true)
+    return () => document.removeEventListener('pointerdown', away, true)
+  }, [levelOpen])
 
   const setSel = (s?: Selection) => setSelState((remembered = s))
   const setBlocks = (b: { on: boolean; id?: string }) => {
@@ -204,6 +238,7 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
         sights={blocks.on || layer ? undefined : sights}
         onSight={(id) => go(`wiki/${id}`)}
         layer={layer}
+        level={level}
         api={api}
       />
 
@@ -225,13 +260,38 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
             <span className="text-sm font-black text-huang-dark">点亮 {lit}/34</span>
           </button>
         )}
-        <div className="mx-auto mt-2 flex max-w-xl gap-2">
+        <div className="relative mx-auto mt-2 flex max-w-xl gap-2">
           <ModeChip on={blocks.on} onClick={() => (blocks.on ? setBlocks({ on: false }) : setBlocks({ on: true, id: undefined }))}>
             <SquaresFourIcon size={17} weight="fill" /> 分区
           </ModeChip>
           <ModeChip on={hist.on} onClick={() => setHist({ ...hist, on: !hist.on })}>
             <ScrollIcon size={17} weight="fill" /> 历史
           </ModeChip>
+          {/* how much the map shows; the slider drops down under the row */}
+          <div ref={levelBox} className="ml-auto">
+            <button
+              onClick={() => setLevelOpen(!levelOpen)}
+              aria-expanded={levelOpen}
+              aria-label="地图细节"
+              className={`pointer-events-auto flex h-9 items-center gap-1.5 rounded-full border-2 px-3.5 text-[15px] font-extrabold shadow-[0_2px_8px_rgba(0,0,0,0.08)] select-none ${levelOpen ? 'border-dai bg-surface text-dai' : 'border-line bg-surface'}`}
+            >
+              <StackIcon size={17} weight="fill" /> {MAP_LEVELS[level]}
+            </button>
+            <AnimatePresence>
+              {levelOpen && (
+                <motion.div
+                  initial={{ y: -8, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  exit={{ y: -8, opacity: 0 }}
+                  transition={{ duration: 0.15 }}
+                  className="tile pointer-events-auto absolute inset-x-0 top-full mt-2 p-4 pb-3 shadow-[0_4px_18px_rgba(0,0,0,0.12)] select-none"
+                >
+                  <LevelSlider value={level} onChange={setLevel} />
+                  <p className="mt-2.5 text-center text-[14px] font-bold text-mute">{LEVEL_HINTS[level]}</p>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
         </div>
       </div>
 
@@ -337,6 +397,60 @@ function ModeChip({ on, onClick, children }: { on: boolean; onClick: () => void;
     >
       {children}
     </button>
+  )
+}
+
+/** 省份 → 全部: drag along it or tap a stop; the map changes as you go. */
+function LevelSlider({ value, onChange }: { value: number; onChange: (n: number) => void }) {
+  const track = useRef<HTMLDivElement>(null)
+  const last = MAP_LEVELS.length - 1
+  // the stops sit in the middle of equal columns, so the track runs from 1/2n to 1 − 1/2n
+  const edge = 50 / MAP_LEVELS.length
+  const at = (clientX: number) => {
+    const r = track.current!.getBoundingClientRect()
+    const inner = r.width * (1 - (2 * edge) / 100)
+    const f = (clientX - r.left - (r.width * edge) / 100) / inner
+    return Math.round(Math.min(1, Math.max(0, f)) * last)
+  }
+  const set = (n: number) => n !== value && onChange(n)
+  return (
+    <div
+      ref={track}
+      role="slider"
+      tabIndex={0}
+      aria-label="地图细节"
+      aria-valuemin={0}
+      aria-valuemax={last}
+      aria-valuenow={value}
+      aria-valuetext={MAP_LEVELS[value]}
+      onPointerDown={(e) => {
+        e.currentTarget.setPointerCapture(e.pointerId)
+        set(at(e.clientX))
+      }}
+      onPointerMove={(e) => e.currentTarget.hasPointerCapture(e.pointerId) && set(at(e.clientX))}
+      onKeyDown={(e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowUp') set(Math.min(last, value + 1))
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') set(Math.max(0, value - 1))
+        else return
+        e.preventDefault()
+      }}
+      className="relative grid cursor-pointer touch-none outline-none"
+      style={{ gridTemplateColumns: `repeat(${MAP_LEVELS.length}, 1fr)` }}
+    >
+      <div className="absolute top-[7px] h-1.5 rounded-full bg-line" style={{ left: `${edge}%`, right: `${edge}%` }} />
+      <div
+        className="absolute top-[7px] h-1.5 rounded-full bg-dai transition-[width] duration-150"
+        style={{ left: `${edge}%`, width: `${(value / last) * (100 - 2 * edge)}%` }}
+      />
+      {MAP_LEVELS.map((name, i) => (
+        <div key={name} className="relative flex flex-col items-center gap-1.5">
+          <span
+            className={`size-5 rounded-full border-[3px] transition-transform duration-150 ${i === value ? 'scale-125 border-dai bg-surface' : i < value ? 'border-dai bg-dai' : 'border-line bg-surface'}`}
+          />
+          <span className={`text-[14px] font-extrabold ${i === value ? 'text-dai' : 'text-mute'}`}>{name}</span>
+        </div>
+      ))}
+    </div>
   )
 }
 
