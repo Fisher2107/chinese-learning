@@ -16,6 +16,14 @@ sources:
   - { title: "爱思想（王笛讲座）：成都茶馆的数量、吃讲茶、休谈国事（2005）", url: "https://www.aisixiang.com/data/13784.html" }
   - { title: "川观新闻：王笛谈成都茶馆，改革开放后三四千家、2019年宣传片说近万家（2026-01-22）", url: "https://cbgc.scol.com.cn/news/7206344" }
   - { title: "中国知网（期刊摘要）：“支那”语源研究综述，认为成都说最合理（2012年第4期）", url: "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/918e86b29bc2a054cdf54226c486823c" }
+  - { title: "澎湃（文旅中国）：辛亥秋保路死事纪念碑（2021-04-22）", url: "https://m.thepaper.cn/baijiahao_12331868" }
+  - { title: "澎湃（天府发布）：人民公园与保路运动、孙中山“迟一年半载”（2022-06-13）", url: "https://m.thepaper.cn/baijiahao_18548923" }
+  - { title: "Wikipedia: Railway Protection Movement", url: "https://en.wikipedia.org/wiki/Railway_Protection_Movement" }
+  - { title: "Wikipedia: People's Park (Chengdu)", url: "https://en.wikipedia.org/wiki/People%27s_Park_(Chengdu)" }
+  - { title: "杭州网（潮新闻）：做完深度采耳，鼓膜旁发现羽毛（2026-10-28）", url: "https://hznews.hangzhou.com.cn/kejiao/content/2026-10/28/content_9357927.htm" }
+  - { title: "光明网（西湖之声）：耳道不是越掏越干净（2026-10-21）", url: "https://m.gmw.cn/2026-10/21/content_1304577905.htm" }
+  - { title: "红星新闻（凤凰网转载）：鹤鸣茶社第一次走出人民公园（2025-12-16）", url: "https://news.ifeng.com/c/8p8cRW6cziw" }
+  - { title: "凤凰网：重庆的老茶馆（2012）", url: "https://news.ifeng.com/c/7fbzD29D1aJ" }
 inspiration:
   - https://www.instagram.com/joemi.in.chengdu/reel/DgBk-mVts9v/
   - https://www.instagram.com/p/Dfv5PVhvO_w/
