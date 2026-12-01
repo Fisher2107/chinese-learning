@@ -307,6 +307,29 @@
   "w": 640,
   "h": 344
  },
+ "city/enshi": {
+  "spec": "File:Enshi grand canyon.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Enshi grand canyon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Enshi_grand_canyon.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "CC0",
+  "w": 640,
+  "h": 296
+ },
+ "city/ezhou": {
+  "spec": "Q71305?",
+  "qid": "Q71305",
+  "label": "鄂州市",
+  "desc": "中国湖北省的地级市",
+  "file": "Ezhou-city-lake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ezhou-city-lake.jpg",
+  "artist": "User:Vmenkov stitched by Marku1988 This panoramic image was created with Panoram",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 268
+ },
  "city/foshan": {
   "spec": "佛山祖庙",
   "qid": "Q3081382",
@@ -483,6 +506,30 @@
   "w": 640,
   "h": 480
  },
+ "city/huanggang": {
+  "spec": "Q71355?",
+  "qid": "Q71355",
+  "label": "黄冈市",
+  "desc": "中国湖北省的地级市",
+  "file": "Huanggangshi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huanggangshi.jpg",
+  "artist": "fns123",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 642
+ },
+ "city/huangshi": {
+  "spec": "Q71204?",
+  "qid": "Q71204",
+  "label": "黃石市",
+  "desc": "中國湖北省的地級市",
+  "file": "Red Star Lake, Qinglongshan Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Star_Lake,_Qinglongshan_Park.jpg",
+  "artist": "Amarespeco",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
  "city/huhehaote": {
   "spec": "大召寺",
   "qid": "Q1179294",
@@ -600,6 +647,30 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "city/jingmen": {
+  "spec": "Q71323?",
+  "qid": "Q71323",
+  "label": "荆门市",
+  "desc": "中国湖北省中部的地级市",
+  "file": "Jingmen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jingmen.jpg",
+  "artist": "Jsteph at English Wikipedia",
+  "license": "Public domain",
+  "w": 640,
+  "h": 152
+ },
+ "city/jingzhou": {
+  "spec": "荆州古城",
+  "qid": "Q137461858",
+  "label": "荆州古城",
+  "desc": "",
+  "file": "Jingzhou.pont.est.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jingzhou.pont.est.jpg",
+  "artist": "Popolon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 360
  },
  "city/jinhua": {
   "spec": "诸葛八卦村",
@@ -1262,6 +1333,18 @@
   "w": 640,
   "h": 480
  },
+ "city/shiyan": {
+  "spec": "武当山",
+  "qid": "Q4034",
+  "label": "武当山",
+  "desc": "位于湖北省丹江口市的一座道教名山",
+  "file": "Wudangshan 2003 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wudangshan_2003_10.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
  "city/suining": {
   "spec": "Q426644?",
   "qid": "Q426644",
@@ -1273,6 +1356,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "city/suizhou": {
+  "spec": "Q71401?",
+  "qid": "Q71401",
+  "label": "随州市",
+  "desc": "中国湖北省的地级市",
+  "file": "Suizhou-Qingnian Rd-2 2015.8.10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Suizhou-Qingnian_Rd-2_2015.8.10.jpg",
+  "artist": "Gmbsfd",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/suqian": {
   "spec": "Q57787?",
@@ -1475,6 +1570,30 @@
   "w": 640,
   "h": 480
  },
+ "city/xiangyang": {
+  "spec": "古隆中",
+  "qid": "Q130891",
+  "label": "古隆中",
+  "desc": "",
+  "file": "Xingyang Longzhong 2013.08.23 10-51-10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xingyang_Longzhong_2013.08.23_10-51-10.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "city/xianning": {
+  "spec": "Q71373?",
+  "qid": "Q71373",
+  "label": "咸寧市",
+  "desc": "中華人民共和國湖北省的地級市",
+  "file": "银泉大道 5493.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%93%B6%E6%B3%89%E5%A4%A7%E9%81%93_5493.jpg",
+  "artist": "Cangminzho",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "city/xianyang": {
   "spec": "File:Tomb of Huo Qubing. Horse trampling a Xiongnu warrior.jpg",
   "label": "",
@@ -1485,6 +1604,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 329
+ },
+ "city/xiaogan": {
+  "spec": "Q71339?",
+  "qid": "Q71339",
+  "label": "孝感市",
+  "desc": "中国湖北省的地级市",
+  "file": "Xiaogan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiaogan.jpg",
+  "artist": "Brian Dell",
+  "license": "CC0",
+  "w": 500,
+  "h": 677
  },
  "city/xining": {
   "spec": "塔尔寺",
@@ -1626,6 +1757,18 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 480
+ },
+ "city/yichang": {
+  "spec": "三峡大坝",
+  "qid": "Q12514",
+  "label": "三峡大坝",
+  "desc": "中国长江上游段的大型水利工程项目",
+  "file": "ThreeGorgesDam-China2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
+  "artist": "Source file : Le Grand Portage Derivative work: Rehman",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 397
  },
  "city/yiwu": {
   "spec": "义乌国际商贸城",
@@ -3386,6 +3529,40 @@
   "w": 500,
   "h": 667
  },
+ "wiki/chibi-zhizhan": {
+  "spec": "File:Chibi.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chibi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chibi.jpg",
+  "artist": "User Jie on en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "w": 330,
+  "h": 278
+ },
+ "wiki/chibi-zhizhan/1": {
+  "spec": "File:Chibi, Xianning, Hubei, China - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chibi, Xianning, Hubei, China - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chibi,_Xianning,_Hubei,_China_-_panoramio.jpg",
+  "artist": "fllee",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/chibi-zhizhan/2": {
+  "spec": "东坡赤壁",
+  "qid": "Q10869842",
+  "label": "东坡赤壁",
+  "desc": "",
+  "file": "东坡赤壁建筑群.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%9D%A1%E8%B5%A4%E5%A3%81%E5%BB%BA%E7%AD%91%E7%BE%A4.JPG",
+  "artist": "北纬向南",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/chongsheng-santa": {
   "spec": "崇圣寺三塔",
   "qid": "Q1257126",
@@ -3409,6 +3586,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/chuguo": {
+  "spec": "File:Warring States Lacquered Coffin, Chu State (10162850723).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Warring States Lacquered Coffin, Chu State (10162850723).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warring_States_Lacquered_Coffin,_Chu_State_(10162850723).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/chuguo/1": {
+  "spec": "File:Jingzhou dongmen.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jingzhou dongmen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jingzhou_dongmen.jpg",
+  "artist": "Popolon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 264
+ },
+ "wiki/chuguo/2": {
+  "spec": "File:Warring States Lacquered Shield, Chu State (10161968595).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Warring States Lacquered Shield, Chu State (10161968595).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warring_States_Lacquered_Shield,_Chu_State_(10161968595).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 960
  },
  "wiki/chunshenjun": {
   "spec": "File:2023-08-22 湖州黄歇像 01.jpg",
@@ -3638,6 +3848,41 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/dayu": {
+  "spec": "File:20070818 Statue of Yu in Zhengzhou.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20070818 Statue of Yu in Zhengzhou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20070818_Statue_of_Yu_in_Zhengzhou.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 960
+ },
+ "wiki/dayu/1": {
+  "spec": "晴川阁",
+  "qid": "Q11090196",
+  "label": "晴川阁",
+  "desc": "",
+  "file": "Qingchuan Ge - bixi - P1130420.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Qingchuan_Ge_-_bixi_-_P1130420.JPG",
+  "artist": "Vmenkov",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/dayu/2": {
+  "spec": "大禹陵",
+  "qid": "Q10937154",
+  "label": "大禹陵",
+  "desc": "",
+  "file": "Yu the Great mausoleum stele in Shaoxing, Zhejiang, China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yu_the_Great_mausoleum_stele_in_Shaoxing,_Zhejiang,_China.jpg",
+  "artist": "Gisling",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 483
  },
  "wiki/dayuejin": {
   "spec": "大跃进",
@@ -4118,6 +4363,42 @@
   "w": 640,
   "h": 427
  },
+ "wiki/guanyu": {
+  "spec": "关羽",
+  "qid": "Q222797",
+  "label": "关羽",
+  "desc": "東漢末年將領",
+  "file": "Guanyu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guanyu.jpg",
+  "artist": "Utagawa Kuniyoshi",
+  "license": "Public domain",
+  "w": 640,
+  "h": 914
+ },
+ "wiki/guanyu/1": {
+  "spec": "荆州古城",
+  "qid": "Q137461858",
+  "label": "荆州古城",
+  "desc": "",
+  "file": "Jingzhou.pont.est.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jingzhou.pont.est.jpg",
+  "artist": "Popolon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 360
+ },
+ "wiki/guanyu/2": {
+  "spec": "关林",
+  "qid": "Q1552783",
+  "label": "关林",
+  "desc": "相传埋葬关羽首级之初，全国重点文物保护单位",
+  "file": "Main gate of Guanlin Temple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Main_gate_of_Guanlin_Temple.jpg",
+  "artist": "Baomi",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/gudianguo": {
   "spec": "File:牛虎铜案.jpg",
   "label": "",
@@ -4290,6 +4571,29 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 316
+ },
+ "wiki/hanjiang": {
+  "spec": "汉江",
+  "qid": "Q875573",
+  "label": "汉江",
+  "desc": "長江最大支流",
+  "file": "20260904 Han River in Xiangyang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260904_Han_River_in_Xiangyang.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/hanjiang/1": {
+  "spec": "File:Xiangyang City Wall 03.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xiangyang City Wall 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiangyang_City_Wall_03.jpg",
+  "artist": "Fxqf",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/hanshansi": {
   "spec": "File:Hanshan Temple, Suzhou.JPG",
@@ -4612,6 +4916,29 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 395
+ },
+ "wiki/huanghelou": {
+  "spec": "黄鹤楼",
+  "qid": "Q462372",
+  "label": "黄鹤楼",
+  "desc": "位于中国武汉市的一座标志性建筑",
+  "file": "CN - Hubei - Wuhan - Kranichpagode.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CN_-_Hubei_-_Wuhan_-_Kranichpagode.jpg",
+  "artist": "MonsieurRoi",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/huanghelou/1": {
+  "spec": "File:HuangHeLou1880s.png",
+  "label": "",
+  "desc": "",
+  "file": "HuangHeLou1880s.png",
+  "page": "https://commons.wikimedia.org/wiki/File:HuangHeLou1880s.png",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 425
  },
  "wiki/huangpujiang": {
   "spec": "黄浦江",
@@ -5941,6 +6268,41 @@
   "w": 640,
   "h": 474
  },
+ "wiki/lishizhen": {
+  "spec": "李时珍",
+  "qid": "Q698925",
+  "label": "李时珍",
+  "desc": "中國明代醫學家",
+  "file": "Li Shizhen portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Shizhen_portrait.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 232,
+  "h": 283
+ },
+ "wiki/lishizhen/1": {
+  "spec": "File:Qichun-LiShizhenBust.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Qichun-LiShizhenBust.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qichun-LiShizhenBust.jpg",
+  "artist": "No machine-readable author provided. Frank.Feather~commonswiki assumed (based on",
+  "license": "Public domain",
+  "w": 128,
+  "h": 268
+ },
+ "wiki/lishizhen/2": {
+  "spec": "本草纲目",
+  "qid": "Q816658",
+  "label": "本草纲目",
+  "desc": "中國古代藥學著作",
+  "file": "Compendium of Materia Medica.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Compendium_of_Materia_Medica.png",
+  "artist": "Li Shizhen ( 李時珍 )",
+  "license": "Public domain",
+  "w": 330,
+  "h": 193
+ },
  "wiki/liubang": {
   "spec": "刘邦",
   "qid": "Q7210",
@@ -7137,6 +7499,64 @@
   "w": 640,
   "h": 960
  },
+ "wiki/quyuan": {
+  "spec": "屈原",
+  "qid": "Q313330",
+  "label": "屈原",
+  "desc": "中國先秦传说中的歷史人物，公元前四世紀楚國詩人",
+  "file": "Qu Yuan Chen Hongshou 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qu_Yuan_Chen_Hongshou_2.jpg",
+  "artist": "Chen Hongshou",
+  "license": "Public domain",
+  "w": 330,
+  "h": 327
+ },
+ "wiki/quyuan/1": {
+  "spec": "File:2015-01-02 temple of Qu Yuan in Zigui County.jpg",
+  "label": "",
+  "desc": "",
+  "file": "2015-01-02 temple of Qu Yuan in Zigui County.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2015-01-02_temple_of_Qu_Yuan_in_Zigui_County.jpg",
+  "artist": "Jan Bockaert",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/quyuan/2": {
+  "spec": "龙舟",
+  "qid": "Q57589",
+  "label": "龙舟",
+  "desc": "",
+  "file": "Eastern District Dragon Boat Race - 2008-06-01 09h52m48s SN201360.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastern_District_Dragon_Boat_Race_-_2008-06-01_09h52m48s_SN201360.jpg",
+  "artist": "Stewart ~ 惡龍",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/reganmian": {
+  "spec": "热干面",
+  "qid": "Q832338",
+  "label": "热干面",
+  "desc": "武汉特色面食",
+  "file": "Hot Dry Noodles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hot_Dry_Noodles.jpg",
+  "artist": "ZhengZhou",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 640
+ },
+ "wiki/reganmian/1": {
+  "spec": "File:Hot dry noodles, doupi and soy milk provided by Cailinji.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hot dry noodles, doupi and soy milk provided by Cailinji.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hot_dry_noodles,_doupi_and_soy_milk_provided_by_Cailinji.jpg",
+  "artist": "Shwangtianyuan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/roujiamo": {
   "spec": "肉夹馍",
   "qid": "Q5690018",
@@ -7218,6 +7638,29 @@
   "license": "Public domain",
   "w": 640,
   "h": 914
+ },
+ "wiki/sanxia-daba": {
+  "spec": "三峡大坝",
+  "qid": "Q12514",
+  "label": "三峡大坝",
+  "desc": "中国长江上游段的大型水利工程项目",
+  "file": "ThreeGorgesDam-China2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
+  "artist": "Source file : Le Grand Portage Derivative work: Rehman",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 397
+ },
+ "wiki/sanxia-daba/1": {
+  "spec": "File:Three Gorges Dam Ship Locks.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Three Gorges Dam Ship Locks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_Ship_Locks.jpg",
+  "artist": "Photnart",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/sanxingdui-yizhi": {
   "spec": "三星堆遗址",
@@ -7386,6 +7829,30 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/shennongjia": {
+  "spec": "神农架",
+  "qid": "Q1359055",
+  "label": "神农架",
+  "desc": "中国湖北省的县级林区",
+  "file": "VM 5326 Muyu Town north.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VM_5326_Muyu_Town_north.jpg",
+  "artist": "User:Vmenkov",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/shennongjia/1": {
+  "spec": "川金丝猴",
+  "qid": "Q756080",
+  "label": "川金丝猴",
+  "desc": "猴科仰鼻猴属的一种哺乳动物",
+  "file": "Golden Snub-nosed Monkeys, Qinling Mountains - China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_Snub-nosed_Monkeys,_Qinling_Mountains_-_China.jpg",
+  "artist": "Giovanni Mari",
+  "license": "CC BY-SA 2.0",
+  "w": 500,
+  "h": 727
  },
  "wiki/shikumen": {
   "spec": "石库门",
@@ -7918,6 +8385,40 @@
   "w": 640,
   "h": 798
  },
+ "wiki/wangzhaojun": {
+  "spec": "王昭君",
+  "qid": "Q701037",
+  "label": "王昭君",
+  "desc": "西汉宫女、和亲女性，四大美人之一",
+  "file": "Periodo edo, kosumi morihage, wang zhaojun, XVII sec. 02.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Periodo_edo,_kosumi_morihage,_wang_zhaojun,_XVII_sec._02.JPG",
+  "artist": "Sailko",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 663
+ },
+ "wiki/wangzhaojun/1": {
+  "spec": "File:昭君墓-青冢牌楼.JPG",
+  "label": "",
+  "desc": "",
+  "file": "昭君墓-青冢牌楼.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%98%AD%E5%90%9B%E5%A2%93-%E9%9D%92%E5%86%A2%E7%89%8C%E6%A5%BC.JPG",
+  "artist": "Sunatnight",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/wangzhaojun/2": {
+  "spec": "File:Statue at the Wang Zhaojun Tomb.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue at the Wang Zhaojun Tomb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_at_the_Wang_Zhaojun_Tomb.jpg",
+  "artist": "Derik van Zuetphen",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 396
+ },
  "wiki/weihe": {
   "spec": "File:Wei River (Xianyang Section) 2.jpg",
   "label": "",
@@ -7996,6 +8497,52 @@
   "w": 243,
   "h": 359
  },
+ "wiki/wuchang-qiyi": {
+  "spec": "File:Revolutionary soldiers prepare to attack Hankow.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Revolutionary soldiers prepare to attack Hankow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Revolutionary_soldiers_prepare_to_attack_Hankow.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 296
+ },
+ "wiki/wuchang-qiyi/1": {
+  "spec": "武昌起义军政府旧址",
+  "qid": "Q15925097",
+  "label": "武昌起义军政府旧址",
+  "desc": "",
+  "file": "Revolution of 1911 Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Revolution_of_1911_Museum.jpg",
+  "artist": "Doraemon.tvb",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 344
+ },
+ "wiki/wuchang-qiyi/2": {
+  "spec": "File:Wuchang-Uprising-Memorial-Square-0127.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wuchang-Uprising-Memorial-Square-0127.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wuchang-Uprising-Memorial-Square-0127.jpg",
+  "artist": "User:Vmenkov",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/wuchangyu": {
+  "spec": "武昌鱼",
+  "qid": "Q2095909",
+  "label": "武昌鱼",
+  "desc": "鲤科鲂属的一种鱼类",
+  "file": "Megalobrama amblycephala Kasumigaura2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Megalobrama_amblycephala_Kasumigaura2.jpg",
+  "artist": "Totti",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 355
+ },
  "wiki/wuchengen": {
   "spec": "File:吴承恩故居 - 大门.jpg",
   "label": "",
@@ -8006,6 +8553,42 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/wudang-shan": {
+  "spec": "武当山",
+  "qid": "Q4034",
+  "label": "武当山",
+  "desc": "位于湖北省丹江口市的一座道教名山",
+  "file": "Wudangshan 2003 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wudangshan_2003_10.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/wudang-shan/1": {
+  "spec": "武当山金殿",
+  "qid": "Q11124250",
+  "label": "武当山金殿",
+  "desc": "",
+  "file": "Wudangshan pic 9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wudangshan_pic_9.jpg",
+  "artist": "gongfu_king",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 424
+ },
+ "wiki/wuhan-changjiang-daqiao": {
+  "spec": "武汉长江大桥",
+  "qid": "Q8039097",
+  "label": "武汉长江大桥",
+  "desc": "1957年通车的一座桥梁",
+  "file": "Wuhan Yangtze River Bridge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wuhan_Yangtze_River_Bridge.jpg",
+  "artist": "KongFu Wang from Beijing, China",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 425
  },
  "wiki/wuhouci": {
   "spec": "成都武侯祠",
@@ -8195,6 +8778,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/xiamen-daxue": {
+  "spec": "厦门大学",
+  "qid": "Q1153539",
+  "label": "厦门大学",
+  "desc": "创建于中国福建厦门的大学",
+  "file": "Panoramatic view of xiamen university at sunset.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramatic_view_of_xiamen_university_at_sunset.jpg",
+  "artist": "Ratvirgin",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 341
  },
  "wiki/xian-chengqiang": {
   "spec": "西安城墙",
@@ -9266,6 +9861,42 @@
   "w": 273,
   "h": 374
  },
+ "wiki/zenghouyi-bianzhong": {
+  "spec": "曾侯乙编钟",
+  "qid": "Q4902549",
+  "label": "曾侯乙编钟",
+  "desc": "首批国家级重点禁止出境展览文物",
+  "file": "20230208 Chime bells of Marquis Yi of Zeng.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/zenghouyi-bianzhong/1": {
+  "spec": "湖北省博物馆",
+  "qid": "Q4391403",
+  "label": "湖北省博物馆",
+  "desc": "中华人民共和国国家一级博物馆、大型综合性省级历史文物陈列展览馆",
+  "file": "Hubei Provincial Museum.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hubei_Provincial_Museum.JPG",
+  "artist": "No machine-readable author provided. 风之清扬 assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/zenghouyi-bianzhong/2": {
+  "spec": "鹿角立鹤",
+  "qid": "Q11175098",
+  "label": "鹿角立鹤",
+  "desc": "",
+  "file": "Antlered crane, Chinese bronze, Warring States period.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antlered_crane,_Chinese_bronze,_Warring_States_period.jpg",
+  "artist": "Wmpearl",
+  "license": "CC0",
+  "w": 640,
+  "h": 1558
+ },
  "wiki/zhajiangmian": {
   "spec": "炸酱面",
   "qid": "Q44737",
@@ -9356,6 +9987,40 @@
   "license": "CC BY-SA 3.0",
   "w": 330,
   "h": 751
+ },
+ "wiki/zhangzhidong": {
+  "spec": "张之洞",
+  "qid": "Q197344",
+  "label": "张之洞",
+  "desc": "晚清四大名臣之一",
+  "file": "張之洞朝服照.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E4%B9%8B%E6%B4%9E%E6%9C%9D%E6%9C%8D%E7%85%A7.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 714
+ },
+ "wiki/zhangzhidong/1": {
+  "spec": "File:Tcitp d716 hanyang iron and steel works and their chief officials.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tcitp d716 hanyang iron and steel works and their chief officials.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tcitp_d716_hanyang_iron_and_steel_works_and_their_chief_officials.jpg",
+  "artist": "Arnold Wright",
+  "license": "Public domain",
+  "w": 640,
+  "h": 413
+ },
+ "wiki/zhangzhidong/2": {
+  "spec": "File:Hangyangzao WUM.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hangyangzao WUM.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hangyangzao_WUM.jpg",
+  "artist": "Amarespeco",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
  },
  "wiki/zhaokuangyin": {
   "spec": "File:Song Taizu.jpg",
@@ -9639,6 +10304,41 @@
   "file": "Nanjing Ming Xiaoling 2017.11.11 08-10-27.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nanjing_Ming_Xiaoling_2017.11.11_08-10-27.jpg",
   "artist": "Zhangzhugang",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/zhouenlai": {
+  "spec": "周恩来",
+  "qid": "Q17410",
+  "label": "周恩来",
+  "desc": "中国政治家、军事家、革命家和外交家，首任中华人民共和国国务院总理 (1898–1976)",
+  "file": "Zhou Enlai MeiyuanXincun17 Nanjing 1946.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhou_Enlai_MeiyuanXincun17_Nanjing_1946.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 353
+ },
+ "wiki/zhouenlai/1": {
+  "spec": "周恩来故居",
+  "qid": "Q5470154",
+  "label": "周恩来故居",
+  "desc": "位于江苏省淮安市的文物保护单位",
+  "file": "Zhou Enlai1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhou_Enlai1.jpg",
+  "artist": "Nnu-12-22100547",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 406
+ },
+ "wiki/zhouenlai/2": {
+  "spec": "File:Hearse of Zhou Enlai at Qinggui Hall, Zhou Enlai Memorial Hall (20250202173113).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hearse of Zhou Enlai at Qinggui Hall, Zhou Enlai Memorial Hall (20250202173113).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hearse_of_Zhou_Enlai_at_Qinggui_Hall,_Zhou_Enlai_Memorial_Hall_(20250202173113).jpg",
+  "artist": "N509FZ",
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
