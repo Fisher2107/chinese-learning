@@ -20,7 +20,7 @@ import {
 } from '@phosphor-icons/react'
 import { loadCities, loadEra, loadFeed, loadHistory, loadIndex, loadPlaces, loadRegions, loadWikiIndex, useLoad } from '../lib/content.ts'
 import { useHistoryProgress, type Era } from '../lib/history.ts'
-import { EraCard, EraStrip, PinCard, StateCard } from '../components/HistoryMap.tsx'
+import { EraCard, EraStrip, NeighbourCard, PinCard, StateCard } from '../components/HistoryMap.tsx'
 import { CITY_BY_ID, CITIES, cityBox, cityKind, type MapCity } from '../lib/cities.ts'
 import { markKey, setLearnt, useMarks } from '../lib/learn.ts'
 import { LIGHT, MAP_BY_ID, REGIONS, regionColor, usePlaceStats } from '../lib/places.ts'
@@ -186,8 +186,9 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
   if (!placesFile || (blocksRoute && !regionsFile) || (historyRoute !== undefined && hist.on && !era)) return <Loading />
 
   const light = (id: string) => stats.get(id)?.light ?? 0
+  // 历史: today's China isn't set apart from the land around it; the era's states give the colour
   const fill = hist.on
-    ? () => 'var(--map-china)'
+    ? () => 'var(--map-abroad)'
     : blocks.on
       ? (id: string) => `color-mix(in oklab, ${regionOf.get(id) ?? '#888'} ${picked ? (picked.provinces.includes(id) ? 62 : 10) : 40}%, var(--map-china))`
       : (id: string) => (light(id) ? LIGHT[light(id)] : 'var(--map-china)')
@@ -222,6 +223,7 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
   const layer = hist.on ? era?.layer : undefined
   const histState = layer && histSel?.kind === 'state' ? layer.states[Number(histSel.id)] : undefined
   const histPin = layer && histSel?.kind === 'pin' ? layer.pins.find((p) => p.id === histSel.id) : undefined
+  const histNeighbour = layer && histSel?.kind === 'neighbour' ? layer.neighbours[Number(histSel.id)] : undefined
 
   return (
     <div className="fixed inset-x-0 top-0 overflow-hidden" style={{ bottom: 'calc(4rem + 2px + env(safe-area-inset-bottom))' }}>
@@ -327,6 +329,10 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
               ) : histPin ? (
                 <Slide key={`pin-${era.id}-${histPin.id}`}>
                   <PinCard era={era} pin={histPin} wiki={wiki} onClose={() => setHistSel(undefined)} />
+                </Slide>
+              ) : histNeighbour ? (
+                <Slide key={`nb-${era.id}-${histSel!.id}`}>
+                  <NeighbourCard era={era} neighbour={histNeighbour} onClose={() => setHistSel(undefined)} />
                 </Slide>
               ) : (
                 <Slide key={`era-${era.id}`}>

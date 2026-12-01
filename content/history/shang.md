@@ -14,6 +14,22 @@ map:
     - { name: 殷（今安阳）, at: &a1 [ 114.31, 36.12 ] }
   states:
     - { name: 商, cities: [ zhengzhou, luoyang, kaifeng, shangqiu, zhoukou, xuchang, anyang, xinxiang, hebi, puyang, jiaozuo, pingdingshan, luohe, zhumadian, sanmenxia, heze, jining, liaocheng, taian, jinan, dezhou, zaozhuang, handan, xingtai, shijiazhuang, hengshui, yuncheng, linfen, changzhi, jincheng, bozhou, fuyang, huaibei, suzhou-anhui ] }
+  neighbours:
+    - name: 先周
+      at: [ 107.5, 34.5 ]
+      note: 住在今天陕西关中西部的周人。商朝末年，周武王带兵东进，灭了商朝。
+    - name: 鬼方
+      at: [ 110.3, 39.2 ]
+      note: 北方的部落。《周易》里说，商王武丁打鬼方，打了三年才打赢。
+    - name: 羌方
+      at: [ 104.8, 35.8 ]
+      note: 西边的部落。甲骨文里常常写到，商人抓羌人去干活，甚至用来祭祀。
+    - name: 人方
+      at: [ 120.3, 36.6 ]
+      note: 东边的夷人。帝辛（纣王）带大军去打人方，有人认为这让商朝后方空虚，周人才有了机会。
+    - name: 古蜀
+      at: [ 104.2, 30.7 ]
+      note: 四川盆地的古国。三星堆就是它留下的，那些青铜大面具和商朝的东西很不一样。
 people:
   fuhao:
     name: 妇好

@@ -1,7 +1,7 @@
-import { useEffect, useRef } from 'react'
-import { ArrowRightIcon, BookOpenTextIcon, CaretRightIcon, CheckCircleIcon, ScrollIcon, WarningIcon, XIcon } from '@phosphor-icons/react'
+import { useEffect, useRef, useState } from 'react'
+import { ArrowRightIcon, BookOpenTextIcon, CaretDownIcon, CaretRightIcon, CaretUpIcon, CheckCircleIcon, ScrollIcon, WarningIcon, XIcon } from '@phosphor-icons/react'
 import { go } from '../lib/router.ts'
-import { eraDone, type Era, type EraSummary, type HistoryIndex, type MapPin, type MapState } from '../lib/history.ts'
+import { eraDone, type Era, type EraSummary, type HistoryIndex, type MapNeighbour, type MapPin, type MapState } from '../lib/history.ts'
 import type { WikiIndex, WikiSummary } from '../lib/types.ts'
 import { plain } from '../lib/wiki.ts'
 import { Photo, usePhoto } from './Photo.tsx'
@@ -80,44 +80,100 @@ function StoryThumb({ page, read }: { page: WikiSummary; read: boolean }) {
   )
 }
 
-/** The era's card under the map: what it was, how far you are, its stories. */
+/** Whether the era card is opened up, kept across eras and visits on this device. */
+const OPEN_KEY = 'zgt-era-card-open'
+let eraOpen = false
+try {
+  eraOpen = localStorage.getItem(OPEN_KEY) === '1'
+} catch {
+  // no storage: starts folded
+}
+
+/**
+ * The era's card under the map. Folded (the default) it is one slim bar, so the map keeps the
+ * screen: the era, its dates, its hook and a button to read it. Opened, it adds how far you are
+ * and the era's stories.
+ */
 export function EraCard({ era, index, wiki, read, sealed }: { era: Era; index: HistoryIndex; wiki?: WikiIndex; read: Set<string>; sealed: boolean }) {
   const summary = index.eras.find((e) => e.id === era.id) as EraSummary
   const { done, total } = eraDone(summary, read)
   const pages = era.stories.map((s) => wiki?.pages.find((p) => p.id === s)).filter((p): p is WikiSummary => !!p)
+  const [open, setOpenState] = useState(eraOpen)
+  const setOpen = (v: boolean) => {
+    setOpenState((eraOpen = v))
+    try {
+      localStorage.setItem(OPEN_KEY, v ? '1' : '0')
+    } catch {
+      // private mode: remembered until the app closes
+    }
+  }
   return (
     <Shell>
-      <div className="flex items-start gap-3">
+      <div className="flex items-center gap-2">
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-baseline gap-x-2">
-            <span className="text-[26px] leading-tight font-black" style={{ color: era.color }}>
+          <div className="flex items-baseline gap-x-2">
+            <span className="shrink-0 text-[22px] leading-tight font-black" style={{ color: era.color }}>
               {era.name}
             </span>
-            <span className="text-sm font-extrabold text-mute">{era.dates}</span>
+            <span className="truncate text-sm font-extrabold text-mute">{era.dates}</span>
+            {sealed && <CheckCircleIcon size={15} weight="fill" className="shrink-0 self-center text-lv" aria-label="盖过章" />}
           </div>
-          <ZhText ui id={`era-card-hook-${era.id}`} paras={[{ kind: 'p', sentences: era.hook }]} glossary={era.glossary} source={{ kind: 'place', route: `history/${era.id}`, title: era.name }} className="mt-0.5 text-[16px] font-bold" />
+          <ZhText
+            ui
+            id={`era-card-hook-${era.id}`}
+            paras={[{ kind: 'p', sentences: era.hook }]}
+            glossary={era.glossary}
+            source={{ kind: 'place', route: `history/${era.id}`, title: era.name }}
+            className={`text-[15px] font-bold ${open ? '' : 'line-clamp-1'}`}
+          />
         </div>
-        <Seal char={era.seal} earned={sealed} size={46} />
+        <button
+          onClick={() => go(`history/${era.id}`)}
+          aria-label={`读${era.name}`}
+          className="chunky flex h-10 shrink-0 items-center gap-1.5 rounded-xl px-3 text-[15px] font-extrabold text-white"
+          style={{ background: era.color, ['--edge' as string]: 'rgba(0,0,0,0.25)' }}
+        >
+          <BookOpenTextIcon size={18} weight="fill" /> 读
+        </button>
+        <button
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-label={open ? '收起' : '展开'}
+          className="grid size-10 shrink-0 place-items-center rounded-xl bg-sunken text-mute"
+        >
+          {open ? <CaretDownIcon size={18} weight="bold" /> : <CaretUpIcon size={18} weight="bold" />}
+        </button>
       </div>
-      {pages.length > 0 && (
+      {open && (
         <>
-          <div className="mt-2 text-sm font-extrabold text-mute">
-            故事 · 读完 {done}/{total}
+          <div className="mt-3 flex items-center gap-3">
+            <Seal char={era.seal} earned={sealed} size={40} />
+            <span className="flex-1 text-sm font-extrabold text-mute">{pages.length > 0 ? `故事 · 读完 ${done}/${total}` : ''}</span>
+            <button onClick={() => go('history')} className="flex h-10 items-center gap-1.5 rounded-xl bg-sunken px-3 text-[15px] font-extrabold">
+              <ScrollIcon size={18} weight="fill" className="text-zhu-dark" /> 长卷
+            </button>
           </div>
-          <div className="no-scrollbar -mx-4 mt-1.5 flex gap-2 overflow-x-auto px-4">
-            {pages.map((p) => (
-              <StoryThumb key={p.id} page={p} read={read.has(p.id)} />
-            ))}
-          </div>
+          {pages.length > 0 && (
+            <div className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4">
+              {pages.map((p) => (
+                <StoryThumb key={p.id} page={p} read={read.has(p.id)} />
+              ))}
+            </div>
+          )}
         </>
       )}
-      <div className="mt-3 grid grid-cols-[1fr_auto] gap-2">
-        <button onClick={() => go(`history/${era.id}`)} className="chunky flex h-12 items-center justify-center gap-2 rounded-2xl text-[16px] font-extrabold text-white" style={{ background: era.color, ['--edge' as string]: 'rgba(0,0,0,0.25)' }}>
-          <BookOpenTextIcon size={20} weight="fill" /> 读{era.name}
-        </button>
-        <button onClick={() => go('history')} className="flex h-12 items-center gap-1.5 rounded-2xl bg-sunken px-4 text-[15px] font-extrabold">
-          <ScrollIcon size={20} weight="fill" className="text-zhu-dark" /> 长卷
-        </button>
+    </Shell>
+  )
+}
+
+/** A neighbour tapped: who held that land in this era. */
+export function NeighbourCard({ era, neighbour, onClose }: { era: Era; neighbour: MapNeighbour; onClose: () => void }) {
+  return (
+    <Shell onClose={onClose}>
+      <div className="pr-8">
+        <div className="text-sm font-extrabold text-mute">{era.name}的邻居 · 大致位置</div>
+        <div className="text-[22px] leading-tight font-black">{neighbour.name}</div>
+        {neighbour.note && <p className="mt-1 text-[16px] font-bold">{neighbour.note}</p>}
       </div>
     </Shell>
   )
@@ -134,6 +190,7 @@ export function StateCard({ era, state, wiki, onClose }: { era: Era; state: MapS
         <span className="text-[24px] leading-tight font-black" style={{ color: state.color }}>
           {state.name}
         </span>
+        {state.sensitive && <span className="self-center rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark">敏感</span>}
         <span className="text-sm font-extrabold text-mute">{KIND_LABEL[state.kind] || `${era.name} · 大致范围`}</span>
       </div>
       {state.note && <p className="mt-1 text-[16px] font-bold">{state.note}</p>}

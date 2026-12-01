@@ -23,6 +23,28 @@ map:
       cities: [ nanjing, suzhou, wuxi, changzhou, zhenjiang, yangzhou, nantong, taizhou-jiangsu, yancheng, wuhan, ezhou, huangshi, xianning, huanggang, xiaogan, jingzhou, jingmen, yichang, enshi, anqing, wuhu, maanshan, xuancheng, chizhou, tongling, huangshan ]
       outlines:
         - { outline: [ [ 102.5, 22.8 ], [ 106.6, 22.95 ], [ 108.1, 21.5 ], [ 106.8, 19.9 ], [ 105.8, 18.4 ], [ 104.4, 18.9 ], [ 103.1, 20.6 ], [ 102.1, 21.9 ] ], abroad: true }
+  neighbours:
+    - name: 鲜卑
+      at: [ 113, 44 ]
+      note: 北方草原上最强的民族。首领轲比能统一了不少部落，常和曹魏打仗。
+    - name: 高句丽
+      at: [ 126.3, 41.6 ]
+      note: 东北的国家。244年，魏将毌丘俭攻破了高句丽的都城丸都。
+    - name: 羌
+      at: [ 99, 35.5 ]
+      note: 青海一带的羌人。蜀汉的姜维北伐时，常常想联合羌人。
+    - name: 西域
+      at: [ 86, 41.5 ]
+      note: 天山南北的许多小国，曹魏在这里设了西域长史。
+    - name: 夷州
+      at: [ 121, 23.8 ]
+      note: 今天的台湾。230年，孙权派卫温带着一万人渡海到过夷州。
+    - name: 林邑
+      at: [ 108.3, 15.6 ]
+      note: 今天越南中部的国家，192年从汉朝的日南郡独立出来。
+    - name: 倭
+      at: [ 131, 33.3 ]
+      note: 今天的日本。239年，女王卑弥呼派使者到洛阳，魏朝封她为“亲魏倭王”。
 people:
   liubei:
     name: 刘备

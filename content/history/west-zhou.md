@@ -21,6 +21,28 @@ map:
     - { name: 卫, cities: [ hebi, xinxiang, anyang, puyang ] }
     - { name: 宋, cities: [ shangqiu ] }
     - { name: 燕, cities: [ beijing, baoding, langfang ] }
+  neighbours:
+    - name: 犬戎
+      at: [ 106.4, 36.2 ]
+      note: 西北的部落。公元前771年，犬戎攻进镐京，杀了周幽王，西周就这样结束了。
+    - name: 猃狁
+      at: [ 109.6, 38.7 ]
+      note: 北方的部落，常常南下攻打周人。《诗经》里有不少诗写到和猃狁打仗。
+    - name: 淮夷
+      at: [ 118, 33.2 ]
+      note: 住在淮河一带的夷人，和周朝打了很多年仗。
+    - name: 莱夷
+      at: [ 120.8, 37.3 ]
+      note: 山东半岛东部的夷人，后来被齐国灭了。
+    - name: 楚
+      at: [ 112.3, 31.6 ]
+      note: 南方的楚人，那时还是个小国。周昭王南下打楚，据说淹死在了汉水里。
+    - name: 山戎
+      at: [ 118.8, 40.8 ]
+      note: 燕国北边的部落，常常南下攻打燕国。
+    - name: 蜀
+      at: [ 104.2, 31.2 ]
+      note: 四川盆地的古国。《尚书》里说，周武王伐纣的时候，蜀人也来帮忙。
 people:
   duke-zhou:
     name: 周公

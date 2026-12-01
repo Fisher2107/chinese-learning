@@ -20,6 +20,25 @@ map:
     - { name: 大理, provinces: [ yunnan ], cities: [ liangshan, panzhihua ] }
     - { name: 吐蕃诸部, provinces: [ xizang, qinghai ], cities: [ ganzi, aba, gannan ] }
     - { name: 蒙古诸部, countries: [ MNG ] }
+  neighbours:
+    - name: 高丽
+      at: [ 127.5, 37.5 ]
+      note: 朝鲜半岛上的国家，先向金朝称臣，后来又被蒙古打败。
+    - name: 日本
+      at: [ 135.8, 34.8 ]
+      note: 宋日贸易很兴旺。日本僧人来宋朝学禅，也把喝茶的习惯带回了日本。
+    - name: 大越
+      at: [ 105.8, 21.2 ]
+      note: 今天越南北部，1225年起是陈朝，后来三次打退了蒙古军队。
+    - name: 西辽
+      at: [ 76, 42 ]
+      note: 辽朝灭亡后，耶律大石带人西迁，在中亚建立了西辽。
+    - name: 高昌回鹘
+      at: [ 89.2, 42.9 ]
+      note: 新疆吐鲁番一带的回鹘国家，先归附西辽，后来归附了蒙古。
+    - name: 占城
+      at: [ 108.8, 14 ]
+      note: 今天越南中南部的国家。1177年占城水军沿河偷袭，攻破了真腊的都城吴哥。
 people:
   huizong:
     name: 宋徽宗
