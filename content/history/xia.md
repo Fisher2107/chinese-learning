@@ -14,6 +14,16 @@ map:
     - { name: 斟鄩（二里头）, at: [ 112.69, 34.69 ] }
   states:
     - { name: 夏, cities: [ luoyang, zhengzhou, sanmenxia, pingdingshan, xuchang, jiaozuo, yuncheng, linfen, jincheng, luohe ] }
+  neighbours:
+    - name: 东夷
+      at: [ 118.6, 36.2 ]
+      note: 住在今天山东一带的部落。传说东夷的后羿曾经夺了夏朝的王位。
+    - name: 三苗
+      at: [ 112.8, 30.2 ]
+      note: 长江中游的部落。传说大禹打败了三苗，把他们赶到了更南的地方。
+    - name: 先商
+      at: [ 115.7, 34.4 ]
+      note: 夏的东边住着商人的部落，首领商汤后来起兵灭了夏，建立了商朝。
 people:
   tang-shang:
     name: 商汤

@@ -21,6 +21,8 @@ export interface MapState {
   /** ids of today's cities inside it */
   cities: string[]
   note?: string
+  /** a 敏感 topic (西藏, 新疆…): the note gives the official view and the other one */
+  sensitive?: boolean
 }
 
 export interface MapRoute {
@@ -48,12 +50,24 @@ export interface MapPin {
   n?: number
 }
 
+/** Who held the land around the era's states, named where it was. */
+export interface MapNeighbour {
+  name: string
+  x: number
+  y: number
+  note?: string
+}
+
 /** What an era adds to the map. */
 export interface EraLayer {
   box: Box
   states: MapState[]
   routes: MapRoute[]
   pins: MapPin[]
+  /** the lands around (instead of today's country names) */
+  neighbours: MapNeighbour[]
+  /** the world around is today's: keep today's country names */
+  today?: boolean
 }
 
 export interface Figure {

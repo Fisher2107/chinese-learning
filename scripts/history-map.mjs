@@ -281,6 +281,7 @@ export function historyMap(detail, proj, provinceNames, errors) {
     const shape = parts.filter((p) => p.length)
     const mp = unionAll(shape, () => console.warn(`  ${where}: one piece of ${s.name} wouldn't join the rest and was left out`))
     if (!mp.length) errors.push(`${where}: ${s.name} has no shape (give cities, provinces, countries or outlines)`)
+    shapes.set(String(s.name ?? ''), mp)
     const [x, y] = s.label ? at(s.label, where) : labelPoint(mp)
     return {
       name: String(s.name ?? ''),
@@ -292,12 +293,36 @@ export function historyMap(detail, proj, provinceNames, errors) {
       today: [...new Set(today)],
       cities: [...cities],
       ...(s.note ? { note: String(s.note) } : {}),
+      ...(s.sensitive ? { sensitive: true } : {}),
     }
+  }
+
+  /** each state's full shape, by name, for the era being drawn (to check where neighbours go) */
+  const shapes = new Map()
+  const onLand = (x, y) =>
+    land.some((f) => {
+      const b = landBox(f)
+      return x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3] && f.reg.some((poly) => inside(poly, x, y))
+    })
+
+  /**
+   * Who held the land around the era's states: a name (and a line about it) at a point, so the
+   * rest of the map isn't blank or labelled with today's countries. The point must be outside
+   * every state of the era; one in the sea only gets a warning (small islands aren't on the map).
+   */
+  function neighbour(n, i, where) {
+    const w = `${where}: neighbour ${n?.name ?? i + 1}`
+    if (!n?.name) errors.push(`${w}: a neighbour needs a name`)
+    const [x, y] = at(n?.at, w)
+    for (const [name, mp] of shapes) if (mp.some((poly) => inside(poly, x, y))) errors.push(`${w}: [${n.at}] is inside ${name}; put it on the land outside the era's states`)
+    if (!onLand(x, y)) console.warn(`  ${w}: [${n.at}] isn't on land (fine for a small island)`)
+    return { name: String(n?.name ?? ''), x, y, ...(n?.note ? { note: String(n.note) } : {}) }
   }
 
   /** One era's layer, all in map coordinates. */
   return function layer(map, where) {
-    if (!map) return { box: [0, 0, detail.width, detail.height], states: [], routes: [], pins: [] }
+    if (!map) return { box: [0, 0, detail.width, detail.height], states: [], routes: [], pins: [], neighbours: [] }
+    shapes.clear()
     let box
     if (Array.isArray(map.box) && map.box.length === 4) {
       const [lo0, la0, lo1, la1] = map.box
@@ -319,7 +344,9 @@ export function historyMap(detail, proj, provinceNames, errors) {
       ...(map.capitals ?? []).map((c, i) => ({ id: `capital-${i}`, kind: 'capital', name: String(c.name ?? ''), of: c.of ? String(c.of) : '', ...xy(at(c.at, where)) })),
       ...(map.pins ?? []).map((p, i) => ({ id: `pin-${i}`, kind: 'place', name: String(p.name ?? ''), ...(p.note ? { note: String(p.note) } : {}), ...xy(at(p.at, where)) })),
     ]
-    return { box, states, routes, pins }
+    const neighbours = (map.neighbours ?? []).map((n, i) => neighbour(n, i, where))
+    // `today: true`: the world around is today's, so the map keeps today's country names
+    return { box, states, routes, pins, neighbours, ...(map.today ? { today: true } : {}) }
   }
 }
 

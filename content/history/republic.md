@@ -42,17 +42,72 @@ map:
       kind: occupied
       note: 1940年前后日军占领的地方（大致）
       provinces: [ beijing, tianjin, hebei, shandong, jiangsu, shanghai, hainan ]
-      cities: [ taiyuan, datong, shuozhou, xinzhou, yangquan, jinzhong, changzhi, linfen, yuncheng, jincheng, anyang, hebi, xinxiang, jiaozuo, puyang, kaifeng, shangqiu, bengbu, huainan, hefei, wuhu, maanshan, chuzhou, suzhou-anhui, huaibei, tongling, anqing, hangzhou, jiaxing, huzhou, wuhan, xiaogan, ezhou, huangshi, yichang, jingzhou, jingmen, xianning, nanchang, jiujiang, guangzhou, foshan, dongguan, zhongshan, jiangmen, shantou, chaozhou, shenzhen, huhehaote, baotou, xilinguole, wulanchabu ]
+      cities: [ taiyuan, datong, shuozhou, xinzhou, yangquan, jinzhong, changzhi, linfen, yuncheng, jincheng, anyang, hebi, xinxiang, jiaozuo, puyang, kaifeng, shangqiu, bengbu, huainan, hefei, wuhu, maanshan, chuzhou, suzhou-anhui, huaibei, tongling, anqing, hangzhou, jiaxing, huzhou, wuhan, xiaogan, ezhou, huangshi, yichang, jingzhou, jingmen, xianning, nanchang, jiujiang, guangzhou, foshan, dongguan, zhongshan, jiangmen, shantou, chaozhou, shenzhen, huhehaote, baotou, xilinguole, wulanchabu, xiamen, xinyang, yueyang ]
     - name: 台湾
       kind: occupied
       note: 1895—1945年是日本的殖民地
       provinces: [ taiwan ]
     - { name: 陕甘宁边区, note: 中共中央所在的地方，首府延安, cities: [ yanan, qingyang ] }
+    - name: 国民政府
+      color: '#3E6FA8'
+      note: 抗战时国民政府还控制着的地方（大致）。1937年底首都从南京迁到重庆。云南、广西、四川和青海、宁夏的地方实力派名义上听国民政府的，其实都有自己的军队。
+      provinces: [ sichuan, chongqing, yunnan, guizhou, guangxi, ningxia, qinghai ]
+      cities: [ changsha, hengyang, shaoyang, changde, yongzhou, huaihua, chenzhou, yiyang, zhuzhou, loudi, xiangtan, xiangxi, zhangjiajie, lanzhou, tianshui, dingxi, longnan, linxia, pingliang, wuwei, baiyin, zhangye, jiuquan, gannan, jinchang, jiayuguan, xian, weinan, xianyang, yulin-shaanxi, baoji, hanzhong, ankang, shangluo, tongchuan, zhengzhou, nanyang, zhoukou, luoyang, zhumadian, pingdingshan, xuchang, luohe, sanmenxia, fuzhou, quanzhou, zhangzhou, putian, ningde, longyan, nanping, sanming, wenzhou, ningbo, jinhua, taizhou, shaoxing, lishui, quzhou, zhoushan, ganzhou, shangrao, yichun, jian, fuzhou-jiangxi, pingxiang, jingdezhen, xinyu, yingtan, fuyang, bozhou, luan, xuancheng, chizhou, huangshan, maoming, huizhou, jieyang, zhaoqing, qingyuan, meizhou, shaoguan, heyuan, shanwei, yangjiang, zhuhai, yunfu, huanggang, xiangyang, enshi, shiyan, suizhou, lvliang, eerduosi, bayannaoer, wuhai, alashan ]
+    - name: 新疆
+      color: '#2F8F9D'
+      sensitive: true
+      note: 1933年到1944年由军阀盛世才统治，名义上属于中华民国，实际上很依靠苏联。1944年伊犁、塔城、阿勒泰三个地区起事，建立了“东突厥斯坦共和国”，中国官方叫它“三区革命”。1949年新疆归入中华人民共和国。
+      provinces: [ xinjiang ]
+    - name: 西藏
+      color: '#8C5A3C'
+      sensitive: true
+      note: 1912年以后，拉萨的噶厦政府实际上自己管理西藏。中华民国和后来的中华人民共和国都说西藏一直是中国的领土，也有很多人认为西藏那时实际上是独立的。1940年国民政府在拉萨设了办事处，1951年西藏和北京签了《十七条协议》。
+      provinces: [ xizang ]
+    - name: 香港
+      kind: lost
+      note: 英国的殖民地。1941年底到1945年被日本占领，战后又回到英国手里，1997年回归。
+      provinces: [ xianggang ]
+    - name: 澳门
+      kind: lost
+      note: 葡萄牙管理。二战时葡萄牙中立，日本没有占领澳门。1999年回归。
+      provinces: [ aomen ]
+    - name: 广州湾
+      kind: leased
+      note: 1899年起是法国的租借地，1943年被日本占领，1945年还给了中国（今湛江）。
+      cities: [ zhanjiang ]
   routes:
     - { name: 北伐（1926—1928年）, line: [ [ 113.26, 23.13 ], [ 113.6, 24.8 ], [ 112.94, 28.23 ], [ 114.3, 30.55 ], [ 115.86, 28.68 ], [ 118.78, 32.06 ], [ 117.2, 34.26 ], [ 117, 36.65 ], [ 116.4, 39.9 ] ] }
     - { name: 中央红军长征（1934—1935年）, line: [ [ 116.03, 25.89 ], [ 115.41, 25.95 ], [ 111.07, 25.93 ], [ 109.13, 26.23 ], [ 106.93, 27.73 ], [ 105.7, 28.59 ], [ 102.4, 26 ], [ 102.25, 26.65 ], [ 102.23, 29.91 ], [ 102.7, 30.8 ], [ 102.36, 31 ], [ 103.3, 32.4 ], [ 103.85, 34.1 ], [ 104.24, 34.2 ], [ 108.17, 36.92 ] ] }
   pins:
     - { name: 嘉兴南湖（中共一大最后一天）, at: [ 120.76, 30.75 ] }
+  neighbours:
+    - name: 苏联
+      at: [ 100, 54 ]
+      note: 1922年成立。苏联支持过国民党，也支持过共产党，1937年以后还援助中国抗日。
+    - name: 蒙古人民共和国
+      at: [ 103, 47 ]
+      note: 1911年外蒙古宣布独立，1924年成立蒙古人民共和国，1946年中华民国承认它独立。
+    - name: 朝鲜
+      at: [ 127, 39.6 ]
+      note: 1910年到1945年是日本的殖民地。朝鲜的独立运动人士在上海成立了临时政府。
+    - name: 日本
+      at: [ 136, 35.6 ]
+      note: 1931年占领东北，1937年全面侵华，1945年投降。
+    - name: 法属印度支那
+      at: [ 105.4, 19.6 ]
+      note: 法国的殖民地。抗战时滇越铁路是中国运进物资的通道之一，1940年被日本切断。
+    - name: 英属缅甸
+      at: [ 96, 21.5 ]
+      note: 英国的殖民地。抗战时修了滇缅公路，从缅甸把物资运进中国。
+    - name: 英属印度
+      at: [ 91.5, 25.5 ]
+      note: 英国的殖民地。1942年滇缅公路被切断后，美国飞行员从印度飞越“驼峰”给中国运物资。
+    - name: 泰国
+      at: [ 100.6, 16.6 ]
+      note: 1939年暹罗改名泰国，二战时和日本结了盟。
+    - name: 菲律宾
+      at: [ 121.1, 16.6 ]
+      note: 美国的殖民地，二战时被日本占领，1946年独立。
 people:
   sunyat:
     name: 孙中山

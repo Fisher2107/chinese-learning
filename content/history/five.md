@@ -32,6 +32,31 @@ map:
     - { name: 南汉, provinces: [ guangdong, guangxi, hainan, xianggang, aomen ] }
     - { name: 楚, provinces: [ hunan ] }
     - { name: 荆南, cities: [ jingzhou, jingmen, yichang ] }
+  neighbours:
+    - name: 吐蕃诸部
+      at: [ 99.5, 35 ]
+      note: 吐蕃王朝在九世纪中期分裂，青藏高原上分成了许多互不统属的部落。
+    - name: 大理
+      at: [ 100.2, 25.6 ]
+      note: 937年段思平在洱海一带建立大理国，一直到1253年才被蒙古灭掉。
+    - name: 定难军
+      at: [ 108.6, 38.2 ]
+      note: 党项人的地盘，名义上听中原朝廷的，其实是独立的，后来发展成了西夏。
+    - name: 甘州回鹘
+      at: [ 100.5, 38.9 ]
+      note: 回鹘人西迁后在河西走廊建立的国家，后来被西夏灭了。
+    - name: 交趾
+      at: [ 105.8, 21.2 ]
+      note: 938年吴权在白藤江打败南汉军队，第二年自立为王，越南从此脱离中原王朝独立。
+    - name: 闽地
+      at: [ 118.6, 25 ]
+      note: 909年王审知被封为闽王。945年闽国灭亡，福州归了吴越，泉州、漳州由留从效占着。
+    - name: 高丽
+      at: [ 127.5, 37.5 ]
+      note: 918年王建建立高丽，936年统一了朝鲜半岛。
+    - name: 日本
+      at: [ 135.8, 34.8 ]
+      note: 894年停派遣唐使以后，日本和中原的官方来往少了，开始发展自己的文化。
 people:
   chairong:
     name: 柴荣

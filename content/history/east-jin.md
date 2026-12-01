@@ -26,6 +26,31 @@ map:
       cities: [ chengdu, nanchong, dazhou, yibin, mianyang, luzhou, guangan, deyang, neijiang, bazhong, suining, leshan, meishan, zigong, ziyang, guangyuan, yaan, xuzhou, lianyungang, suqian, bozhou, fuyang, huaibei, suzhou-anhui, bengbu, huainan ]
   pins:
     - { name: 兰亭, at: [ 120.5, 29.9 ] }
+  neighbours:
+    - name: 柔然
+      at: [ 105, 44.5 ]
+      note: 蒙古草原上的游牧民族，四世纪末强大起来，后来常和北魏打仗。
+    - name: 代
+      at: [ 111.6, 40.6 ]
+      note: 拓跋鲜卑的国家。376年被前秦灭了，386年复国，改叫魏，就是后来的北魏。
+    - name: 高句丽
+      at: [ 126.3, 41.6 ]
+      note: 东北的国家。372年，前秦把佛经和佛像送到高句丽，佛教从此传入朝鲜半岛。
+    - name: 百济
+      at: [ 126.9, 36.3 ]
+      note: 朝鲜半岛西南部的国家，和东晋来往很多。
+    - name: 新罗
+      at: [ 128.8, 36 ]
+      note: 朝鲜半岛东南部的国家，那时还比较弱小。
+    - name: 吐谷浑
+      at: [ 99, 36.5 ]
+      note: 鲜卑人在今天青海建立的国家。
+    - name: 林邑
+      at: [ 108.3, 15.6 ]
+      note: 今天越南中部的国家，常和东晋在交州一带打仗。
+    - name: 倭
+      at: [ 135.8, 34.8 ]
+      note: 今天的日本，那时正在形成统一的大和政权。
 people:
   xiean:
     name: 谢安

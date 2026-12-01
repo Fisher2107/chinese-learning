@@ -401,7 +401,7 @@ function CapitalsMap({ index }: { index: HistoryIndex }) {
       trace.length > 1
         ? [{ name: '都城', d: `M${trace.map((c) => `${c.x},${c.y}`).join('L')}`, x: trace[0].x, y: trace[0].y, start: [trace[0].x, trace[0].y] as [number, number], end: [trace.at(-1)!.x, trace.at(-1)!.y] as [number, number] }]
         : []
-    return { box, states: [], routes: route, pins: [] }
+    return { box, states: [], routes: route, pins: [], neighbours: [] }
   }, [caps, box])
   if (!caps.length) return null
   const cap = caps.find((c) => c.name === sel)

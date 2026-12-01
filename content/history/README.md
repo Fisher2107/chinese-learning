@@ -10,8 +10,10 @@ One file per era, in the order of `order.yml`. Book 1 (`book: 1`) is the dynasti
 - `series`: series ids that tell this era's story.
 - `map`: drawn on the app's own map (scripts/history-map.mjs).
   - `box: [lon0, lat0, lon1, lat1]`: what the map opens on.
-  - `states`: `{ name, cities: [...], provinces: [...], countries: [ISO3], outlines: [{ outline: [[lon, lat], …], abroad: true }], kind, note, color, label: [lon, lat] }`. Cities are today's prefecture-level cities (ids from the map, e.g. `shaoxing`); a state is roughly the area of those cities. `kind` is `state` (default), `lost`, `leased`, `occupied` or `zone`. Borders follow 谭其骧《中国历史地图集》 and are shown as 大致范围.
+  - `states`: `{ name, cities: [...], provinces: [...], countries: [ISO3], outlines: [{ outline: [[lon, lat], …], abroad: true }], kind, note, color, label: [lon, lat] }`. Cities are today's prefecture-level cities (ids from the map, e.g. `shaoxing`); a state is roughly the area of those cities. `kind` is `state` (default), `lost`, `leased`, `occupied` or `zone`. `sensitive: true` tags a 敏感 one (西藏, 新疆…) on its card; its `note` then gives the official view and the other one side by side. Borders follow 谭其骧《中国历史地图集》 and are shown as 大致范围.
   - `capitals: [{ name, at: [lon, lat], of }]`, `pins: [{ name, at, note }]`, `routes: [{ name, line: [[lon, lat], …] }]`.
+  - `neighbours: [{ name, at: [lon, lat], note }]`: who held the land around the era's states, in the era's own names (匈奴, 大食, 苏联…), with one line about them. They take the place of today's country names, which the 历史 map hides. `at` must be outside every state of the era (the build stops if it isn't) and on land (a warning if it isn't; fine for a small island like 琉球).
+  - `today: true`: the world around is today's (新时代), so the map keeps today's country names instead of `neighbours`.
 - `people`: `<portrait id>: { name, role }` for the 大事年表 portraits (src/data/history-media.json).
 - `timeline`: `{ date, title, place, at, figures: [portrait ids], story, sources: [{ title, url, kind }], rank, hook }`.
 - `quiz`: like a 百科 page's.

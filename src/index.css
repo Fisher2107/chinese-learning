@@ -335,6 +335,22 @@
     letter-spacing: 0.15em;
     stroke: var(--map-abroad);
   }
+  /* 历史: who held the land around the era's states (tap for a line about them) */
+  .map-neighbour {
+    font-family: var(--font-ui);
+    fill: var(--map-ink);
+    opacity: 0.8;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    paint-order: stroke;
+    stroke: var(--map-halo);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+  .map-neighbour.map-selected {
+    fill: var(--color-zhu);
+    opacity: 1;
+  }
   .map-water {
     fill: #3f86b9;
     font-weight: 700;

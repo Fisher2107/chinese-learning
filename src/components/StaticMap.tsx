@@ -53,6 +53,8 @@ export function StaticMap({
   const w = box[2] - box[0]
   const h = box[3] - box[1]
   const unit = Math.max(w, h) / 320
+  /** an era's own map (not just a line of capitals over today's map) */
+  const era = !!layer?.states.length
   // names on pins, biggest first, skipping any that would overlap one already placed
   const fs = unit * 11
   const placed: [number, number, number, number][] = []
@@ -76,13 +78,15 @@ export function StaticMap({
         {DETAIL.neighbours.map((n) => (
           <path key={n.id} d={n.d} className="map-abroad" strokeWidth={0.8} vectorEffect="non-scaling-stroke" />
         ))}
+        {/* an era's map: today's China isn't set apart, and its provinces are faint lines */}
         {Object.entries(DETAIL.provinces).map(([id, d]) => (
           <path
             key={id}
             d={d}
-            fill={id === focus ? `color-mix(in oklab, ${color} ${target || pins.length ? 18 : 85}%, var(--map-china))` : 'var(--map-china)'}
+            fill={id === focus ? `color-mix(in oklab, ${color} ${target || pins.length ? 18 : 85}%, var(--map-china))` : era ? 'var(--map-abroad)' : 'var(--map-china)'}
             stroke={id === focus ? color : 'var(--map-province-line)'}
-            strokeWidth={id === focus ? 2 : 1.1}
+            strokeWidth={id === focus ? 2 : era ? 0.7 : 1.1}
+            strokeOpacity={era && id !== focus ? 0.3 : 1}
             vectorEffect="non-scaling-stroke"
           />
         ))}
@@ -110,6 +114,13 @@ export function StaticMap({
           .map((st, i) => (
             <text key={`stn-${i}`} x={st.x} y={st.y} fontSize={unit * 15} textAnchor="middle" className="map-region" style={{ fill: st.color, strokeWidth: unit * 3.5 }}>
               {st.name}
+            </text>
+          ))}
+        {layer?.neighbours
+          .filter((n) => n.x >= box[0] && n.x <= box[2] && n.y >= box[1] && n.y <= box[3])
+          .map((n, i) => (
+            <text key={`nb-${i}`} x={n.x} y={n.y} fontSize={unit * 12} textAnchor="middle" className="map-neighbour" style={{ strokeWidth: unit * 3 }}>
+              {n.name}
             </text>
           ))}
         {highlighted.map((r) => (

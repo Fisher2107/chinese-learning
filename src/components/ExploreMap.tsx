@@ -3,8 +3,8 @@ import { MAP } from '../lib/places.ts'
 import { CITIES, DETAIL, isCanal, type MapCity } from '../lib/cities.ts'
 import type { EraLayer, MapPin } from '../lib/history.ts'
 
-/** What a tap picked: on the 历史 map also a state (its index in the layer) or a pin (its id). */
-export type Selection = { kind: 'province' | 'city' | 'country' | 'state' | 'pin'; id: string }
+/** What a tap picked: on the 历史 map also a state or a neighbour (its index in the layer) or a pin (its id). */
+export type Selection = { kind: 'province' | 'city' | 'country' | 'state' | 'pin' | 'neighbour'; id: string }
 /** a big name over a block of provinces (分区), in map coordinates */
 /** A name over an area: a 分区 region, or a state on the 历史 map (`small`: a port or a lost territory). */
 export type Area = { key: string; text: string; x: number; y: number; color: string; small?: boolean }
@@ -402,6 +402,8 @@ export function ExploreMap({
         if (d < pinD) [pin, pinD] = [p.id, d]
       }
       if (pin) return onSelect({ kind: 'pin', id: pin })
+      for (const { selection, box } of hits.current.labels)
+        if (selection.kind === 'neighbour' && x >= box[0] && x <= box[2] && y >= box[1] && y <= box[3]) return onSelect(selection)
       const st = document.elementFromPoint(clientX, clientY)?.closest('[data-state]')?.getAttribute('data-state')
       return onSelect(st ? { kind: 'state', id: st } : undefined)
     }
@@ -468,9 +470,10 @@ export function ExploreMap({
       return 2.7
     }
     const labelZ = (c: MapCity) => (c.rank === 1 ? 0 : c.rank === 2 ? 1.45 : c.rank === 3 ? 2.1 : stories.has(c.id) ? 2.5 : 3.2)
-    // 省份 draws no cities, 省会 only the capitals (rank 1–2); a picked city shows either way
+    // 省份 draws no cities, 省会 only the capitals (rank 1–2); a picked city shows either way.
+    // 历史 draws none: the era's own capitals and places stand in for today's cities.
     const shown = (c: MapCity) =>
-      level >= L_CITIES || (level >= L_CAPITALS && c.rank <= 2) || (selected?.kind === 'city' && selected.id === c.id)
+      !layer && (level >= L_CITIES || (level >= L_CAPITALS && c.rank <= 2) || (selected?.kind === 'city' && selected.id === c.id))
     const dots = CITIES.filter((c) => shown(c) && z >= minZ(c) && onScreen(sx(c.x), sy(c.y)))
     const selCity = selected?.kind === 'city' ? dots.find((c) => c.id === selected.id) : undefined
 
@@ -543,6 +546,15 @@ export function ExploreMap({
           }
         }
       }
+      // who held the land around, in place of today's country names
+      layer.neighbours.forEach((n, i) => {
+        const active = selected?.kind === 'neighbour' && selected.id === String(i)
+        const size = active ? 17 : z < 1.3 ? 13 : 15
+        const box = textBox(sx(n.x), sy(n.y), n.name, size, 'middle', 0.15)
+        if (!onScreen(sx(n.x), sy(n.y), 0) || !fits(box)) return
+        labels.push({ key: `nb-${i}`, x: sx(n.x), y: sy(n.y), text: n.name, size, anchor: 'middle', cls: active ? 'map-neighbour map-selected' : 'map-neighbour' })
+        labelHits.push({ selection: { kind: 'neighbour', id: String(i) }, box })
+      })
     }
 
     // Keep the selection and nearby place names ahead of background geography.
@@ -587,7 +599,8 @@ export function ExploreMap({
     const selCountry = selected?.kind === 'country' ? DETAIL.neighbours.find((n) => n.id === selected.id) : undefined
     const countryZ = (rank: number) => (rank <= 1 ? 0 : rank === 2 ? 0.25 : rank === 3 ? 0.7 : rank === 4 ? 1.4 : 2.4)
     const countries = [...DETAIL.neighbours].sort((a, b) => +(b === selCountry) - +(a === selCountry) || a.rank - b.rank)
-    if (z < 6)
+    // 历史: today's countries didn't exist yet; the era names its own neighbours (above)
+    if (z < 6 && (!layer || layer.today))
       for (const n of countries) {
         const active = n === selCountry
         if (!active && (!geo || z < countryZ(n.rank))) continue
@@ -650,11 +663,22 @@ export function ExploreMap({
                 className="map-abroad"
                 style={n.id === selCountry ? { fill: 'color-mix(in oklab, var(--color-huang) 45%, var(--map-abroad))' } : undefined}
                 strokeWidth={0.8}
+                strokeOpacity={layer && !layer.today ? 0.35 : 1}
                 vectorEffect="non-scaling-stroke"
               />
             ))}
+            {/* 历史: today's provinces stay as faint lines under the era, for finding your way */}
             {Object.entries(DETAIL.provinces).map(([id, d]) => (
-              <path key={id} data-prov={id} d={d} fill={fill(id)} stroke="var(--map-province-line)" strokeWidth={1.3} vectorEffect="non-scaling-stroke" />
+              <path
+                key={id}
+                data-prov={id}
+                d={d}
+                fill={fill(id)}
+                stroke="var(--map-province-line)"
+                strokeWidth={layer ? 0.8 : 1.3}
+                strokeOpacity={layer ? 0.3 : 1}
+                vectorEffect="non-scaling-stroke"
+              />
             ))}
             {layer?.states.map((st, i) => (
               <path
@@ -704,7 +728,7 @@ export function ExploreMap({
           {layout && (
             <g pointerEvents="none">
               {MAP.provinces
-                .filter((p) => p.small && layout.z < 3)
+                .filter((p) => p.small && layout.z < 3 && !layer)
                 .map((p) => (
                   <circle key={p.id} cx={p.cx * v.k + v.x} cy={p.cy * v.k + v.y} r={selProv === p.id ? 7 : 4} fill={fill(p.id)} stroke="var(--text)" strokeWidth={selProv === p.id ? 2.5 : 1} />
                 ))}
