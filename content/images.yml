@@ -59,7 +59,7 @@ city/hangzhou: 灵隐寺
 city/hefei: 包公园
 city/fuzhou: 罗星塔
 city/nanchang: 滕王阁
-city/jinan: 趵突泉
+city/jinan: File:Daminglake from west 2007.jpg
 city/zhengzhou: 二七纪念塔
 city/wuhan: 武汉长江大桥
 city/changsha: 橘子洲
@@ -105,10 +105,10 @@ city/quzhou: 江郎山
 city/lishui: 'File:云和梯田.jpg'
 city/huangshan: 迎客松
 city/jiujiang: 鄱阳湖
-city/qingdao: 栈桥
+city/qingdao: File:Zhanqiao pier with Little Qingdao Isle.jpg
 city/taian: 岱庙
-city/yantai: 蓬莱阁
-city/weifang: 风筝
+city/yantai: File:Yantaishan lighthouse and monument.jpg
+city/weifang: File:Weifang World Kite Museum.jpg
 
 # ---- 中部 ----
 city/luoyang: File:20230124 Yingtian Gate at Night 06.jpg
@@ -183,7 +183,7 @@ city/wuyuan: 婺源县
 city/yangshuo: 阳朔县
 city/fenghuang: 凤凰古城
 city/yiwu: 义乌国际商贸城
-city/qufu: 曲阜孔庙
+city/qufu: File:Qufu Kong Family Mansion (2).jpg
 city/daocheng: 亚丁国家级自然保护区
 city/dujiangyan: Dujiangyan
 city/jiuzhaigou: 九寨沟
@@ -285,3 +285,9 @@ city/ningde: 太姥山
 city/longyan: 承启楼
 city/sanming: 'File:大金湖之十里平湖.png'
 city/wuyishan: 'File:天游峰全貌 - Tianyou Peak - 2015.07 - panoramio.jpg'
+city/jining: File:A Cornor of Weishan Lake.JPG
+city/linyi: 王羲之故居
+city/liaocheng: File:20230622 光岳楼 01.jpg
+city/dongying: File:Yellow River Delta (4767).jpg
+city/zibo: File:Zhoucun dajie.jpg
+city/zaozhuang: 台儿庄古城
