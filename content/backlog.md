@@ -2,6 +2,19 @@
 
 Researched or half-researched topics waiting to be written. Newest first. Reels are links only (inspiration, never copied).
 
+## 2026-12-02
+
+### 无锡 · 家乡必做（进行中）
+- 已写：第2集 揭晓“商人的山庄”（杨翰西、横云山庄、私人园子变公园、郭沫若诗句）。来源：中文维基 鼋头渚、无锡市档案史志馆2016、新浪公益2010、江南晚报2006。
+- 没用的线索：买地年份1916（维基、档案史志馆）还是1917（江南晚报、新浪公益），正文写“1916年前后”；杨翰西办了无锡第一家电话公司、当过中国银行无锡分行第一任行长，只有档案史志馆一个来源；1924年灯塔只有维基一个来源；抗战时杨家四儿子当伪县长、山庄作为“逆产”没收，只有维基一个来源，正文只写“收归了公家”；郭沫若的诗写于1959年只有江南晚报一个来源，正文没写年份；牌坊的匾额改过好几次（山辉川媚→东风公园→1981年郭沫若字），只有维基一个来源；荣德生想修一座从蠡湖到鼋头渚的长桥（档案史志馆），已改用宝界桥彩蛋。
+- 下一集 第3集 深挖：樱花。1936年长春桥边种日本樱花（维基；新浪公益提到樱堤和长春桥，没写年份），1988年起中日樱花友谊林，现在三万多棵（还要官方第二个来源）。
+- 宝界桥彩蛋的数字没写：寿礼六万大洋、总花费十万大洋、六十个桥孔、1994年荣智健捐建新桥，来源之间数字不一致。
+
+### 新的 刷一刷 选题
+- 剧本杀 → 已写（content/feed/jubensha.md）。🎬 https://www.instagram.com/ur.chinese.unc/reel/DgbHzLbz1QH/ （“第一次约会去哪儿”，提到剧本杀和“线下狼人杀”生意）。没用的线索：市场规模各家口径不一（美团预测2021年超过150亿元，艾媒说170.2亿元），正文没写钱数；2021年4月4.5万家只有一个来源；reel 评论里说的“男比女多三千万”是评论不是事实，没用。
+- “中国男女比例”做卡片：可查第七次人口普查（2020）性别比105.07，要两个来源。
+- 本次只看了 ur.chinese.unc 和 pengpengxiaohui 的主页，pengpengxiaohui 没有新视频。
+
 ## 2026-12-01
 
 ### 无锡 · 家乡必做（新系列，进行中：content/series/wuxi）
@@ -156,3 +169,4 @@ Researched or half-researched topics waiting to be written. Newest first. Reels 
 - 2026-11-30 China名称由来 → content/feed/china-mingzi.md
 - 2026-11-30 成都两千多年没改名 → content/feed/chengdu-mingzi.md
 - 2026-12-01 斑鳖 → content/feed/banbie.md
+- 2026-12-02 剧本杀 → content/feed/jubensha.md
