@@ -16,6 +16,13 @@ sources:
   - { title: "新浪公益：横云山庄（2010-05-19）", url: "http://gongyi.sina.com.cn/gyzx/2010-05-19/164117598.html" }
   - { title: "中新网：宝界桥与荣德生六十大寿（2012-03-28）", url: "https://www.chinanews.com.cn/cul/2012/03-28/3779514.shtml" }
   - { title: "Wikipedia: Baojie Bridge", url: "https://en.wikipedia.org/wiki/Baojie_Bridge" }
+  - { title: "当代中国：无锡樱花海见证中日关系变迁（2023-03-08）", url: "https://www.ourchinastory.com/cn/9793" }
+  - { title: "扬子晚报：2025无锡国际赏樱周（2025-03-26）", url: "https://www.yzwb.net/news/jiangsu/wuxi/202503/t20250326_198682.html" }
+  - { title: "澎湃：中日樱花友谊林建设34周年纪念活动（2021-03-27）", url: "https://www.thepaper.cn/newsDetail_forward_11921507" }
+  - { title: "联合新闻网：中日友好樱花林植树未邀日方（2026-03-21）", url: "https://udn.com/news/story/7331/9393703" }
+  - { title: "联合新闻网（中央社）：无锡樱花植树首次无日方团体（2026-03）", url: "https://udn.com/news/story/7331/9409804" }
+  - { title: "Wuhan University: the history of cherry trees on campus", url: "https://en.whu.edu.cn/info/1050/1811.htm" }
+  - { title: "CGTN: How Wuhan became famous for Japan's iconic flower (2020-08-15)", url: "https://news.cgtn.com/news/2020-08-15/How-Wuhan-becomes-famous-for-Japan-s-iconic-flower-SYzYoNTdks/index.html" }
 inspiration:
   - https://www.instagram.com/p/DfH6p1FOma2/
 ---
