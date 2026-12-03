@@ -105,6 +105,18 @@
   "w": 394,
   "h": 239
  },
+ "city/changde": {
+  "spec": "城头山遗址",
+  "qid": "Q834417",
+  "label": "城头山遗址",
+  "desc": "",
+  "file": "Entrance of the chengtoushan ruins.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_chengtoushan_ruins.jpg",
+  "artist": "Sparktour",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "city/changsha": {
   "spec": "橘子洲",
   "qid": "Q11121926",
@@ -164,6 +176,18 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 426
+ },
+ "city/chenzhou": {
+  "spec": "东江湖",
+  "qid": "Q10870562",
+  "label": "东江湖",
+  "desc": "中國水庫",
+  "file": "Natural fog pervades Dongjiang Lake of China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Natural_fog_pervades_Dongjiang_Lake_of_China.jpg",
+  "artist": "Karentang123",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "city/chuxiong": {
   "spec": "Q999163?",
@@ -365,6 +389,18 @@
   "w": 640,
   "h": 268
  },
+ "city/fenghuang": {
+  "spec": "凤凰古城",
+  "qid": "Q132776323",
+  "label": "凤凰古城",
+  "desc": "",
+  "file": "凤凰古城东城门 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E5%87%B0%E5%8F%A4%E5%9F%8E%E4%B8%9C%E5%9F%8E%E9%97%A8_-_panoramio.jpg",
+  "artist": "江上清风1961",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/foshan": {
   "spec": "佛山祖庙",
   "qid": "Q3081382",
@@ -506,6 +542,17 @@
   "w": 640,
   "h": 473
  },
+ "city/hengyang": {
+  "spec": "File:Huiyanfeng 20170210 04.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Huiyanfeng 20170210 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huiyanfeng_20170210_04.jpg",
+  "artist": "凡尔礼",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/heyuan": {
   "spec": "File:Zhao Tuo(Heyuan).JPG",
   "label": "",
@@ -552,6 +599,17 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "city/huaihua": {
+  "spec": "File:洪江古商城.jpg",
+  "label": "",
+  "desc": "",
+  "file": "洪江古商城.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%AA%E6%B1%9F%E5%8F%A4%E5%95%86%E5%9F%8E.jpg",
+  "artist": "Ninedyz",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 475
  },
  "city/huanggang": {
   "spec": "Q71355?",
@@ -915,6 +973,17 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 400
+ },
+ "city/loudi": {
+  "spec": "File:Ziquejie Rice Terraces 20160123078.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ziquejie Rice Terraces 20160123078.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ziquejie_Rice_Terraces_20160123078.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 426
  },
  "city/luohe": {
   "spec": "Q404599?",
@@ -1411,6 +1480,18 @@
   "w": 640,
   "h": 480
  },
+ "city/shaoyang": {
+  "spec": "崀山",
+  "qid": "Q11052488",
+  "label": "崀山",
+  "desc": "",
+  "file": "Mount Langshan in Hunan, Picture1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Langshan_in_Hunan,_Picture1.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 640,
+  "h": 425
+ },
  "city/shenyang": {
   "spec": "沈阳故宫",
   "qid": "Q852429",
@@ -1719,6 +1800,30 @@
   "w": 640,
   "h": 480
  },
+ "city/xiangtan": {
+  "spec": "毛泽东故居",
+  "qid": "Q14505721",
+  "label": "毛泽东故居",
+  "desc": "毛澤東故居",
+  "file": "Ssmaoresi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ssmaoresi.jpg",
+  "artist": "The original uploader was Efm at Chinese Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 321
+ },
+ "city/xiangxi": {
+  "spec": "芙蓉镇",
+  "qid": "Q14310080",
+  "label": "芙蓉镇",
+  "desc": "湖南省永顺县的乡镇",
+  "file": "Road in Furong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Road_in_Furong.jpg",
+  "artist": "Codas",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/xiangyang": {
   "spec": "古隆中",
   "qid": "Q130891",
@@ -1942,6 +2047,39 @@
   "w": 640,
   "h": 425
  },
+ "city/yiyang": {
+  "spec": "File:Zi River in Yiyang, Hunan, China, picture1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zi River in Yiyang, Hunan, China, picture1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zi_River_in_Yiyang,_Hunan,_China,_picture1.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 500,
+  "h": 667
+ },
+ "city/yongzhou": {
+  "spec": "File:Hunan Yongzhou Xiaoshui close to Liuzi Temple.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hunan Yongzhou Xiaoshui close to Liuzi Temple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hunan_Yongzhou_Xiaoshui_close_to_Liuzi_Temple.jpg",
+  "artist": "Wahsaw",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
+ "city/yueyang": {
+  "spec": "File:Dongtinghu Bridge Hangrui 2018.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Dongtinghu Bridge Hangrui 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dongtinghu_Bridge_Hangrui_2018.jpg",
+  "artist": "C P K .",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
  "city/yulin-shaanxi": {
   "spec": "镇北台",
   "qid": "Q126951091",
@@ -2000,6 +2138,18 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 299
+ },
+ "city/zhangjiajie": {
+  "spec": "Tianmen Mountain",
+  "qid": "Q3861073",
+  "label": "Tianmen Mountain",
+  "desc": "",
+  "file": "Tianmen 38330-Zhangjiajie (49047525877).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianmen_38330-Zhangjiajie_(49047525877).jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
  },
  "city/zhangzhou": {
   "spec": "二宜楼",
@@ -2130,6 +2280,18 @@
   "license": "CC0",
   "w": 640,
   "h": 480
+ },
+ "city/zhuzhou": {
+  "spec": "炎帝陵",
+  "qid": "Q117437384",
+  "label": "炎帝陵",
+  "desc": "位于湖南省株洲市炎陵县的炎帝陵墓",
+  "file": "Mausoleum of Emperor Yan, Hunan (20250123134405).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Yan,_Hunan_(20250123134405).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "city/zibo": {
   "spec": "File:Zhoucun dajie.jpg",
@@ -3781,6 +3943,18 @@
   "w": 640,
   "h": 478
  },
+ "wiki/choudoufu": {
+  "spec": "臭豆腐",
+  "qid": "Q701628",
+  "label": "臭豆腐",
+  "desc": "一種發酵豆腐",
+  "file": "Stinky Tofu Fried.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stinky_Tofu_Fried.jpg",
+  "artist": "The original uploader was Richy at Chinese Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 372
+ },
  "wiki/chuancai": {
   "spec": "回锅肉",
   "qid": "Q3238049",
@@ -4219,6 +4393,17 @@
   "w": 640,
   "h": 426
  },
+ "wiki/dongtinghu": {
+  "spec": "File:Joshan Trees in DongTing Lake - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Joshan Trees in DongTing Lake - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joshan_Trees_in_DongTing_Lake_-_panoramio.jpg",
+  "artist": "LivingShell",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 428
+ },
  "wiki/douzhir": {
   "spec": "豆汁",
   "qid": "Q1074698",
@@ -4333,6 +4518,42 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/ehu-zhihui": {
+  "spec": "鹅湖书院",
+  "qid": "Q11174595",
+  "label": "鹅湖书院",
+  "desc": "位于江西省上饶市铅山县鹅湖镇的书院",
+  "file": "Ehu shuyuan 0230.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ehu_shuyuan_0230.jpg",
+  "artist": "Doctoroftcm",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/ehu-zhihui/1": {
+  "spec": "鹅湖书院",
+  "qid": "Q11174595",
+  "label": "鹅湖书院",
+  "desc": "位于江西省上饶市铅山县鹅湖镇的书院",
+  "file": "Ehu shuyuan 0230.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ehu_shuyuan_0230.jpg",
+  "artist": "Doctoroftcm",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/ehu-zhihui/2": {
+  "spec": "朱熹",
+  "qid": "Q9397",
+  "label": "朱熹",
+  "desc": "中國南宋理學家 (1130–1200)",
+  "file": "唯一可靠的朱熹画像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg",
+  "artist": "向史公哲曰",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 720
  },
  "wiki/emeishan": {
   "spec": "峨眉山",
@@ -4487,6 +4708,40 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/fanzhongyan": {
+  "spec": "范仲淹",
+  "qid": "Q381822",
+  "label": "范仲淹",
+  "desc": "北宋政治人物",
+  "file": "Fan Zhongyan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fan_Zhongyan.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 330,
+  "h": 417
+ },
+ "wiki/fanzhongyan/1": {
+  "spec": "File:20250601 Yingtian Shuyuan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20250601 Yingtian Shuyuan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20250601_Yingtian_Shuyuan.jpg",
+  "artist": "Yumeto",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/fanzhongyan/2": {
+  "spec": "File:20260904 Huazhou Academy 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20260904 Huazhou Academy 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260904_Huazhou_Academy_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/feidian": {
   "spec": "小汤山医院",
@@ -6833,6 +7088,40 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liuzongyuan": {
+  "spec": "柳宗元",
+  "qid": "Q337773",
+  "label": "柳宗元",
+  "desc": "唐宋八大家之一，唐朝文學家",
+  "file": "Liu Zongyuan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liu_Zongyuan.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 500,
+  "h": 858
+ },
+ "wiki/liuzongyuan/1": {
+  "spec": "File:Gate of Liuzi Temple1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Gate of Liuzi Temple1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Liuzi_Temple1.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/liuzongyuan/2": {
+  "spec": "File:Liuhou Park 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liuhou Park 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liuhou_Park_1.jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/lizhi": {
   "spec": "荔枝",
   "qid": "Q13182",
@@ -7214,6 +7503,40 @@
   "w": 640,
   "h": 960
  },
+ "wiki/mawangdui": {
+  "spec": "File:T-shaped Painting on Silk from Xin Zhui's Tomb, Hunan Museum, picture3.jpg",
+  "label": "",
+  "desc": "",
+  "file": "T-shaped Painting on Silk from Xin Zhui's Tomb, Hunan Museum, picture3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:T-shaped_Painting_on_Silk_from_Xin_Zhui%27s_Tomb,_Hunan_Museum,_picture3.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/mawangdui/1": {
+  "spec": "湖南博物院",
+  "qid": "Q5942029",
+  "label": "湖南博物院",
+  "desc": "中国湖南省博物馆",
+  "file": "Entrance of Hunan Museum, 2018-09-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Hunan_Museum,_2018-09-28.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/mawangdui/2": {
+  "spec": "File:Mawangdui silk banner from tomb no1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mawangdui silk banner from tomb no1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mawangdui_silk_banner_from_tomb_no1.jpg",
+  "artist": "anonymous",
+  "license": "Public domain",
+  "w": 500,
+  "h": 1246
+ },
  "wiki/mawei-chuanzheng": {
   "spec": "File:BattleFoochow.jpg",
   "label": "",
@@ -7518,6 +7841,18 @@
   "license": "CC0",
   "w": 640,
   "h": 360
+ },
+ "wiki/nanyue-hengshan": {
+  "spec": "衡山",
+  "qid": "Q644965",
+  "label": "衡山",
+  "desc": "中国湖南名山",
+  "file": "HengshanMountains.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:HengshanMountains.JPG",
+  "artist": "User:TheNeon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/nanyuewang-mu": {
   "spec": "西汉南越王博物馆",
@@ -7865,6 +8200,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/qibaishi": {
+  "spec": "齐白石",
+  "qid": "Q369608",
+  "label": "齐白石",
+  "desc": "中国著名国画家",
+  "file": "Qi Baishi (1956), by Zheng Jingkang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qi_Baishi_(1956),_by_Zheng_Jingkang.jpg",
+  "artist": "Zheng Jingkang",
+  "license": "Public domain",
+  "w": 640,
+  "h": 941
  },
  "wiki/qiguo": {
   "spec": "File:Linzi model 2010 06 06.jpg",
@@ -8462,6 +8809,18 @@
   "w": 640,
   "h": 956
  },
+ "wiki/shencongwen": {
+  "spec": "沈从文",
+  "qid": "Q559264",
+  "label": "沈从文",
+  "desc": "中国文学家和考古学家（1902-1988）",
+  "file": "Shencongwen001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shencongwen001.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 374
+ },
  "wiki/shengjianbao": {
   "spec": "File:Shengjian Mantou on a Pan.jpg",
   "label": "",
@@ -8978,6 +9337,76 @@
   "w": 640,
   "h": 480
  },
+ "wiki/taohuayuan": {
+  "spec": "桃花源",
+  "qid": "Q11112513",
+  "label": "桃花源",
+  "desc": "",
+  "file": "Changde Peach Garden, 2 November 2019h.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Changde_Peach_Garden,_2_November_2019h.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/taohuayuan/1": {
+  "spec": "File:Changde Peach Garden, 2 November 2019q.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Changde Peach Garden, 2 November 2019q.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Changde_Peach_Garden,_2_November_2019q.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/taohuayuan/2": {
+  "spec": "陶渊明",
+  "qid": "Q314210",
+  "label": "陶渊明",
+  "desc": "東晉末年至劉宋時期隱逸詩人",
+  "file": "Taoqian1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taoqian1.jpg",
+  "artist": "Chen Hongshou (1599-1652)",
+  "license": "Public domain",
+  "w": 250,
+  "h": 319
+ },
+ "wiki/taoyuanming": {
+  "spec": "陶渊明",
+  "qid": "Q314210",
+  "label": "陶渊明",
+  "desc": "東晉末年至劉宋時期隱逸詩人",
+  "file": "Taoqian1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taoqian1.jpg",
+  "artist": "Chen Hongshou (1599-1652)",
+  "license": "Public domain",
+  "w": 250,
+  "h": 319
+ },
+ "wiki/taoyuanming/1": {
+  "spec": "庐山",
+  "qid": "Q622616",
+  "label": "庐山",
+  "desc": "中国江西省山峰",
+  "file": "庐山日出.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E6%97%A5%E5%87%BA.JPG",
+  "artist": "No machine-readable author provided. Chenyun~commonswiki assumed (based on copyr",
+  "license": "CC BY-SA 2.5",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/taoyuanming/2": {
+  "spec": "File:Tao Yuanming by Chen Hongshou.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tao Yuanming by Chen Hongshou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tao_Yuanming_by_Chen_Hongshou.jpg",
+  "artist": "Chen Hongshou",
+  "license": "Public domain",
+  "w": 640,
+  "h": 630
+ },
  "wiki/tiananmen": {
   "spec": "天安门",
   "qid": "Q83973",
@@ -9117,6 +9546,40 @@
   "license": "Public domain",
   "w": 640,
   "h": 798
+ },
+ "wiki/wangyangming": {
+  "spec": "王阳明",
+  "qid": "Q378462",
+  "label": "王阳明",
+  "desc": "中國明代哲学家、軍事家 (1472–1529)",
+  "file": "蔡世新 王阳明肖像轴 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E4%B8%96%E6%96%B0_%E7%8E%8B%E9%98%B3%E6%98%8E%E8%82%96%E5%83%8F%E8%BD%B4_(cropped).jpg",
+  "artist": "Cai Shixin",
+  "license": "Public domain",
+  "w": 640,
+  "h": 839
+ },
+ "wiki/wangyangming/1": {
+  "spec": "File:陽明公園王陽明先生造像 20240807.jpg",
+  "label": "",
+  "desc": "",
+  "file": "陽明公園王陽明先生造像 20240807.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%99%BD%E6%98%8E%E5%85%AC%E5%9C%92%E7%8E%8B%E9%99%BD%E6%98%8E%E5%85%88%E7%94%9F%E9%80%A0%E5%83%8F_20240807.jpg",
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/wangyangming/2": {
+  "spec": "File:◎安曇川 陽明園の王陽明石像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "◎安曇川 陽明園の王陽明石像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E2%97%8E%E5%AE%89%E6%9B%87%E5%B7%9D_%E9%99%BD%E6%98%8E%E5%9C%92%E3%81%AE%E7%8E%8B%E9%99%BD%E6%98%8E%E7%9F%B3%E5%83%8F.jpg",
+  "artist": "Hindoujin",
+  "license": "CC BY-SA 4.0",
+  "w": 330,
+  "h": 482
  },
  "wiki/wangzhaojun": {
   "spec": "王昭君",
@@ -9287,6 +9750,41 @@
   "w": 640,
   "h": 480
  },
+ "wiki/wudai-shiguo": {
+  "spec": "File:Five Dynasties Ten Kingdoms 923 CE.png",
+  "label": "",
+  "desc": "",
+  "file": "Five Dynasties Ten Kingdoms 923 CE.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Five_Dynasties_Ten_Kingdoms_923_CE.png",
+  "artist": "Ian Kiu",
+  "license": "CC BY 3.0",
+  "w": 500,
+  "h": 483
+ },
+ "wiki/wudai-shiguo/1": {
+  "spec": "韩熙载夜宴图",
+  "qid": "Q7194972",
+  "label": "韩熙载夜宴图",
+  "desc": "南唐画家顾闳中画作",
+  "file": "Gu Hongzhong's Night Revels 1 edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_1_edit.jpg",
+  "artist": "After Gu Hongzhong",
+  "license": "Public domain",
+  "w": 640,
+  "h": 54
+ },
+ "wiki/wudai-shiguo/2": {
+  "spec": "李煜",
+  "qid": "Q378528",
+  "label": "李煜",
+  "desc": "南唐李後主（937-978）",
+  "file": "Li Yu scth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Yu_scth.jpg",
+  "artist": "Wang Qi (1529 - 1612)",
+  "license": "Public domain",
+  "w": 500,
+  "h": 745
+ },
  "wiki/wudang-shan": {
   "spec": "武当山",
   "qid": "Q4034",
@@ -9334,6 +9832,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/wulingyuan": {
+  "spec": "武陵源",
+  "qid": "Q4187",
+  "label": "武陵源",
+  "desc": "中国国家地质公园",
+  "file": "1 zhangjiajie huangshizhai wulingyuan panorama 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg",
+  "artist": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 323
  },
  "wiki/wusi-yundong": {
   "spec": "五四运动",
@@ -9569,6 +10079,51 @@
   "w": 640,
   "h": 480
  },
+ "wiki/xiangcai": {
+  "spec": "剁椒鱼头",
+  "qid": "Q10898791",
+  "label": "剁椒鱼头",
+  "desc": "湖南菜肴",
+  "file": "Steamed Fish Head with Diced Chili (20150726122046).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_Fish_Head_with_Diced_Chili_(20150726122046).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/xiangfei": {
+  "spec": "File:BanZhu Bamboo.jpg",
+  "label": "",
+  "desc": "",
+  "file": "BanZhu Bamboo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BanZhu_Bamboo.jpg",
+  "artist": "Farm",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/xiangfei/1": {
+  "spec": "File:Portraits of Famous Men - Emperor Shun 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Portraits of Famous Men - Emperor Shun 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Emperor_Shun_2.jpg",
+  "artist": "Unknown Chinese artist",
+  "license": "Public domain",
+  "w": 640,
+  "h": 932
+ },
+ "wiki/xiangfei/2": {
+  "spec": "File:孝感动天.JPG",
+  "label": "",
+  "desc": "",
+  "file": "孝感动天.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%84%9F%E5%8A%A8%E5%A4%A9.JPG",
+  "artist": "Dingar",
+  "license": "Public domain",
+  "w": 640,
+  "h": 853
+ },
  "wiki/xianggang-guoanfa": {
   "spec": "File:Hong Kong Legislative Council Complex.jpg",
   "label": "",
@@ -9636,6 +10191,29 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 640
+ },
+ "wiki/xiangjiang": {
+  "spec": "湘江",
+  "qid": "Q831884",
+  "label": "湘江",
+  "desc": "长江的一条支流",
+  "file": "湘江 放大.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%98%E6%B1%9F_%E6%94%BE%E5%A4%A7.jpg",
+  "artist": "維基小霸王",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/xiangxiu": {
+  "spec": "File:1963-07 1963年 湘绣制作.jpg",
+  "label": "",
+  "desc": "",
+  "file": "1963-07 1963年 湘绣制作.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1963-07_1963%E5%B9%B4_%E6%B9%98%E7%BB%A3%E5%88%B6%E4%BD%9C.jpg",
+  "artist": "《人民画报》",
+  "license": "Public domain",
+  "w": 500,
+  "h": 463
  },
  "wiki/xiangyu": {
   "spec": "项羽",
@@ -10453,6 +11031,42 @@
   "w": 640,
   "h": 928
  },
+ "wiki/yuanlongping": {
+  "spec": "袁隆平",
+  "qid": "Q3141326",
+  "label": "袁隆平",
+  "desc": "雜交水稻專家、中國工程院院士",
+  "file": "Yuan Longping at news conference (cropped).png",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuan_Longping_at_news_conference_(cropped).png",
+  "artist": "China News Service",
+  "license": "CC BY 3.0",
+  "w": 330,
+  "h": 440
+ },
+ "wiki/yuanlongping/1": {
+  "spec": "水稻",
+  "qid": "Q161426",
+  "label": "水稻",
+  "desc": "禾本科稻属植物",
+  "file": "Reis-Rispe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reis-Rispe.jpg",
+  "artist": "Leo Michels",
+  "license": "Public domain",
+  "w": 384,
+  "h": 512
+ },
+ "wiki/yuanlongping/2": {
+  "spec": "三亚",
+  "qid": "Q319804",
+  "label": "三亚",
+  "desc": "海南省的一个地級市",
+  "file": "Hainan Sanya 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hainan_Sanya_1.jpg",
+  "artist": "Alex Kwok",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/yuanmingyuan": {
   "spec": "圆明园",
   "qid": "Q907894",
@@ -10536,6 +11150,52 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 423
+ },
+ "wiki/yuelu-shuyuan": {
+  "spec": "岳麓书院",
+  "qid": "Q2037593",
+  "label": "岳麓书院",
+  "desc": "四大书院之一，今湖南大学二级学院",
+  "file": "Yuelu-Academy-Gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuelu-Academy-Gate.jpg",
+  "artist": "Lectern",
+  "license": "Public domain",
+  "w": 279,
+  "h": 340
+ },
+ "wiki/yuelu-shuyuan/1": {
+  "spec": "File:Changsha Yuelu Shuyuan 2014.03.04 08-09-37 (adjusted).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Changsha Yuelu Shuyuan 2014.03.04 08-09-37 (adjusted).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Changsha_Yuelu_Shuyuan_2014.03.04_08-09-37_(adjusted).jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 960
+ },
+ "wiki/yuelu-shuyuan/2": {
+  "spec": "File:Lecture Hall of Yuelu Academy 20251018.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Lecture Hall of Yuelu Academy 20251018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lecture_Hall_of_Yuelu_Academy_20251018.jpg",
+  "artist": "颐园居",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/yueyanglou": {
+  "spec": "岳阳楼",
+  "qid": "Q1195796",
+  "label": "岳阳楼",
+  "desc": "中国湖南省岳阳市的楼",
+  "file": "Frontal view of Yueyang Tower, Hunan, China1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Yueyang_Tower,_Hunan,_China1.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
  },
  "wiki/yuyuan": {
   "spec": "豫园",
@@ -11192,5 +11852,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 1042
+ },
+ "wiki/zuozongtang": {
+  "spec": "左宗棠",
+  "qid": "Q230200",
+  "label": "左宗棠",
+  "desc": "中国晚清重臣（1812～1885），军事家、政治家、湘军重要统帅，洋务派重要首领之一",
+  "file": "Zuo Zongtang 1875.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuo_Zongtang_1875.jpg",
+  "artist": "Boiarskii, Adolf-Nikolay Erazmovich",
+  "license": "Public domain",
+  "w": 500,
+  "h": 731
+ },
+ "wiki/zuozongtang/1": {
+  "spec": "File:Foochow arsenal in Mawei.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Foochow arsenal in Mawei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Foochow_arsenal_in_Mawei.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 343
+ },
+ "wiki/zuozongtang/2": {
+  "spec": "File:Tomb of Zuo Zongtang in Yuhua District of Changsha.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tomb of Zuo Zongtang in Yuhua District of Changsha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Zuo_Zongtang_in_Yuhua_District_of_Changsha.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
  }
 }
