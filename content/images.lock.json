@@ -23,6 +23,18 @@
   "w": 640,
   "h": 480
  },
+ "city/anqing": {
+  "spec": "Q360374?",
+  "qid": "Q360374",
+  "label": "安庆市",
+  "desc": "中国安徽省的地级市、前安徽省会",
+  "file": "振风塔左望 - Look Left from Zhenfeng Pagoda - 2010.07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%8C%AF%E9%A3%8E%E5%A1%94%E5%B7%A6%E6%9C%9B_-_Look_Left_from_Zhenfeng_Pagoda_-_2010.07.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/anyang": {
   "spec": "File:1450s Ming Rebuild of Wenfeng Pagoda, Anyang 6.jpg",
   "label": "",
@@ -81,6 +93,18 @@
   "w": 640,
   "h": 480
  },
+ "city/bengbu": {
+  "spec": "Q360069?",
+  "qid": "Q360069",
+  "label": "蚌埠市",
+  "desc": "中國安徽省的地級市",
+  "file": "Bengbu Huaishang Ave. and Beijing - Shanghai Railway 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaishang_Ave._and_Beijing_-_Shanghai_Railway_2.jpg",
+  "artist": "DKMcLaren",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/binzhou": {
   "spec": "Q373687?",
   "qid": "Q373687",
@@ -92,6 +116,18 @@
   "license": "CC BY-SA 4.0",
   "w": 500,
   "h": 288
+ },
+ "city/bozhou": {
+  "spec": "Q360769?",
+  "qid": "Q360769",
+  "label": "亳州市",
+  "desc": "中国安徽省的地级市",
+  "file": "20260210 Guo River in Bozhou 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260210_Guo_River_in_Bozhou_03.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "city/changchun": {
   "spec": "伪满皇宫",
@@ -189,6 +225,18 @@
   "w": 640,
   "h": 480
  },
+ "city/chizhou": {
+  "spec": "Q360870?",
+  "qid": "Q360870",
+  "label": "池州市",
+  "desc": "中国安徽省的地级市",
+  "file": "Jiuhuashan town.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiuhuashan_town.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
  "city/chuxiong": {
   "spec": "Q999163?",
   "qid": "Q999163",
@@ -200,6 +248,18 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "city/chuzhou": {
+  "spec": "Q114045?",
+  "qid": "Q114045",
+  "label": "滁州市",
+  "desc": "中国安徽省的地级市",
+  "file": "滁州清流河公园（明光路~扬子路段）.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E6%B8%85%E6%B5%81%E6%B2%B3%E5%85%AC%E5%9B%AD%EF%BC%88%E6%98%8E%E5%85%89%E8%B7%AF~%E6%89%AC%E5%AD%90%E8%B7%AF%E6%AE%B5%EF%BC%89.jpg",
+  "artist": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 293
  },
  "city/dali": {
   "spec": "崇圣寺三塔",
@@ -413,6 +473,18 @@
   "w": 640,
   "h": 426
  },
+ "city/fuyang": {
+  "spec": "Q360584?",
+  "qid": "Q360584",
+  "label": "阜阳市",
+  "desc": "中国安徽省的地级市、安徽省区域中心城市之一",
+  "file": "Fuyang Anhui Downtown Area Walkway.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fuyang_Anhui_Downtown_Area_Walkway.jpeg",
+  "artist": "Huihermit",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
  "city/fuzhou": {
   "spec": "罗星塔",
   "qid": "Q14528000",
@@ -576,6 +648,18 @@
   "w": 500,
   "h": 335
  },
+ "city/hongcun": {
+  "spec": "宏村",
+  "qid": "Q4008",
+  "label": "宏村",
+  "desc": "中国安徽省黟县的村庄",
+  "file": "South Lake of Hongcun 20141110.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Lake_of_Hongcun_20141110.JPG",
+  "artist": "颐园新居",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 400
+ },
  "city/honghe": {
   "spec": "Q999102?",
   "qid": "Q999102",
@@ -600,6 +684,18 @@
   "w": 640,
   "h": 480
  },
+ "city/huaibei": {
+  "spec": "Q360268?",
+  "qid": "Q360268",
+  "label": "淮北市",
+  "desc": "中国安徽省的地级市",
+  "file": "Huaibei easterly view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huaibei_easterly_view.jpg",
+  "artist": "Nickm57",
+  "license": "CC0",
+  "w": 640,
+  "h": 478
+ },
  "city/huaihua": {
   "spec": "File:洪江古商城.jpg",
   "label": "",
@@ -610,6 +706,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 475
+ },
+ "city/huainan": {
+  "spec": "Q360178?",
+  "qid": "Q360178",
+  "label": "淮南市",
+  "desc": "中国安徽省的地级市",
+  "file": "Huainan June 2005 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huainan_June_2005_02.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
  },
  "city/huanggang": {
   "spec": "Q71355?",
@@ -622,6 +730,18 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 642
+ },
+ "city/huangshan": {
+  "spec": "迎客松",
+  "qid": "Q116196013",
+  "label": "迎客松",
+  "desc": "",
+  "file": "Ying Ke Pine.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ying_Ke_Pine.JPG",
+  "artist": "memes",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/huangshi": {
   "spec": "Q71204?",
@@ -985,6 +1105,18 @@
   "w": 640,
   "h": 426
  },
+ "city/luan": {
+  "spec": "Q360702?",
+  "qid": "Q360702",
+  "label": "六安市",
+  "desc": "中国安徽省的地级市",
+  "file": "Pihe River Waterway from train for Shanghai-Hongqiao Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pihe_River_Waterway_from_train_for_Shanghai-Hongqiao_Station.jpg",
+  "artist": "そらみみ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/luohe": {
   "spec": "Q404599?",
   "qid": "Q404599",
@@ -1019,6 +1151,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "city/maanshan": {
+  "spec": "Q360235?",
+  "qid": "Q360235",
+  "label": "马鞍山市",
+  "desc": "中国安徽省的地级市",
+  "file": "含山县含城太湖山路小公园景色 - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%90%AB%E5%B1%B1%E5%8E%BF%E5%90%AB%E5%9F%8E%E5%A4%AA%E6%B9%96%E5%B1%B1%E8%B7%AF%E5%B0%8F%E5%85%AC%E5%9B%AD%E6%99%AF%E8%89%B2_-_panoramio_(2).jpg",
+  "artist": "luchangjiang~鲁昌江",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/maoming": {
   "spec": "冼夫人",
@@ -1588,6 +1732,18 @@
   "w": 640,
   "h": 853
  },
+ "city/suzhou-anhui": {
+  "spec": "Q360643?",
+  "qid": "Q360643",
+  "label": "宿州市",
+  "desc": "中国安徽省的地级市",
+  "file": "乾山 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%BE%E5%B1%B1_-_panoramio.jpg",
+  "artist": "WYF0710",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 276
+ },
  "city/taian": {
   "spec": "岱庙",
   "qid": "Q569025",
@@ -1659,6 +1815,18 @@
   "w": 640,
   "h": 426
  },
+ "city/tongling": {
+  "spec": "Q360326?",
+  "qid": "Q360326",
+  "label": "铜陵市",
+  "desc": "中国安徽省的地级市",
+  "file": "Tongling Urban Landscape.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tongling_Urban_Landscape.jpg",
+  "artist": "Ranqus",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
  "city/weifang": {
   "spec": "File:Weifang World Kite Museum.jpg",
   "label": "",
@@ -1728,6 +1896,18 @@
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 425
+ },
+ "city/wuhu": {
+  "spec": "Q359990?",
+  "qid": "Q359990",
+  "label": "芜湖市",
+  "desc": "中国安徽省的地级市",
+  "file": "Wuhu Skyline, December 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wuhu_Skyline,_December_2019.jpg",
+  "artist": "Wu Shan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 375
  },
  "city/wulumuqi": {
   "spec": "新疆国际大巴扎",
@@ -1917,6 +2097,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "city/xuancheng": {
+  "spec": "Q360942?",
+  "qid": "Q360942",
+  "label": "宣城市",
+  "desc": "中国安徽省的地级市",
+  "file": "Xuancheng City Skyline (2).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Xuancheng_City_Skyline_(2).JPG",
+  "artist": "Zhousiyuan",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 346
  },
  "city/xuchang": {
   "spec": "File:Baling Bridge Park 20240812 26.jpg",
@@ -3851,6 +4043,41 @@
   "w": 640,
   "h": 426
  },
+ "wiki/chenduxiu": {
+  "spec": "陈独秀",
+  "qid": "Q369681",
+  "label": "陈独秀",
+  "desc": "首任中國共產黨中央委員會總書記",
+  "file": "Chen Duxiu4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chen_Duxiu4.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 461
+ },
+ "wiki/chenduxiu/1": {
+  "spec": "北京大学红楼",
+  "qid": "Q1621028",
+  "label": "北京大学红楼",
+  "desc": "",
+  "file": "PKU Red Building (20220908152758).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PKU_Red_Building_(20220908152758).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/chenduxiu/2": {
+  "spec": "File:Tomb of Chen Duxiu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tomb of Chen Duxiu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Chen_Duxiu.jpg",
+  "artist": "Zhou Guanhuai",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/chenjiaci": {
   "spec": "陈家祠",
   "qid": "Q5090739",
@@ -3954,6 +4181,17 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 372
+ },
+ "wiki/chouguiyu": {
+  "spec": "File:Fermented mandarin fish.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Fermented mandarin fish.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fermented_mandarin_fish.jpg",
+  "artist": "Zheng Zhou",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/chuancai": {
   "spec": "回锅肉",
@@ -4777,6 +5015,42 @@
   "w": 500,
   "h": 467
  },
+ "wiki/feishui-zhizhan": {
+  "spec": "淝水之战",
+  "qid": "Q1333898",
+  "label": "淝水之战",
+  "desc": "",
+  "file": "Battle of Fei River.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fei_River.png",
+  "artist": "SY",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 320
+ },
+ "wiki/feishui-zhizhan/1": {
+  "spec": "寿县古城墙",
+  "qid": "Q10956907",
+  "label": "寿县古城墙",
+  "desc": "",
+  "file": "Tongfei Gate, Shou County.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tongfei_Gate,_Shou_County.jpg",
+  "artist": "Whisper of the heart",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/feishui-zhizhan/2": {
+  "spec": "八公山",
+  "qid": "Q799999",
+  "label": "八公山",
+  "desc": "",
+  "file": "寿县八公山国家森林公园景色 - panoramio (50).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%BF%E5%8E%BF%E5%85%AB%E5%85%AC%E5%B1%B1%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E6%99%AF%E8%89%B2_-_panoramio_(50).jpg",
+  "artist": "luchangjiang~鲁昌江",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/fotiaoqiang": {
   "spec": "佛跳墙",
   "qid": "Q1133123",
@@ -5356,6 +5630,18 @@
   "w": 640,
   "h": 480
  },
+ "wiki/huaihe": {
+  "spec": "淮河",
+  "qid": "Q213576",
+  "label": "淮河",
+  "desc": "亞洲河流",
+  "file": "201806 Bengbu and Huai River.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:201806_Bengbu_and_Huai_River.jpg",
+  "artist": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 425
+ },
  "wiki/huaiyangcai": {
   "spec": "File:Lions head meatballs in brown sauce.jpg",
   "label": "",
@@ -5481,6 +5767,18 @@
   "w": 640,
   "h": 425
  },
+ "wiki/huangmeixi": {
+  "spec": "黄梅戏",
+  "qid": "Q2571666",
+  "label": "黄梅戏",
+  "desc": "戏曲剧种",
+  "file": "HuangmeiOpera.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HuangmeiOpera.jpg",
+  "artist": "Lavastyle from (optional)",
+  "license": "CC BY-SA 2.0",
+  "w": 500,
+  "h": 685
+ },
  "wiki/huangpujiang": {
   "spec": "黄浦江",
   "qid": "Q99785",
@@ -5492,6 +5790,30 @@
   "license": "Public domain",
   "w": 640,
   "h": 426
+ },
+ "wiki/huangshan-fengjingqu": {
+  "spec": "黄山",
+  "qid": "Q36034",
+  "label": "黄山",
+  "desc": "中國安徽省的国家级风景名胜区",
+  "file": "Huangshan fengjing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huangshan_fengjing.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 250,
+  "h": 310
+ },
+ "wiki/huangshan-maofeng": {
+  "spec": "黄山毛峰",
+  "qid": "Q1069679",
+  "label": "黄山毛峰",
+  "desc": "",
+  "file": "Maofeng (medium grade, spring 2007).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maofeng_(medium_grade,_spring_2007).jpg",
+  "artist": "Verylikerice",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
  },
  "wiki/huaqingchi": {
   "spec": "华清池",
@@ -5516,6 +5838,42 @@
   "license": "CC BY 2.5",
   "w": 640,
   "h": 960
+ },
+ "wiki/huatuo": {
+  "spec": "华佗",
+  "qid": "Q31749",
+  "label": "华佗",
+  "desc": "东汉名医",
+  "file": "HuaTuo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HuaTuo.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 602
+ },
+ "wiki/huatuo/1": {
+  "spec": "华祖庵",
+  "qid": "Q142271279",
+  "label": "华祖庵",
+  "desc": "",
+  "file": "20260210 Hua Tuo Temple 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260210_Hua_Tuo_Temple_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/huatuo/2": {
+  "spec": "三国志",
+  "qid": "Q247318",
+  "label": "三国志",
+  "desc": "西晉陳壽所著紀傳體斷代史",
+  "file": "A Fragment of Biography of Bu Zhi History Books of Three Kingdoms 01 2012-12.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Fragment_of_Biography_of_Bu_Zhi_History_Books_of_Three_Kingdoms_01_2012-12.JPG",
+  "artist": "猫猫的日记本 (Cat's diary)",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/hubilie": {
   "spec": "忽必烈",
@@ -5598,6 +5956,53 @@
   "license": "Public domain",
   "w": 640,
   "h": 480
+ },
+ "wiki/huishang": {
+  "spec": "棠樾牌坊群",
+  "qid": "Q11116971",
+  "label": "棠樾牌坊群",
+  "desc": "古建筑群",
+  "file": "Tangyue 5328.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tangyue_5328.jpg",
+  "artist": "Doctoroftcm",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 442
+ },
+ "wiki/huishang/1": {
+  "spec": "屯溪老街",
+  "qid": "Q11043618",
+  "label": "屯溪老街",
+  "desc": "",
+  "file": "Loujiepailou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loujiepailou.jpg",
+  "artist": "Gisling",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 948
+ },
+ "wiki/huishang/2": {
+  "spec": "个园",
+  "qid": "Q3277018",
+  "label": "个园",
+  "desc": "",
+  "file": "Bamb Garden in Yangzhou.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bamb_Garden_in_Yangzhou.JPG",
+  "artist": "Gisling",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/huizhou-fu": {
+  "spec": "File:The South Gate of Ancient Huizhou Government Office 01 2014-11.JPG",
+  "label": "",
+  "desc": "",
+  "file": "The South Gate of Ancient Huizhou Government Office 01 2014-11.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:The_South_Gate_of_Ancient_Huizhou_Government_Office_01_2014-11.JPG",
+  "artist": "猫猫的日记本",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 425
  },
  "wiki/hujintao": {
   "spec": "胡锦涛",
@@ -5761,6 +6166,42 @@
   "page": "https://commons.wikimedia.org/wiki/File:2024-Apr_Suzhou_-_Tiger_Hill_Pagoda_%E8%99%8E%E4%B8%98%E5%A1%94_(Huqiu_Ta)_-_img_04.jpg",
   "artist": "Chainwit.",
   "license": "CC BY 4.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/hushi": {
+  "spec": "胡适",
+  "qid": "Q47667",
+  "label": "胡适",
+  "desc": "中國历史学家、作家、哲学家，新文化運動的領袖之一",
+  "file": "Hu Shih 1960 color.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hu_Shih_1960_color.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 433
+ },
+ "wiki/hushi/1": {
+  "spec": "胡适故居",
+  "qid": "Q108784846",
+  "label": "胡适故居",
+  "desc": "",
+  "file": "Shangzhuang Village, Jixi, 2021-09-27 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shangzhuang_Village,_Jixi,_2021-09-27_03.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/hushi/2": {
+  "spec": "新青年",
+  "qid": "Q617872",
+  "label": "新青年",
+  "desc": "1910年代-1920年代中国期刊",
+  "file": "La Jeunesse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Jeunesse.jpg",
+  "artist": "No machine-readable author provided. Mountain assumed (based on copyright claims",
+  "license": "Public domain",
   "w": 640,
   "h": 853
  },
@@ -6142,6 +6583,18 @@
   "w": 640,
   "h": 426
  },
+ "wiki/jiuhuashan": {
+  "spec": "九华山",
+  "qid": "Q1154854",
+  "label": "九华山",
+  "desc": "",
+  "file": "Jiuhuashan yunhai.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiuhuashan_yunhai.JPG",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 424
+ },
  "wiki/kaiguo-dadian": {
   "spec": "天安门",
   "qid": "Q83973",
@@ -6365,6 +6818,41 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/kuangren-riji": {
+  "spec": "狂人日记",
+  "qid": "Q967831",
+  "label": "狂人日记",
+  "desc": "魯迅小說",
+  "file": "A Madman's Diary - Lu Xun.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Madman%27s_Diary_-_Lu_Xun.JPG",
+  "artist": "Shizhao",
+  "license": "Public domain",
+  "w": 640,
+  "h": 428
+ },
+ "wiki/kuangren-riji/1": {
+  "spec": "File:Beijing Shaoxing Guild Hall (20250323162858).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Beijing Shaoxing Guild Hall (20250323162858).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beijing_Shaoxing_Guild_Hall_(20250323162858).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/kuangren-riji/2": {
+  "spec": "新青年",
+  "qid": "Q617872",
+  "label": "新青年",
+  "desc": "1910年代-1920年代中国期刊",
+  "file": "La Jeunesse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Jeunesse.jpg",
+  "artist": "No machine-readable author provided. Mountain assumed (based on copyright claims",
+  "license": "Public domain",
+  "w": 640,
+  "h": 853
  },
  "wiki/lancangjiang": {
   "spec": "File:Mekong (Lancang Jiang) Yunnan.jpg",
@@ -6852,6 +7340,41 @@
   "license": "Public domain",
   "w": 640,
   "h": 868
+ },
+ "wiki/lingqu": {
+  "spec": "灵渠",
+  "qid": "Q966140",
+  "label": "灵渠",
+  "desc": "秦朝时修筑的运河，沟通长江支流湘江和珠江水系的漓江",
+  "file": "Lingqu Canal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lingqu_Canal.jpg",
+  "artist": "Farm",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/lingqu/1": {
+  "spec": "File:Lingqu Canal Model (10081810055).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Lingqu Canal Model (10081810055).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lingqu_Canal_Model_(10081810055).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/lingqu/2": {
+  "spec": "都江堰",
+  "qid": "Q824157",
+  "label": "都江堰",
+  "desc": "四川水利系统",
+  "file": "Dujiang Weir.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg",
+  "artist": "星星",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 270
  },
  "wiki/linzexu": {
   "spec": "林则徐",
@@ -7935,6 +8458,41 @@
   "w": 250,
   "h": 167
  },
+ "wiki/ouyangxiu": {
+  "spec": "欧阳修",
+  "qid": "Q334323",
+  "label": "欧阳修",
+  "desc": "北宋官員、文學家",
+  "file": "宋参政欧阳文忠公修.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E5%8F%82%E6%94%BF%E6%AC%A7%E9%98%B3%E6%96%87%E5%BF%A0%E5%85%AC%E4%BF%AE.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 329
+ },
+ "wiki/ouyangxiu/1": {
+  "spec": "醉翁亭",
+  "qid": "Q8075073",
+  "label": "醉翁亭",
+  "desc": "安徽省滁州市建筑",
+  "file": "Zuiwengting.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuiwengting.jpg",
+  "artist": "Virgil Guo",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/ouyangxiu/2": {
+  "spec": "File:Pingshan Hall.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Pingshan Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pingshan_Hall.jpg",
+  "artist": "Huangchenhai",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/penglaige": {
   "spec": "File:Penglai Pavilion viewed from the southeast.jpg",
   "label": "",
@@ -8958,6 +9516,18 @@
   "w": 640,
   "h": 360
  },
+ "wiki/shouxian-gucheng": {
+  "spec": "寿县古城墙",
+  "qid": "Q10956907",
+  "label": "寿县古城墙",
+  "desc": "",
+  "file": "Tongfei Gate, Shou County.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tongfei_Gate,_Shou_County.jpg",
+  "artist": "Whisper of the heart",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/shouxihu": {
   "spec": "瘦西湖",
   "qid": "Q3215751",
@@ -9693,6 +10263,41 @@
   "w": 243,
   "h": 359
  },
+ "wiki/wenzhong": {
+  "spec": "File:Tomb of Wen Zhong.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tomb of Wen Zhong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Wen_Zhong.jpg",
+  "artist": "Yumeto",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/wenzhong/1": {
+  "spec": "越王勾践剑",
+  "qid": "Q836117",
+  "label": "越王勾践剑",
+  "desc": "中国湖北省博物馆镇馆之宝之一",
+  "file": "20230208 Bronze sword used by King Goujian of Yue 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230208_Bronze_sword_used_by_King_Goujian_of_Yue_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/wenzhong/2": {
+  "spec": "范蠡",
+  "qid": "Q1374991",
+  "label": "范蠡",
+  "desc": "中国先秦历史人物，春秋时期越国大夫",
+  "file": "Fanli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fanli.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 637
+ },
  "wiki/wuchang-qiyi": {
   "spec": "File:Revolutionary soldiers prepare to attack Hankow.jpg",
   "label": "",
@@ -9891,6 +10496,41 @@
   "license": "Public domain",
   "w": 330,
   "h": 461
+ },
+ "wiki/wutai-shian": {
+  "spec": "File:Su shi wearing Dongpo jin.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Su shi wearing Dongpo jin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Su_shi_wearing_Dongpo_jin.jpg",
+  "artist": "Zhao Mengfu 趙孟頫 (1254–1322)",
+  "license": "Public domain",
+  "w": 330,
+  "h": 463
+ },
+ "wiki/wutai-shian/1": {
+  "spec": "东坡赤壁",
+  "qid": "Q10869842",
+  "label": "东坡赤壁",
+  "desc": "",
+  "file": "东坡赤壁建筑群.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%9D%A1%E8%B5%A4%E5%A3%81%E5%BB%BA%E7%AD%91%E7%BE%A4.JPG",
+  "artist": "北纬向南",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/wutai-shian/2": {
+  "spec": "寒食帖",
+  "qid": "Q10955092",
+  "label": "寒食帖",
+  "desc": "苏轼的行书代表作",
+  "file": "寒食帖.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%92%E9%A3%9F%E5%B8%96.jpg",
+  "artist": "Su Shi",
+  "license": "Public domain",
+  "w": 640,
+  "h": 33
  },
  "wiki/wuxu-bianfa": {
   "spec": "光绪帝",
@@ -10285,6 +10925,18 @@
   "w": 640,
   "h": 349
  },
+ "wiki/xidi": {
+  "spec": "西递村",
+  "qid": "Q4010",
+  "label": "西递村",
+  "desc": "中国之村",
+  "file": "Xidi - 05.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Xidi_-_05.JPG",
+  "artist": "Anna Frodesiak",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
  "wiki/xihu": {
   "spec": "西湖",
   "qid": "Q502371",
@@ -10589,6 +11241,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 1432
+ },
+ "wiki/xuanzhi": {
+  "spec": "宣纸",
+  "qid": "Q1053790",
+  "label": "宣纸",
+  "desc": "",
+  "file": "Making Xuan Paper (9974514453).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_Xuan_Paper_(9974514453).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
  },
  "wiki/xuguangqi": {
   "spec": "徐光启",
@@ -11771,6 +12435,40 @@
   "w": 640,
   "h": 426
  },
+ "wiki/zhuangzi": {
+  "spec": "庄子",
+  "qid": "Q47739",
+  "label": "庄子",
+  "desc": "战国思想家",
+  "file": "Zhuangzi.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhuangzi.png",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 860
+ },
+ "wiki/zhuangzi/1": {
+  "spec": "File:Zhuangzi-Butterfly-Dream.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhuangzi-Butterfly-Dream.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhuangzi-Butterfly-Dream.jpg",
+  "artist": "Ike no Taiga",
+  "license": "Public domain",
+  "w": 384,
+  "h": 296
+ },
+ "wiki/zhuangzi/2": {
+  "spec": "File:'Zhuangzi Dreaming of a Butterfly' by Shibata Zeshin, 1888, Honolulu Museum of Art, 13879.1.JPG",
+  "label": "",
+  "desc": "",
+  "file": "'Zhuangzi Dreaming of a Butterfly' by Shibata Zeshin, 1888, Honolulu Museum of Art, 13879.1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Zhuangzi_Dreaming_of_a_Butterfly%27_by_Shibata_Zeshin,_1888,_Honolulu_Museum_of_Art,_13879.1.JPG",
+  "artist": "Shibata Zeshin",
+  "license": "Public domain",
+  "w": 500,
+  "h": 1655
+ },
  "wiki/zhugeliang": {
   "spec": "诸葛亮",
   "qid": "Q198211",
@@ -11852,6 +12550,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 1042
+ },
+ "wiki/zuiwengting": {
+  "spec": "醉翁亭",
+  "qid": "Q8075073",
+  "label": "醉翁亭",
+  "desc": "安徽省滁州市建筑",
+  "file": "Zuiwengting.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuiwengting.jpg",
+  "artist": "Virgil Guo",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/zuozongtang": {
   "spec": "左宗棠",
