@@ -23,6 +23,8 @@ sources:
   - { title: "联合新闻网（中央社）：无锡樱花植树首次无日方团体（2026-03）", url: "https://udn.com/news/story/7331/9409804" }
   - { title: "Wuhan University: the history of cherry trees on campus", url: "https://en.whu.edu.cn/info/1050/1811.htm" }
   - { title: "CGTN: How Wuhan became famous for Japan's iconic flower (2020-08-15)", url: "https://news.cgtn.com/news/2020-08-15/How-Wuhan-becomes-famous-for-Japan-s-iconic-flower-SYzYoNTdks/index.html" }
+  - { title: "环球网：2026无锡国际月·国际赏樱周植树（2026-03）", url: "https://media.huanqiu.com/article/4QvBJ8Ee4O4" }
+  - { title: "维基百科：无锡市（地名由来）", url: "https://zh.wikipedia.org/wiki/无锡市" }
 inspiration:
   - https://www.instagram.com/p/DfH6p1FOma2/
 ---
