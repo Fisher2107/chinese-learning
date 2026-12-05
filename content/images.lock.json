@@ -3656,6 +3656,84 @@
   "w": 500,
   "h": 375
  },
+ "wiki/baguo": {
+  "spec": "File:Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bronze_halberd_(ge)_Eastern_Zhou_period_(770-256_BCE)_Sichuan_Province_probably_Ba_or_Shu_state_China.jpg",
+  "artist": "Mary Harrsch",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/baguo/1": {
+  "spec": "File:Mao spearhead with Ba symbols.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mao spearhead with Ba symbols.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mao_spearhead_with_Ba_symbols.jpg",
+  "artist": "cropped by Kanguole",
+  "license": "CC0",
+  "w": 250,
+  "h": 1152
+ },
+ "wiki/baguo/2": {
+  "spec": "File:Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bronze_halberd_(ge)_Eastern_Zhou_period_(770-256_BCE)_Sichuan_Province_probably_Ba_or_Shu_state_China.jpg",
+  "artist": "Mary Harrsch",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/baidicheng": {
+  "spec": "File:Bai di cheng.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Bai di cheng.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bai_di_cheng.jpg",
+  "artist": "User:Gisling",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 875
+ },
+ "wiki/baidicheng/1": {
+  "spec": "File:Baidicheng 2014.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Baidicheng 2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baidicheng_2014.jpg",
+  "artist": "Ekrem Canli",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/baidicheng/2": {
+  "spec": "File:Kuimen gate.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kuimen gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuimen_gate.jpg",
+  "artist": "于/Yu 回/Hui from Chengdu, China",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/baiheliang": {
+  "spec": "白鹤梁",
+  "qid": "Q803748",
+  "label": "白鹤梁",
+  "desc": "文物保护单位",
+  "file": "Baiheliang Underwater Museum.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Baiheliang_Underwater_Museum.JPG",
+  "artist": "Jpbowen",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/baijuyi": {
   "spec": "白居易",
   "qid": "Q313324",
@@ -3698,6 +3776,39 @@
   "file": "Horse and stone pillar at bai ma si.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Horse_and_stone_pillar_at_bai_ma_si.jpg",
   "artist": "Joshua W",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/bamanzi": {
+  "spec": "File:Mao spearhead with Ba symbols.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mao spearhead with Ba symbols.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mao_spearhead_with_Ba_symbols.jpg",
+  "artist": "cropped by Kanguole",
+  "license": "CC0",
+  "w": 250,
+  "h": 1152
+ },
+ "wiki/bamanzi/1": {
+  "spec": "File:Mao spearhead with Ba symbols.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mao spearhead with Ba symbols.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mao_spearhead_with_Ba_symbols.jpg",
+  "artist": "cropped by Kanguole",
+  "license": "CC0",
+  "w": 250,
+  "h": 1152
+ },
+ "wiki/bamanzi/2": {
+  "spec": "File:Zhongzhou, Zhongxian Yangtze River Bridge.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhongzhou, Zhongxian Yangtze River Bridge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhongzhou,_Zhongxian_Yangtze_River_Bridge.jpg",
+  "artist": "Jim Wiggins",
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 853
@@ -3939,6 +4050,39 @@
   "w": 640,
   "h": 438
  },
+ "wiki/caochong": {
+  "spec": "File:Cao Cao scth.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Cao Cao scth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cao_Cao_scth.jpg",
+  "artist": "Wang Qi",
+  "license": "Public domain",
+  "w": 330,
+  "h": 504
+ },
+ "wiki/caochong/1": {
+  "spec": "File:Cao Cao scth.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Cao Cao scth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cao_Cao_scth.jpg",
+  "artist": "Wang Qi",
+  "license": "Public domain",
+  "w": 330,
+  "h": 504
+ },
+ "wiki/caochong/2": {
+  "spec": "File:20250913 Gao Mausoleum of Cao Cao 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20250913 Gao Mausoleum of Cao Cao 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20250913_Gao_Mausoleum_of_Cao_Cao_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/caoxueqin": {
   "spec": "曹雪芹",
   "qid": "Q182874",
@@ -4157,6 +4301,29 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/chongqing-huoguo": {
+  "spec": "File:3x3 hot pot in Chongqing (20180217161707).jpg",
+  "label": "",
+  "desc": "",
+  "file": "3x3 hot pot in Chongqing (20180217161707).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:3x3_hot_pot_in_Chongqing_(20180217161707).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/chongqing-xiaomian": {
+  "spec": "重庆小面",
+  "qid": "Q43375377",
+  "label": "重庆小面",
+  "desc": "重庆特色面食",
+  "file": "豌杂面.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%8C%E6%9D%82%E9%9D%A2.jpg",
+  "artist": "木下^ 俱欢颜*",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 375
  },
  "wiki/chongsheng-santa": {
   "spec": "崇圣寺三塔",
@@ -4561,6 +4728,18 @@
   "w": 640,
   "h": 416
  },
+ "wiki/dazu-shike": {
+  "spec": "大足石刻",
+  "qid": "Q651278",
+  "label": "大足石刻",
+  "desc": "",
+  "file": "大足石刻.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B6%B3%E7%9F%B3%E5%88%BB.JPG",
+  "artist": "Gisling",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 424
+ },
  "wiki/dengxiaoping": {
   "spec": "邓小平",
   "qid": "Q16977",
@@ -4618,6 +4797,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/diaoyucheng": {
+  "spec": "File:Diaoyu Fortress, 2017-09-23 41.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Diaoyu Fortress, 2017-09-23 41.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_41.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/diaoyucheng/1": {
+  "spec": "File:Diaoyu Fortress, 2017-09-23 41.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Diaoyu Fortress, 2017-09-23 41.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_41.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/diaoyucheng/2": {
+  "spec": "File:Diaoyu Fortress, 2017-09-23 15.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Diaoyu Fortress, 2017-09-23 15.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_15.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 958
  },
  "wiki/dongporou": {
   "spec": "东坡肉",
@@ -5096,6 +5308,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 400
+ },
+ "wiki/fuling-zhacai": {
+  "spec": "榨菜",
+  "qid": "Q1515130",
+  "label": "榨菜",
+  "desc": "食品",
+  "file": "Tsa Tsai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsa_Tsai.jpg",
+  "artist": "No machine-readable author provided. Rainer Zenz assumed (based on copyright cla",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 534
  },
  "wiki/goujian": {
   "spec": "越王勾践剑",
@@ -5594,6 +5818,51 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/hongyadong": {
+  "spec": "洪崖洞",
+  "qid": "Q32171478",
+  "label": "洪崖洞",
+  "desc": "重庆商业街区",
+  "file": "Hongya Cave 20180520.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hongya_Cave_20180520.jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/hongyan": {
+  "spec": "File:渣滓洞监狱全景.jpg",
+  "label": "",
+  "desc": "",
+  "file": "渣滓洞监狱全景.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%A3%E6%BB%93%E6%B4%9E%E7%9B%91%E7%8B%B1%E5%85%A8%E6%99%AF.jpg",
+  "artist": "Fxqf",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 125
+ },
+ "wiki/hongyan/1": {
+  "spec": "File:渣滓洞监狱全景.jpg",
+  "label": "",
+  "desc": "",
+  "file": "渣滓洞监狱全景.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%A3%E6%BB%93%E6%B4%9E%E7%9B%91%E7%8B%B1%E5%85%A8%E6%99%AF.jpg",
+  "artist": "Fxqf",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 125
+ },
+ "wiki/hongyan/2": {
+  "spec": "File:渣滓洞景点入口.jpg",
+  "label": "",
+  "desc": "",
+  "file": "渣滓洞景点入口.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%A3%E6%BB%93%E6%B4%9E%E6%99%AF%E7%82%B9%E5%85%A5%E5%8F%A3.jpg",
+  "artist": "Fxqf",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 1138
  },
  "wiki/huaguofeng": {
   "spec": "华国锋",
@@ -6284,6 +6553,18 @@
   "license": "CC0",
   "w": 640,
   "h": 426
+ },
+ "wiki/jialingjiang": {
+  "spec": "嘉陵江",
+  "qid": "Q1045185",
+  "label": "嘉陵江",
+  "desc": "长江支流",
+  "file": "Jialing river.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jialing_river.jpg",
+  "artist": "Harveychl at English Wikipedia",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
  },
  "wiki/jianbing": {
   "spec": "File:Shandong miscellaneous grain pancake shop.jpg",
@@ -7305,6 +7586,40 @@
   "w": 640,
   "h": 480
  },
+ "wiki/limadou": {
+  "spec": "利玛窦",
+  "qid": "Q233340",
+  "label": "利玛窦",
+  "desc": "意大利耶穌會傳教士",
+  "file": "利玛窦像，游文辉绘.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg",
+  "artist": "Chinese brother Emmanuel Pereira (born Yu Wen-hui 游文辉)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 824
+ },
+ "wiki/limadou/1": {
+  "spec": "File:Ricci Guangqi 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ricci Guangqi 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ricci_Guangqi_2.jpg",
+  "artist": "Kircher, Athanasius, 1602-1680.",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 956
+ },
+ "wiki/limadou/2": {
+  "spec": "File:Tomb of Matteo Ricci.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tomb of Matteo Ricci.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Matteo_Ricci.jpg",
+  "artist": "snowyowls",
+  "license": "CC BY-SA 1.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/linbiao": {
   "spec": "林彪",
   "qid": "Q315475",
@@ -7829,6 +8144,39 @@
   "w": 640,
   "h": 360
  },
+ "wiki/luzuofu": {
+  "spec": "File:卢作孚.png",
+  "label": "",
+  "desc": "",
+  "file": "卢作孚.png",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%A2%E4%BD%9C%E5%AD%9A.png",
+  "artist": "《工读试刊》",
+  "license": "Public domain",
+  "w": 161,
+  "h": 159
+ },
+ "wiki/luzuofu/1": {
+  "spec": "File:1935 民生实业公司 卢作孚.png",
+  "label": "",
+  "desc": "",
+  "file": "1935 民生实业公司 卢作孚.png",
+  "page": "https://commons.wikimedia.org/wiki/File:1935_%E6%B0%91%E7%94%9F%E5%AE%9E%E4%B8%9A%E5%85%AC%E5%8F%B8_%E5%8D%A2%E4%BD%9C%E5%AD%9A.png",
+  "artist": "《工读试刊》",
+  "license": "Public domain",
+  "w": 500,
+  "h": 677
+ },
+ "wiki/luzuofu/2": {
+  "spec": "File:1937年 时任四川建设厅厅长的卢作孚视察北碚.png",
+  "label": "",
+  "desc": "",
+  "file": "1937年 时任四川建设厅厅长的卢作孚视察北碚.png",
+  "page": "https://commons.wikimedia.org/wiki/File:1937%E5%B9%B4_%E6%97%B6%E4%BB%BB%E5%9B%9B%E5%B7%9D%E5%BB%BA%E8%AE%BE%E5%8E%85%E5%8E%85%E9%95%BF%E7%9A%84%E5%8D%A2%E4%BD%9C%E5%AD%9A%E8%A7%86%E5%AF%9F%E5%8C%97%E7%A2%9A.png",
+  "artist": "《北碚月刊》",
+  "license": "Public domain",
+  "w": 640,
+  "h": 446
+ },
  "wiki/lvshui-qingshan": {
   "spec": "File:Yucun, Anji-20180729.jpg",
   "label": "",
@@ -8104,6 +8452,39 @@
   "license": "CC BY-SA 3.0",
   "w": 250,
   "h": 366
+ },
+ "wiki/menghuo": {
+  "spec": "File:Meng Huo Qing dynasty illustration.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Meng Huo Qing dynasty illustration.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meng_Huo_Qing_dynasty_illustration.jpg",
+  "artist": "Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 435
+ },
+ "wiki/menghuo/1": {
+  "spec": "File:Meng Huo Qing dynasty illustration.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Meng Huo Qing dynasty illustration.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meng_Huo_Qing_dynasty_illustration.jpg",
+  "artist": "Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 435
+ },
+ "wiki/menghuo/2": {
+  "spec": "File:MengHuo.jpg",
+  "label": "",
+  "desc": "",
+  "file": "MengHuo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MengHuo.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 687
  },
  "wiki/mengzi": {
   "spec": "孟子",
@@ -8492,6 +8873,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/peidu": {
+  "spec": "File:轟炸重慶.jpg",
+  "label": "",
+  "desc": "",
+  "file": "轟炸重慶.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%BD%9F%E7%82%B8%E9%87%8D%E6%85%B6.jpg",
+  "artist": "Asahi Shimbun",
+  "license": "Public domain",
+  "w": 450,
+  "h": 355
+ },
+ "wiki/peidu/1": {
+  "spec": "File:轟炸重慶.jpg",
+  "label": "",
+  "desc": "",
+  "file": "轟炸重慶.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%BD%9F%E7%82%B8%E9%87%8D%E6%85%B6.jpg",
+  "artist": "Asahi Shimbun",
+  "license": "Public domain",
+  "w": 450,
+  "h": 355
+ },
+ "wiki/peidu/2": {
+  "spec": "File:Jiefangbei (People's Liberation Monument).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jiefangbei (People's Liberation Monument).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiefangbei_(People%27s_Liberation_Monument).jpg",
+  "artist": "Juukeihc",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 757
  },
  "wiki/penglaige": {
   "spec": "File:Penglai Pavilion viewed from the southeast.jpg",
@@ -8975,6 +9389,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/qinliangyu": {
+  "spec": "File:秦良玉.jpg",
+  "label": "",
+  "desc": "",
+  "file": "秦良玉.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E8%89%AF%E7%8E%89.jpg",
+  "artist": "清叶衍兰绘",
+  "license": "Public domain",
+  "w": 640,
+  "h": 977
+ },
+ "wiki/qinliangyu/1": {
+  "spec": "File:秦良玉.jpg",
+  "label": "",
+  "desc": "",
+  "file": "秦良玉.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E8%89%AF%E7%8E%89.jpg",
+  "artist": "清叶衍兰绘",
+  "license": "Public domain",
+  "w": 640,
+  "h": 977
+ },
+ "wiki/qinliangyu/2": {
+  "spec": "File:古今百美圖之秦良玉（One hundred beauties Qin Liangyu）.png",
+  "label": "",
+  "desc": "",
+  "file": "古今百美圖之秦良玉（One hundred beauties Qin Liangyu）.png",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E4%BB%8A%E7%99%BE%E7%BE%8E%E5%9C%96%E4%B9%8B%E7%A7%A6%E8%89%AF%E7%8E%89%EF%BC%88One_hundred_beauties_Qin_Liangyu%EF%BC%89.png",
+  "artist": "Wu Youru(died c. 1893)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 514
  },
  "wiki/qinshihuang": {
   "spec": "秦始皇",
@@ -9989,6 +10436,18 @@
   "w": 640,
   "h": 349
  },
+ "wiki/tiansheng-sanqiao": {
+  "spec": "天生三桥",
+  "qid": "Q7797661",
+  "label": "天生三桥",
+  "desc": "",
+  "file": "Wulongtianshengsanqiao.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Wulongtianshengsanqiao.JPG",
+  "artist": "Brookqi",
+  "license": "Public domain",
+  "w": 640,
+  "h": 425
+ },
  "wiki/tiantan": {
   "spec": "天坛",
   "qid": "Q125445",
@@ -10437,6 +10896,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/wujiang-river": {
+  "spec": "乌江",
+  "qid": "Q1515792",
+  "label": "乌江",
+  "desc": "中国西南地区河流",
+  "file": "Voa chinese Wu-River 29jun10 300.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Voa_chinese_Wu-River_29jun10_300.jpg",
+  "artist": "VOA美国之音张楠",
+  "license": "Public domain",
+  "w": 250,
+  "h": 187
  },
  "wiki/wulingyuan": {
   "spec": "武陵源",
@@ -12036,6 +12507,39 @@
   "w": 640,
   "h": 425
  },
+ "wiki/zhangfei": {
+  "spec": "File:Zhang Fei Temple 02.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Fei Temple 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Fei_Temple_02.jpg",
+  "artist": "STW932",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/zhangfei/1": {
+  "spec": "File:阆中张桓侯祠后部张飞墓冢.jpg",
+  "label": "",
+  "desc": "",
+  "file": "阆中张桓侯祠后部张飞墓冢.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%98%86%E4%B8%AD%E5%BC%A0%E6%A1%93%E4%BE%AF%E7%A5%A0%E5%90%8E%E9%83%A8%E5%BC%A0%E9%A3%9E%E5%A2%93%E5%86%A2.jpg",
+  "artist": "历史研究",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/zhangfei/2": {
+  "spec": "File:Zhang Fei Temple 04.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Fei Temple 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Fei_Temple_04.jpg",
+  "artist": "STW932",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/zhangheng": {
   "spec": "File:20251004 Tomb of Zhang Heng 05.jpg",
   "label": "",
@@ -12550,6 +13054,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 1042
+ },
+ "wiki/zourong": {
+  "spec": "File:Zou Rong Portrait.png",
+  "label": "",
+  "desc": "",
+  "file": "Zou Rong Portrait.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Zou_Rong_Portrait.png",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 350
+ },
+ "wiki/zourong/1": {
+  "spec": "File:Zou Rong Portrait.png",
+  "label": "",
+  "desc": "",
+  "file": "Zou Rong Portrait.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Zou_Rong_Portrait.png",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 350
+ },
+ "wiki/zourong/2": {
+  "spec": "File:1924年清明节章炳麟偕李根源、章士钊等前往华泾祭奠革命先烈邹容。同去的还有于右任、田桐、张继、曾道、吴秉钧、吴庶咸、 黄次九、 吴剑秋、丘志云、童子钧、童显汉、刘.jpg",
+  "label": "",
+  "desc": "",
+  "file": "1924年清明节章炳麟偕李根源、章士钊等前往华泾祭奠革命先烈邹容。同去的还有于右任、田桐、张继、曾道、吴秉钧、吴庶咸、 黄次九、 吴剑秋、丘志云、童子钧、童显汉、刘.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1924%E5%B9%B4%E6%B8%85%E6%98%8E%E8%8A%82%E7%AB%A0%E7%82%B3%E9%BA%9F%E5%81%95%E6%9D%8E%E6%A0%B9%E6%BA%90%E3%80%81%E7%AB%A0%E5%A3%AB%E9%92%8A%E7%AD%89%E5%89%8D%E5%BE%80%E5%8D%8E%E6%B3%BE%E7%A5%AD%E5%A5%A0%E9%9D%A9%E5%91%BD%E5%85%88%E7%83%88%E9%82%B9%E5%AE%B9%E3%80%82%E5%90%8C%E5%8E%BB%E7%9A%84%E8%BF%98%E6%9C%89%E4%BA%8E%E5%8F%B3%E4%BB%BB%E3%80%81%E7%94%B0%E6%A1%90%E3%80%81%E5%BC%A0%E7%BB%A7%E3%80%81%E6%9B%BE%E9%81%93%E3%80%81%E5%90%B4%E7%A7%89%E9%92%A7%E3%80%81%E5%90%B4%E5%BA%B6%E5%92%B8%E3%80%81_%E9%BB%84%E6%AC%A1%E4%B9%9D%E3%80%81_%E5%90%B4%E5%89%91%E7%A7%8B%E3%80%81%E4%B8%98%E5%BF%97%E4%BA%91%E3%80%81%E7%AB%A5%E5%AD%90%E9%92%A7%E3%80%81%E7%AB%A5%E6%98%BE%E6%B1%89%E3%80%81%E5%88%98.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 327
  },
  "wiki/zuiwengting": {
   "spec": "醉翁亭",
