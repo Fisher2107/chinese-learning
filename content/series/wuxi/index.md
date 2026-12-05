@@ -25,6 +25,16 @@ sources:
   - { title: "CGTN: How Wuhan became famous for Japan's iconic flower (2020-08-15)", url: "https://news.cgtn.com/news/2020-08-15/How-Wuhan-becomes-famous-for-Japan-s-iconic-flower-SYzYoNTdks/index.html" }
   - { title: "环球网：2026无锡国际月·国际赏樱周植树（2026-03）", url: "https://media.huanqiu.com/article/4QvBJ8Ee4O4" }
   - { title: "维基百科：无锡市（地名由来）", url: "https://zh.wikipedia.org/wiki/无锡市" }
+  - { title: "NBC News (AP): Algae smother Chinese lake, millions panic (2007-05-31)", url: "https://www.nbcnews.com/id/wbna18959222" }
+  - { title: "Yale E360: On Lake Taihu, China moves to battle massive algae blooms (2011-07-21)", url: "https://e360.yale.edu/features/on_lake_taihu_china_moves_to_battle_massive_algae_blooms" }
+  - { title: "新华网（人民日报）：太湖“年轻”了（2017-12-31）", url: "https://www.xinhuanet.com/politics/2017-12/31/c_1122190571.htm" }
+  - { title: "人民政协网（新华社）：同饮一湖水：太湖流域河长制建设综述（2018-01-04）", url: "https://www.rmzxw.com.cn/c/2018-01-04/1921721.shtml" }
+  - { title: "中国政府网：中办国办印发《关于全面推行河长制的意见》（2016-12-11）", url: "https://www.gov.cn/zhengce/2016-12/11/content_5146628.htm" }
+  - { title: "人民日报：守一湖好水 护万顷碧波（2023-03-21）", url: "https://paper.people.com.cn/rmrb/html/2023-03/21/nw.D110000renmrb_20230321_1-15.htm" }
+  - { title: "新华网：从无锡感知十八载太湖治理之变（2026-01-28）", url: "https://www.news.cn/local/20260128/7c6ba9928c5340f582ac7409e03b1bd9/c.html" }
+  - { title: "扬子晚报（无锡日报）：太湖安全度夏迎接大考（2025-05-29）", url: "https://www.yzwb.net/news/jiangsu/wuxi/202505/t20250529_213849.html" }
+  - { title: "澎湃：人均GDP超20万元的城市增至11个", url: "https://www.thepaper.cn/newsDetail_forward_33120370" }
+  - { title: "人民日报：国家级非遗无锡惠山泥人（2023-04-18）", url: "https://paper.people.com.cn/rmrbwap/html/2023-04/18/nw.D110000renmrb_20230418_1-12.htm" }
 inspiration:
   - https://www.instagram.com/p/DfH6p1FOma2/
 ---
