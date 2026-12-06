@@ -46,6 +46,18 @@
   "w": 640,
   "h": 426
  },
+ "city/baise": {
+  "spec": "Q571949?",
+  "qid": "Q571949",
+  "label": "百色市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "百色市右江區中山橋 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BE%E8%89%B2%E5%B8%82%E5%8F%B3%E6%B1%9F%E5%8D%80%E4%B8%AD%E5%B1%B1%E6%A9%8B_2013.jpg",
+  "artist": "PanShiBo",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/baoding": {
   "spec": "直隶总督署",
   "qid": "Q17040584",
@@ -92,6 +104,18 @@
   "license": "CC BY 3.0",
   "w": 640,
   "h": 480
+ },
+ "city/beihai": {
+  "spec": "涠洲岛",
+  "qid": "Q749662",
+  "label": "涠洲岛",
+  "desc": "广西的一座岛屿",
+  "file": "Church of shengtang village Weizhou Island.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_shengtang_village_Weizhou_Island.jpg",
+  "artist": "Icefox06",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 800
  },
  "city/bengbu": {
   "spec": "Q360069?",
@@ -236,6 +260,17 @@
   "license": "Public domain",
   "w": 640,
   "h": 480
+ },
+ "city/chongzuo": {
+  "spec": "File:Full Sight for Detian Waterfalls & Ban Gioc Waterfalls.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Full Sight for Detian Waterfalls & Ban Gioc Waterfalls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_Sight_for_Detian_Waterfalls_%26_Ban_Gioc_Waterfalls.jpg",
+  "artist": "PQ77wd",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 253
  },
  "city/chuxiong": {
   "spec": "Q999163?",
@@ -449,6 +484,18 @@
   "w": 640,
   "h": 268
  },
+ "city/fangchenggang": {
+  "spec": "Q571712?",
+  "qid": "Q571712",
+  "label": "防城港市",
+  "desc": "中國廣西壯族自治區的地級市",
+  "file": "亲水湾小区看防城区 - panoramio (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%B2%E6%B0%B4%E6%B9%BE%E5%B0%8F%E5%8C%BA%E7%9C%8B%E9%98%B2%E5%9F%8E%E5%8C%BA_-_panoramio_(5).jpg",
+  "artist": "锟哥",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/fenghuang": {
   "spec": "凤凰古城",
   "qid": "Q132776323",
@@ -543,6 +590,30 @@
   "w": 640,
   "h": 853
  },
+ "city/guigang": {
+  "spec": "Q571808?",
+  "qid": "Q571808",
+  "label": "贵港市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "Guiping city skyline 2019 (9).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guiping_city_skyline_2019_(9).jpg",
+  "artist": "STW932",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/guilin": {
+  "spec": "象鼻山",
+  "qid": "Q5359378",
+  "label": "象鼻山",
+  "desc": "桂林的景点",
+  "file": "Xiangshan Scenic Area 89468-Guilin (31130832628).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89468-Guilin_(31130832628).jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 404
+ },
  "city/guiyang": {
   "spec": "甲秀楼",
   "qid": "Q15934153",
@@ -602,6 +673,18 @@
   "w": 640,
   "h": 426
  },
+ "city/hechi": {
+  "spec": "Q572089?",
+  "qid": "Q572089",
+  "label": "河池市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "Hechi from QianAn Hotel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hechi_from_QianAn_Hotel.jpg",
+  "artist": "Alexceltare2",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/hefei": {
   "spec": "包公园",
   "qid": "Q64767387",
@@ -647,6 +730,18 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 335
+ },
+ "city/hezhou": {
+  "spec": "Q572014?",
+  "qid": "Q572014",
+  "label": "贺州市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "贺州市一角.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%B7%9E%E5%B8%82%E4%B8%80%E8%A7%92.JPG",
+  "artist": "义伍村",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 330
  },
  "city/hongcun": {
   "spec": "宏村",
@@ -966,6 +1061,18 @@
   "w": 640,
   "h": 425
  },
+ "city/laibin": {
+  "spec": "Q572140?",
+  "qid": "Q572140",
+  "label": "来宾市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "登高远望 - panoramio - jiang-wen-jie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BB%E9%AB%98%E8%BF%9C%E6%9C%9B_-_panoramio_-_jiang-wen-jie.jpg",
+  "artist": "jiang-wen-jie",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 332
+ },
  "city/lanzhou": {
   "spec": "中山桥 (兰州)",
   "qid": "Q197892",
@@ -1081,6 +1188,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 368
+ },
+ "city/liuzhou": {
+  "spec": "Q38968?",
+  "qid": "Q38968",
+  "label": "柳州市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "Liuzhou City seen from Ma'an Mountain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liuzhou_City_seen_from_Ma%27an_Mountain.jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 446
  },
  "city/longyan": {
   "spec": "承启楼",
@@ -1260,6 +1379,18 @@
   "w": 640,
   "h": 853
  },
+ "city/nanning": {
+  "spec": "Q179608?",
+  "qid": "Q179608",
+  "label": "南宁市",
+  "desc": "中国广西首府、地级市",
+  "file": "Nanning Seen from Longxiang Tower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanning_Seen_from_Longxiang_Tower.jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/nanping": {
   "spec": "Q68534?",
   "qid": "Q68534",
@@ -1435,6 +1566,17 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "city/qinzhou": {
+  "spec": "File:San xuan tang 三宣堂.jpg",
+  "label": "",
+  "desc": "",
+  "file": "San xuan tang 三宣堂.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:San_xuan_tang_%E4%B8%89%E5%AE%A3%E5%A0%82.jpg",
+  "artist": "奔流沙",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 375
  },
  "city/qiqihaer": {
   "spec": "丹顶鹤",
@@ -1956,6 +2098,18 @@
   "w": 640,
   "h": 480
  },
+ "city/wuzhou": {
+  "spec": "Q571652?",
+  "qid": "Q571652",
+  "label": "梧州市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "Wuzhou Riverfront (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wuzhou_Riverfront_(2).jpg",
+  "artist": "STW932",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/xiamen": {
   "spec": "厦门大学",
   "qid": "Q1153539",
@@ -2181,6 +2335,18 @@
   "w": 640,
   "h": 360
  },
+ "city/yangshuo": {
+  "spec": "阳朔县",
+  "qid": "Q31358",
+  "label": "阳朔县",
+  "desc": "中国广西壮族自治区桂林市下辖县",
+  "file": "1 aerial yangshuo panorama 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg",
+  "artist": "Chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 292
+ },
  "city/yangzhou": {
   "spec": "瘦西湖",
   "qid": "Q3215751",
@@ -2271,6 +2437,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "city/yulin": {
+  "spec": "Q571918?",
+  "qid": "Q571918",
+  "label": "玉林市",
+  "desc": "中国广西壮族自治区的地级市",
+  "file": "鬱林 清寧路 教育中路 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%AC%B1%E6%9E%97_%E6%B8%85%E5%AF%A7%E8%B7%AF_%E6%95%99%E8%82%B2%E4%B8%AD%E8%B7%AF_2013.jpg",
+  "artist": "PanShiBo",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/yulin-shaanxi": {
   "spec": "镇北台",
@@ -4222,6 +4400,29 @@
   "w": 640,
   "h": 480
  },
+ "wiki/chengyang-qiao": {
+  "spec": "程阳永济桥",
+  "qid": "Q2035546",
+  "label": "程阳永济桥",
+  "desc": "",
+  "file": "程阳永济桥3 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A8%8B%E9%98%B3%E6%B0%B8%E6%B5%8E%E6%A1%A53_(cropped).jpg",
+  "artist": "三猎",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 273
+ },
+ "wiki/chengyang-qiao/1": {
+  "spec": "File:程阳风雨桥 - panoramio (3).jpg",
+  "label": "",
+  "desc": "",
+  "file": "程阳风雨桥 - panoramio (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A8%8B%E9%98%B3%E9%A3%8E%E9%9B%A8%E6%A1%A5_-_panoramio_(3).jpg",
+  "artist": "jiang-wen-jie",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 333
+ },
  "wiki/chenjiaci": {
   "spec": "陈家祠",
   "qid": "Q5090739",
@@ -4267,6 +4468,39 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 667
+ },
+ "wiki/chenyinke": {
+  "spec": "File:Chen Yinke.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chen Yinke.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chen_Yinke.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 364
+ },
+ "wiki/chenyinke/1": {
+  "spec": "File:1947年王力教授与陈寅恪在岭南大学陈家门前合影.jpg",
+  "label": "",
+  "desc": "",
+  "file": "1947年王力教授与陈寅恪在岭南大学陈家门前合影.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1947%E5%B9%B4%E7%8E%8B%E5%8A%9B%E6%95%99%E6%8E%88%E4%B8%8E%E9%99%88%E5%AF%85%E6%81%AA%E5%9C%A8%E5%B2%AD%E5%8D%97%E5%A4%A7%E5%AD%A6%E9%99%88%E5%AE%B6%E9%97%A8%E5%89%8D%E5%90%88%E5%BD%B1.jpg",
+  "artist": "王缉志",
+  "license": "Public domain",
+  "w": 330,
+  "h": 434
+ },
+ "wiki/chenyinke/2": {
+  "spec": "File:陈寅恪墓 2017-08-08.jpg",
+  "label": "",
+  "desc": "",
+  "file": "陈寅恪墓 2017-08-08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%99%88%E5%AF%85%E6%81%AA%E5%A2%93_2017-08-08.jpg",
+  "artist": "Nbfreeh",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/chibi-zhizhan": {
   "spec": "File:Chibi.jpg",
@@ -4775,6 +5009,39 @@
   "w": 640,
   "h": 426
  },
+ "wiki/detian-pubu": {
+  "spec": "File:Detian - Ban Gioc waterfall.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Detian - Ban Gioc waterfall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detian_-_Ban_Gioc_waterfall.jpg",
+  "artist": "Dcpeets",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/detian-pubu/1": {
+  "spec": "File:Detian waterfall (378517965).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Detian waterfall (378517965).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detian_waterfall_(378517965).jpg",
+  "artist": "B_cool from SIN, Singapore",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 286
+ },
+ "wiki/di-qing": {
+  "spec": "File:Ti Ching.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ti Ching.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ti_Ching.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 500,
+  "h": 913
+ },
  "wiki/dianchi": {
   "spec": "滇池",
   "qid": "Q83640",
@@ -5263,6 +5530,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/fengzicai": {
+  "spec": "File:Feng Zicai.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Feng Zicai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Feng_Zicai.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 375
+ },
+ "wiki/fengzicai/1": {
+  "spec": "File:Zhen Nan Guan-Victory.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhen Nan Guan-Victory.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhen_Nan_Guan-Victory.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 246
+ },
+ "wiki/fengzicai/2": {
+  "spec": "File:Youyi Guan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Youyi Guan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Youyi_Guan.jpg",
+  "artist": "Jidanni . Taken with assistance of DENG Yingyu 鄧盈玉.",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 375
+ },
  "wiki/fotiaoqiang": {
   "spec": "佛跳墙",
   "qid": "Q1133123",
@@ -5482,6 +5782,28 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/guilin-mifen": {
+  "spec": "File:桂林米粉(Guilin Rice Noodle ).jpg",
+  "label": "",
+  "desc": "",
+  "file": "桂林米粉(Guilin Rice Noodle ).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%A1%82%E6%9E%97%E7%B1%B3%E7%B2%89(Guilin_Rice_Noodle_).jpg",
+  "artist": "Flickr user gigijin",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/guilin-mifen/1": {
+  "spec": "File:空明西路桂粉友记 卤菜粉.jpg",
+  "label": "",
+  "desc": "",
+  "file": "空明西路桂粉友记 卤菜粉.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A9%BA%E6%98%8E%E8%A5%BF%E8%B7%AF%E6%A1%82%E7%B2%89%E5%8F%8B%E8%AE%B0_%E5%8D%A4%E8%8F%9C%E7%B2%89.jpg",
+  "artist": "沈澄心",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
  },
  "wiki/gulangyu": {
   "spec": "鼓浪屿",
@@ -6107,6 +6429,28 @@
   "license": "CC BY 2.5",
   "w": 640,
   "h": 960
+ },
+ "wiki/huashan-yanhua": {
+  "spec": "File:Zuojiang Huashan Rock Art (53564116647).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zuojiang Huashan Rock Art (53564116647).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuojiang_Huashan_Rock_Art_(53564116647).jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/huashan-yanhua/1": {
+  "spec": "File:Zuojiang Huashan Rock Art (53565290489).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zuojiang Huashan Rock Art (53565290489).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuojiang_Huashan_Rock_Art_(53565290489).jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 910
  },
  "wiki/huatuo": {
   "spec": "华佗",
@@ -7586,6 +7930,28 @@
   "w": 640,
   "h": 480
  },
+ "wiki/lijiang-he": {
+  "spec": "File:Li River cruise from Guilin to Yangshuo.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Li River cruise from Guilin to Yangshuo.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_River_cruise_from_Guilin_to_Yangshuo.JPG",
+  "artist": "Flora-Victoria",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/lijiang-he/1": {
+  "spec": "File:1 li jiang guilin yangshuo 2011.jpg",
+  "label": "",
+  "desc": "",
+  "file": "1 li jiang guilin yangshuo 2011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_li_jiang_guilin_yangshuo_2011.jpg",
+  "artist": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 424
+ },
  "wiki/limadou": {
   "spec": "利玛窦",
   "qid": "Q233340",
@@ -7891,6 +8257,28 @@
   "w": 640,
   "h": 442
  },
+ "wiki/liusanjie": {
+  "spec": "File:Liu Sanjie memorial statue.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liu Sanjie memorial statue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liu_Sanjie_memorial_statue.jpg",
+  "artist": "Emily Khine",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 451
+ },
+ "wiki/liusanjie/1": {
+  "spec": "File:Liu-Sanjie Show Dagny 01.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Liu-Sanjie Show Dagny 01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Liu-Sanjie_Show_Dagny_01.JPG",
+  "artist": "Immanuel Giel",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/liusi": {
   "spec": "File:Tiananmen Square 2.jpg",
   "label": "",
@@ -7926,6 +8314,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liuyongfu": {
+  "spec": "File:Liu Yongfu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liu Yongfu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liu_Yongfu.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 377
+ },
+ "wiki/liuyongfu/1": {
+  "spec": "File:Black Flag ambush.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Black Flag ambush.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Flag_ambush.jpg",
+  "artist": "Charles-Lucien Huard",
+  "license": "Public domain",
+  "w": 640,
+  "h": 682
+ },
+ "wiki/liuyongfu/2": {
+  "spec": "File:三宣堂 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "三宣堂 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%AE%A3%E5%A0%82_2.jpg",
+  "artist": "奔流沙",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 375
+ },
  "wiki/liuzongyuan": {
   "spec": "柳宗元",
   "qid": "Q337773",
@@ -7960,6 +8381,28 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liyu": {
+  "spec": "File:Li Yu scth.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Li Yu scth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Yu_scth.jpg",
+  "artist": "Wang Qi (1529 - 1612)",
+  "license": "Public domain",
+  "w": 330,
+  "h": 492
+ },
+ "wiki/liyu/1": {
+  "spec": "File:Li Yu Lidai Junchen Huaxiang.GIF",
+  "label": "",
+  "desc": "",
+  "file": "Li Yu Lidai Junchen Huaxiang.GIF",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Yu_Lidai_Junchen_Huaxiang.GIF",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 525
+ },
  "wiki/lizhi": {
   "spec": "荔枝",
   "qid": "Q13182",
@@ -7971,6 +8414,50 @@
   "license": "CC BY 3.0 us",
   "w": 640,
   "h": 480
+ },
+ "wiki/lizongren": {
+  "spec": "File:Li Zongren.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Li Zongren.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Zongren.jpg",
+  "artist": "Unknown; scanned by 天竺鼠 ( talk ) 15:47, 11 January 2011 (UTC)",
+  "license": "Public domain",
+  "w": 250,
+  "h": 379
+ },
+ "wiki/lizongren/1": {
+  "spec": "File:Li Zongren at Tai'erzhuang.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Li Zongren at Tai'erzhuang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Li_Zongren_at_Tai%27erzhuang.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 332
+ },
+ "wiki/longji-titian": {
+  "spec": "File:Longji Rice Terraces 004.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Longji Rice Terraces 004.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Longji_Rice_Terraces_004.jpg",
+  "artist": "Rutger van der Maar",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 463
+ },
+ "wiki/longji-titian/1": {
+  "spec": "File:Longji Rice Terraces 002.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Longji Rice Terraces 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Longji_Rice_Terraces_002.jpg",
+  "artist": "Rutger van der Maar",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 464
  },
  "wiki/longjingcha": {
   "spec": "File:Longjing Tea field, Dragon Well area, Meijiawu China.jpg",
@@ -8050,6 +8537,28 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 960
+ },
+ "wiki/luosifen": {
+  "spec": "File:Luosifen at Guangya, Liuzhou (20190420141814).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Luosifen at Guangya, Liuzhou (20190420141814).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luosifen_at_Guangya,_Liuzhou_(20190420141814).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 431
+ },
+ "wiki/luosifen/1": {
+  "spec": "File:Luosifen with egg (20150423180848).JPG",
+  "label": "",
+  "desc": "",
+  "file": "Luosifen with egg (20150423180848).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Luosifen_with_egg_(20150423180848).JPG",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/luoyang-mudan": {
   "spec": "File:Wangcheng park during the Peony festival.jpg",
@@ -8826,6 +9335,39 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 409
+ },
+ "wiki/nongzhigao": {
+  "spec": "File:儂智高過關圖.jpg",
+  "label": "",
+  "desc": "",
+  "file": "儂智高過關圖.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%84%82%E6%99%BA%E9%AB%98%E9%81%8E%E9%97%9C%E5%9C%96.jpg",
+  "artist": "Liu Jun (劉俊)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 619
+ },
+ "wiki/nongzhigao/1": {
+  "spec": "File:儂智高過關圖.jpg",
+  "label": "",
+  "desc": "",
+  "file": "儂智高過關圖.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%84%82%E6%99%BA%E9%AB%98%E9%81%8E%E9%97%9C%E5%9C%96.jpg",
+  "artist": "Liu Jun (劉俊)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 619
+ },
+ "wiki/nongzhigao/2": {
+  "spec": "File:Flickr. Chùa Phật Tích Trúc Lâm, Bản Giốc, 02-04-2015 (3) Tượng ngài Nông Trí Cao.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Flickr. Chùa Phật Tích Trúc Lâm, Bản Giốc, 02-04-2015 (3) Tượng ngài Nông Trí Cao.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr._Ch%C3%B9a_Ph%E1%BA%ADt_T%C3%ADch_Tr%C3%BAc_L%C3%A2m,_B%E1%BA%A3n_Gi%E1%BB%91c,_02-04-2015_(3)_T%C6%B0%E1%BB%A3ng_ng%C3%A0i_N%C3%B4ng_Tr%C3%AD_Cao.jpg",
+  "artist": "Phạm Quang Sơn",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 853
  },
  "wiki/oujiang": {
   "spec": "瓯江",
@@ -10472,6 +11014,28 @@
   "w": 640,
   "h": 480
  },
+ "wiki/tonggu": {
+  "spec": "File:Eastern Han Bronze Drum 2a.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Eastern Han Bronze Drum 2a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Drum_2a.jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tonggu/1": {
+  "spec": "File:Warring States Bronze Drum 1a.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Warring States Bronze Drum 1a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Drum_1a.jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/tudi-gaige": {
   "spec": "刘氏庄园",
   "qid": "Q10938219",
@@ -10643,6 +11207,28 @@
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 396
+ },
+ "wiki/washi-furen": {
+  "spec": "File:Ming dynasty calvalry and officers from 倭寇图卷.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ming dynasty calvalry and officers from 倭寇图卷.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ming_dynasty_calvalry_and_officers_from_%E5%80%AD%E5%AF%87%E5%9B%BE%E5%8D%B7.jpg",
+  "artist": "Qiu Ying",
+  "license": "Public domain",
+  "w": 640,
+  "h": 402
+ },
+ "wiki/washi-furen/1": {
+  "spec": "File:倭寇图卷.旧题.明.仇英绘.绢本着色.41810X2822像素.东京大学史料编纂所藏.jpg",
+  "label": "",
+  "desc": "",
+  "file": "倭寇图卷.旧题.明.仇英绘.绢本着色.41810X2822像素.东京大学史料编纂所藏.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%80%AD%E5%AF%87%E5%9B%BE%E5%8D%B7.%E6%97%A7%E9%A2%98.%E6%98%8E.%E4%BB%87%E8%8B%B1%E7%BB%98.%E7%BB%A2%E6%9C%AC%E7%9D%80%E8%89%B2.41810X2822%E5%83%8F%E7%B4%A0.%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%8F%B2%E6%96%99%E7%BC%96%E7%BA%82%E6%89%80%E8%97%8F.jpg",
+  "artist": "Qiu Ying",
+  "license": "Public domain",
+  "w": 640,
+  "h": 43
  },
  "wiki/weihe": {
   "spec": "File:Wei River (Xianyang Section) 2.jpg",
@@ -10921,6 +11507,28 @@
   "w": 640,
   "h": 323
  },
+ "wiki/wusangui": {
+  "spec": "File:Wu Sangui.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wu Sangui.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wu_Sangui.jpg",
+  "artist": "Author in Qing Dynasty",
+  "license": "Public domain",
+  "w": 283,
+  "h": 375
+ },
+ "wiki/wusangui/1": {
+  "spec": "File:Wu Sangui broadsword.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Wu Sangui broadsword.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Wu_Sangui_broadsword.JPG",
+  "artist": "Gisling",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/wusi-yundong": {
   "spec": "五四运动",
   "qid": "Q279790",
@@ -11186,6 +11794,28 @@
   "file": "张学良公馆大门.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%AD%A6%E8%89%AF%E5%85%AC%E9%A6%86%E5%A4%A7%E9%97%A8.jpg",
   "artist": "Kcx36",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xiangbishan": {
+  "spec": "File:Elephant Trunk Hill, Guilin.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Elephant Trunk Hill, Guilin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill,_Guilin.jpg",
+  "artist": "螺钉",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xiangbishan/1": {
+  "spec": "File:Elephant Trunk Hill, 2018.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Elephant Trunk Hill, 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill,_2018.jpg",
+  "artist": "Sevgonlernassau",
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
@@ -12972,6 +13602,28 @@
   "license": "Public domain",
   "w": 500,
   "h": 1655
+ },
+ "wiki/zhuangzu": {
+  "spec": "File:Zhuang women in Chongzuo.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhuang women in Chongzuo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhuang_women_in_Chongzuo.jpg",
+  "artist": "Kedibeder",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 315
+ },
+ "wiki/zhuangzu/1": {
+  "spec": "File:Zhuang dance01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhuang dance01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhuang_dance01.jpg",
+  "artist": "User:Vberger",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
  },
  "wiki/zhugeliang": {
   "spec": "诸葛亮",
