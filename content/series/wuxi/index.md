@@ -35,6 +35,15 @@ sources:
   - { title: "扬子晚报（无锡日报）：太湖安全度夏迎接大考（2025-05-29）", url: "https://www.yzwb.net/news/jiangsu/wuxi/202505/t20250529_213849.html" }
   - { title: "澎湃：人均GDP超20万元的城市增至11个", url: "https://www.thepaper.cn/newsDetail_forward_33120370" }
   - { title: "人民日报：国家级非遗无锡惠山泥人（2023-04-18）", url: "https://paper.people.com.cn/rmrbwap/html/2023-04/18/nw.D110000renmrb_20230418_1-12.htm" }
+  - { title: "维基百科：阿炳", url: "https://zh.wikipedia.org/wiki/阿炳" }
+  - { title: "Wikipedia: Abing", url: "https://en.wikipedia.org/wiki/Abing" }
+  - { title: "澎湃（黑陶《二泉映月：十六位亲见者忆阿炳》选摘）：阿炳最后的时光（2020-08-17）", url: "https://www.thepaper.cn/newsDetail_forward_8760258" }
+  - { title: "中国非物质文化遗产网：阿炳及《二泉映月》研究述评", url: "https://www.ihchina.cn/Article/Index/detail?id=8391" }
+  - { title: "Wikipedia: Second Spring under Heaven", url: "https://en.wikipedia.org/wiki/Second_Spring_under_Heaven" }
+  - { title: "澎湃：天下第二泉", url: "https://m.thepaper.cn/newsDetail_forward_30763857" }
+  - { title: "凤凰网（澎湃新闻）：小泽征尔：像小孩一样可爱的老先生（2024-02-09）", url: "https://news.ifeng.com/c/8X2XUArrUjJ" }
+  - { title: "维基百科：宜兴市", url: "https://zh.wikipedia.org/wiki/宜兴市" }
+  - { title: "中国非物质文化遗产网：宜兴紫砂陶制作技艺", url: "https://www.ihchina.cn/project_details/14261/" }
 inspiration:
   - https://www.instagram.com/p/DfH6p1FOma2/
 ---
