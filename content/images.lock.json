@@ -11,6 +11,18 @@
   "w": 640,
   "h": 480
  },
+ "city/ali": {
+  "spec": "冈仁波齐",
+  "qid": "Q229107",
+  "label": "冈仁波齐",
+  "desc": "西藏的一座山峰",
+  "file": "Kailash-Barkha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kailash-Barkha.jpg",
+  "artist": "Jean-Marie Hullot",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "city/ankang": {
   "spec": "瀛湖",
   "qid": "Q46718193",
@@ -176,6 +188,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "city/changdu": {
+  "spec": "Q1012419?",
+  "qid": "Q1012419",
+  "label": "昌都市",
+  "desc": "中国西藏自治区的一个地级市",
+  "file": "Chamdo Mekong.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamdo_Mekong.png",
+  "artist": "Jaryiahr Khan",
+  "license": "CC BY-SA 3.0",
+  "w": 250,
+  "h": 169
  },
  "city/changsha": {
   "spec": "橘子洲",
@@ -1178,6 +1202,18 @@
   "w": 640,
   "h": 480
  },
+ "city/linzhi": {
+  "spec": "南迦巴瓦峰",
+  "qid": "Q1050238",
+  "label": "南迦巴瓦峰",
+  "desc": "中国西藏山峰",
+  "file": "Namcha Barwa from the west.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg",
+  "artist": "Cherry933",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
  "city/lishui": {
   "spec": "File:云和梯田.jpg",
   "label": "",
@@ -1426,6 +1462,18 @@
   "w": 640,
   "h": 960
  },
+ "city/naqu": {
+  "spec": "Q1012460?",
+  "qid": "Q1012460",
+  "label": "那曲市",
+  "desc": "西藏自治区的一个地级市",
+  "file": "Tibet landscape.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tibet_landscape.jpg",
+  "artist": "Luo Shaoyang from Beijing, China",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 428
+ },
  "city/neijiang": {
   "spec": "Q426756?",
   "qid": "Q426756",
@@ -1636,6 +1684,18 @@
   "w": 640,
   "h": 426
  },
+ "city/rikaze": {
+  "spec": "珠穆朗玛峰",
+  "qid": "Q513",
+  "label": "珠穆朗玛峰",
+  "desc": "地球上最高的山峰",
+  "file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+  "artist": "Mount_Everest_as_seen_from_Drukair2.jpg : shrimpo1967 derivative work: Papa Lima",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 348
+ },
  "city/rizhao": {
   "spec": "Q373101?",
   "qid": "Q373101",
@@ -1716,6 +1776,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:20220726_Historic_City_of_Shangqiu_01.jpg",
   "artist": "Windmemories",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "city/shannan": {
+  "spec": "雍布拉康",
+  "qid": "Q1986928",
+  "label": "雍布拉康",
+  "desc": "",
+  "file": "Tibet & Nepal (5180521724).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tibet_%26_Nepal_(5180521724).jpg",
+  "artist": "Christopher Michel",
+  "license": "CC BY 2.0",
   "w": 640,
   "h": 426
  },
@@ -4047,6 +4119,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/basiba": {
+  "spec": "File:八思巴洛追坚赞像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "八思巴洛追坚赞像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E6%80%9D%E5%B7%B4%E6%B4%9B%E8%BF%BD%E5%9D%9A%E8%B5%9E%E5%83%8F.jpg",
+  "artist": "三猎",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 922
+ },
+ "wiki/basiba/1": {
+  "spec": "File:Sakya Monastery, Sakya, Tibet.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Sakya Monastery, Sakya, Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sakya_Monastery,_Sakya,_Tibet.jpg",
+  "artist": "Moszczynski",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/basiba/2": {
+  "spec": "File:Phags-pa seal from Yezhugouxiang.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Phags-pa seal from Yezhugouxiang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Phags-pa_seal_from_Yezhugouxiang.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 638
+ },
  "wiki/beijing-aoyun": {
   "spec": "北京国家体育场",
   "qid": "Q133525",
@@ -4182,6 +4287,18 @@
   "w": 640,
   "h": 960
  },
+ "wiki/budala-gong": {
+  "spec": "布达拉宫",
+  "qid": "Q71229",
+  "label": "布达拉宫",
+  "desc": "位於中國西藏拉薩瑪布日山上的宮堡式建築群",
+  "file": "Potala.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+  "artist": "Ondřej Žváček",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 426
+ },
  "wiki/caiyuanpei": {
   "spec": "蔡元培",
   "qid": "Q19796",
@@ -4193,6 +4310,42 @@
   "license": "Public domain",
   "w": 500,
   "h": 599
+ },
+ "wiki/cangyangjiacuo": {
+  "spec": "仓央嘉措",
+  "qid": "Q25251",
+  "label": "仓央嘉措",
+  "desc": "",
+  "file": "6DalaiLama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:6DalaiLama.jpg",
+  "artist": "http://www.geocities.com/Athens/Ithaca/4886",
+  "license": "Public domain",
+  "w": 330,
+  "h": 408
+ },
+ "wiki/cangyangjiacuo/1": {
+  "spec": "布达拉宫",
+  "qid": "Q71229",
+  "label": "布达拉宫",
+  "desc": "位於中國西藏拉薩瑪布日山上的宮堡式建築群",
+  "file": "Potala.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+  "artist": "Ondřej Žváček",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/cangyangjiacuo/2": {
+  "spec": "青海湖",
+  "qid": "Q201294",
+  "label": "青海湖",
+  "desc": "中国最大咸水湖",
+  "file": "青海湖航拍.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E6%B5%B7%E6%B9%96%E8%88%AA%E6%8B%8D.jpg",
+  "artist": "三猎",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
  },
  "wiki/caocao": {
   "spec": "曹操",
@@ -4950,6 +5103,18 @@
   "w": 640,
   "h": 480
  },
+ "wiki/dazhaosi": {
+  "spec": "大昭寺",
+  "qid": "Q735914",
+  "label": "大昭寺",
+  "desc": "",
+  "file": "Jokhang Temple in Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jokhang_Temple_in_Tibet.jpg",
+  "artist": "onwardtibet.org",
+  "license": "CC BY-SA 2.0",
+  "w": 500,
+  "h": 375
+ },
  "wiki/dazhaxie": {
   "spec": "中华绒螯蟹",
   "qid": "Q823941",
@@ -5621,6 +5786,18 @@
   "w": 640,
   "h": 534
  },
+ "wiki/gesaer-wang": {
+  "spec": "格萨尔王传",
+  "qid": "Q842370",
+  "label": "格萨尔王传",
+  "desc": "藏族史詩",
+  "file": "Gesar Gruschke.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gesar_Gruschke.jpg",
+  "artist": "Gruschke Anonymer tibetischer Maler",
+  "license": "CC BY-SA 3.0 de",
+  "w": 640,
+  "h": 490
+ },
  "wiki/goujian": {
   "spec": "越王勾践剑",
   "qid": "Q836117",
@@ -5770,6 +5947,18 @@
   "license": "CC0",
   "w": 640,
   "h": 426
+ },
+ "wiki/guge-wangguo": {
+  "spec": "古格王国遗址",
+  "qid": "Q2658740",
+  "label": "古格王国遗址",
+  "desc": "",
+  "file": "Tsaparang-ruins of ancient capital of Guge Kingdom 03.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsaparang-ruins_of_ancient_capital_of_Guge_Kingdom_03.JPG",
+  "artist": "Pseudois ( talk ) ( Uploads )",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 460
  },
  "wiki/gugong": {
   "spec": "故宫",
@@ -6049,6 +6238,41 @@
   "w": 640,
   "h": 424
  },
+ "wiki/hezun": {
+  "spec": "何尊",
+  "qid": "Q5689054",
+  "label": "何尊",
+  "desc": "",
+  "file": "He Zun.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:He_Zun.jpg",
+  "artist": "幽灵巴尼",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 500
+ },
+ "wiki/hezun/1": {
+  "spec": "宝鸡青铜器博物院",
+  "qid": "Q48162947",
+  "label": "宝鸡青铜器博物院",
+  "desc": "位于陕西省宝鸡市的一座青铜器博物馆",
+  "file": "Baoji Bronze Ware Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baoji_Bronze_Ware_Museum.jpg",
+  "artist": "Baomi",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 250
+ },
+ "wiki/hezun/2": {
+  "spec": "File:He zun inscription.jpg",
+  "label": "",
+  "desc": "",
+  "file": "He zun inscription.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:He_zun_inscription.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 596
+ },
  "wiki/hongloumeng": {
   "spec": "红楼梦",
   "qid": "Q8265",
@@ -6140,6 +6364,42 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/hongxiuquan": {
+  "spec": "洪秀全",
+  "qid": "Q334732",
+  "label": "洪秀全",
+  "desc": "太平天国创建者",
+  "file": "Hong Xiuquan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hong_Xiuquan.jpg",
+  "artist": "Ford & West Lith.",
+  "license": "Public domain",
+  "w": 330,
+  "h": 374
+ },
+ "wiki/hongxiuquan/1": {
+  "spec": "洪秀全故居",
+  "qid": "Q11147235",
+  "label": "洪秀全故居",
+  "desc": "",
+  "file": "Guangzhou Huadu Hongxiuquan Guju 20131123.162113.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Hongxiuquan_Guju_20131123.162113.jpg",
+  "artist": "木子弓长",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 428
+ },
+ "wiki/hongxiuquan/2": {
+  "spec": "南京总统府",
+  "qid": "Q1065016",
+  "label": "南京总统府",
+  "desc": "在中國南京的博物館和前總統府",
+  "file": "Entrance to the Former ROC Presidents Residence(5616558734).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Former_ROC_Presidents_Residence(5616558734).jpg",
+  "artist": "Ken Marshall from China",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/hongyadong": {
   "spec": "洪崖洞",
@@ -6405,6 +6665,41 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/huangtingjian": {
+  "spec": "黄庭坚",
+  "qid": "Q709460",
+  "label": "黄庭坚",
+  "desc": "北宋詩人、書法家 (1045–1105)",
+  "file": "Huang Tingjian.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Huang_Tingjian.png",
+  "artist": "Photoed and reproduction by User:Mountain",
+  "license": "Public domain",
+  "w": 640,
+  "h": 876
+ },
+ "wiki/huangtingjian/1": {
+  "spec": "File:北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153769.jpg",
+  "label": "",
+  "desc": "",
+  "file": "北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153769.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153769.jpg",
+  "artist": "Huang Tingjian",
+  "license": "CC0",
+  "w": 640,
+  "h": 298
+ },
+ "wiki/huangtingjian/2": {
+  "spec": "寒食帖",
+  "qid": "Q10955092",
+  "label": "寒食帖",
+  "desc": "苏轼的行书代表作",
+  "file": "寒食帖.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%92%E9%A3%9F%E5%B8%96.jpg",
+  "artist": "Su Shi",
+  "license": "Public domain",
+  "w": 640,
+  "h": 33
  },
  "wiki/huaqingchi": {
   "spec": "华清池",
@@ -8789,6 +9084,17 @@
   "w": 640,
   "h": 426
  },
+ "wiki/maoniu": {
+  "spec": "File:Yak at Nam Tso Tibet.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yak at Nam Tso Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yak_at_Nam_Tso_Tibet.jpg",
+  "artist": "MyName ( Paxse ( talk ))",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/maoyisheng": {
   "spec": "Q6753608",
   "qid": "Q6753608",
@@ -9111,6 +9417,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 480
+ },
+ "wiki/namucuo": {
+  "spec": "纳木错",
+  "qid": "Q651294",
+  "label": "纳木错",
+  "desc": "西藏鹹水湖泊",
+  "file": "Tashi Dor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tashi_Dor.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "w": 330,
+  "h": 247
  },
  "wiki/nanjing-datusha": {
   "spec": "侵华日军南京大屠杀遇难同胞纪念馆",
@@ -9883,6 +10201,30 @@
   "page": "https://commons.wikimedia.org/wiki/File:20241025_Liuyuankou,_Kaifeng_05.jpg",
   "artist": "Windmemories",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/qingzang-tielu": {
+  "spec": "青藏铁路",
+  "qid": "Q233754",
+  "label": "青藏铁路",
+  "desc": "中國西南部鐵路",
+  "file": "TibetanRailwayBridge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TibetanRailwayBridge.jpg",
+  "artist": "Taken by Fanghong",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 412
+ },
+ "wiki/qingzang-tielu/1": {
+  "spec": "可可西里",
+  "qid": "Q1790760",
+  "label": "可可西里",
+  "desc": "世界自然遗产",
+  "file": "Hoh Xil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoh_Xil.jpg",
+  "artist": "始见 ( Archived )",
+  "license": "CC BY 2.5 cn",
   "w": 640,
   "h": 426
  },
@@ -10701,6 +11043,42 @@
   "w": 640,
   "h": 962
  },
+ "wiki/songzanganbu": {
+  "spec": "松赞干布",
+  "qid": "Q320122",
+  "label": "松赞干布",
+  "desc": "",
+  "file": "King Songsten Gampo's statue in his meditation cave at Yerpa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:King_Songsten_Gampo%27s_statue_in_his_meditation_cave_at_Yerpa.jpg",
+  "artist": "The original uploader was John Hill at English Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "w": 287,
+  "h": 445
+ },
+ "wiki/songzanganbu/1": {
+  "spec": "雍布拉康",
+  "qid": "Q1986928",
+  "label": "雍布拉康",
+  "desc": "",
+  "file": "Tibet & Nepal (5180521724).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tibet_%26_Nepal_(5180521724).jpg",
+  "artist": "Christopher Michel",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/songzanganbu/2": {
+  "spec": "藏王墓",
+  "qid": "Q750107",
+  "label": "藏王墓",
+  "desc": "",
+  "file": "Valley of Tibetan kings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Tibetan_kings.jpg",
+  "artist": "Reurinkjan",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/sunwu": {
   "spec": "孙武",
   "qid": "Q37151",
@@ -10780,6 +11158,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 1507
+ },
+ "wiki/suyoucha": {
+  "spec": "酥油茶",
+  "qid": "Q989930",
+  "label": "酥油茶",
+  "desc": "藏族传统饮料",
+  "file": "Monk churning butter tea.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Monk_churning_butter_tea.JPG",
+  "artist": "John Hill ( talk )",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 778
  },
  "wiki/suzhe": {
   "spec": "苏辙",
@@ -11072,6 +11462,40 @@
   "w": 640,
   "h": 853
  },
+ "wiki/tufan": {
+  "spec": "File:Samye Monastery, Tibet.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Samye Monastery, Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samye_Monastery,_Tibet.jpg",
+  "artist": "Lark Ascending",
+  "license": "Public domain",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tufan/1": {
+  "spec": "藏王墓",
+  "qid": "Q750107",
+  "label": "藏王墓",
+  "desc": "",
+  "file": "Valley of Tibetan kings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Tibetan_kings.jpg",
+  "artist": "Reurinkjan",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tufan/2": {
+  "spec": "File:Treaty pillar outside the Jokhang in Lhasa.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Treaty pillar outside the Jokhang in Lhasa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Treaty_pillar_outside_the_Jokhang_in_Lhasa.jpg",
+  "artist": "Hugh Edward Richardson",
+  "license": "Public domain",
+  "w": 220,
+  "h": 300
+ },
  "wiki/waitan": {
   "spec": "外滩",
   "qid": "Q125474",
@@ -11240,6 +11664,41 @@
   "license": "CC0",
   "w": 640,
   "h": 360
+ },
+ "wiki/wenchenggongzhu": {
+  "spec": "File:Statue of Princess Wencheng 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue of Princess Wencheng 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Princess_Wencheng_01.jpg",
+  "artist": "Nabin K. Sapkota",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 1370
+ },
+ "wiki/wenchenggongzhu/1": {
+  "spec": "步辇图",
+  "qid": "Q4997694",
+  "label": "步辇图",
+  "desc": "",
+  "file": "Buliantu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buliantu.jpg",
+  "artist": "Yan Liben",
+  "license": "Public domain",
+  "w": 640,
+  "h": 178
+ },
+ "wiki/wenchenggongzhu/2": {
+  "spec": "小昭寺",
+  "qid": "Q1853679",
+  "label": "小昭寺",
+  "desc": "",
+  "file": "Ramoche-Tempel Schuh 2007.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramoche-Tempel_Schuh_2007.JPG",
+  "artist": "Dieter Schuh 18:55, 30. Sep. 2009 (CEST)",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
  },
  "wiki/wenchuan-dizhen": {
   "spec": "File:Relics of Xuankou Secondary School.jpg",
@@ -12448,6 +12907,18 @@
   "w": 640,
   "h": 576
  },
+ "wiki/yaluzangbujiang": {
+  "spec": "雅鲁藏布大峡谷",
+  "qid": "Q19742",
+  "label": "雅鲁藏布大峡谷",
+  "desc": "中国西藏东南部雅鲁藏布江切穿喜马拉雅山脉东段后形成的峡谷",
+  "file": "Yarlung Zangpo Grand Canyon, Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yarlung_Zangpo_Grand_Canyon,_Tibet.jpg",
+  "artist": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+  "license": "Public domain",
+  "w": 640,
+  "h": 390
+ },
  "wiki/yanfu": {
   "spec": "严复",
   "qid": "Q559957",
@@ -13353,6 +13824,18 @@
   "w": 640,
   "h": 480
  },
+ "wiki/zhashilunbusi": {
+  "spec": "扎什伦布寺",
+  "qid": "Q877445",
+  "label": "扎什伦布寺",
+  "desc": "日喀則市的寺廟",
+  "file": "Entrance to Tashilhunpo Monastery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Tashilhunpo_Monastery.jpg",
+  "artist": "B_cool from SIN, Singapore",
+  "license": "CC BY 2.0",
+  "w": 330,
+  "h": 221
+ },
  "wiki/zhengchenggong": {
   "spec": "郑成功",
   "qid": "Q197615",
@@ -13649,6 +14132,18 @@
   "w": 640,
   "h": 480
  },
+ "wiki/zhumulangma": {
+  "spec": "珠穆朗玛峰",
+  "qid": "Q513",
+  "label": "珠穆朗玛峰",
+  "desc": "地球上最高的山峰",
+  "file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+  "artist": "Mount_Everest_as_seen_from_Drukair2.jpg : shrimpo1967 derivative work: Papa Lima",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 348
+ },
  "wiki/zhuozhengyuan": {
   "spec": "拙政园",
   "qid": "Q1076650",
@@ -13706,6 +14201,42 @@
   "license": "Public domain",
   "w": 640,
   "h": 1042
+ },
+ "wiki/zongkaba": {
+  "spec": "宗喀巴",
+  "qid": "Q323439",
+  "label": "宗喀巴",
+  "desc": "藏传佛教格鲁派（黄教）创始人",
+  "file": "རྗེ་ཙོང་ཁ་པ།.webp",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%BD%A2%E0%BE%97%E0%BD%BA%E0%BC%8B%E0%BD%99%E0%BD%BC%E0%BD%84%E0%BC%8B%E0%BD%81%E0%BC%8B%E0%BD%94%E0%BC%8D.webp",
+  "artist": "མི་གསལ།",
+  "license": "Public domain",
+  "w": 250,
+  "h": 311
+ },
+ "wiki/zongkaba/1": {
+  "spec": "塔尔寺",
+  "qid": "Q1791988",
+  "label": "塔尔寺",
+  "desc": "青海湟中縣的藏傳佛教格魯派寺院",
+  "file": "Kumbummonastery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kumbummonastery.jpg",
+  "artist": "The original uploader was Blofeld of SPECTRE at English Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 341
+ },
+ "wiki/zongkaba/2": {
+  "spec": "甘丹寺",
+  "qid": "Q932446",
+  "label": "甘丹寺",
+  "desc": "",
+  "file": "Ganden monastery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ganden_monastery.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/zourong": {
   "spec": "File:Zou Rong Portrait.png",
