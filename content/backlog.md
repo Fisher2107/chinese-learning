@@ -2,6 +2,19 @@
 
 Researched or half-researched topics waiting to be written. Newest first. Reels are links only (inspiration, never copied).
 
+## 2026-12-08
+
+### 泉州 · 家乡必做（进行中）
+- 已写：第2集 揭晓“海上来的花”（骨簪——“最早是鱼骨”只有光明网一个来源，正文写“有资料说”；素馨、茉莉、山茶、菊花随季节换；2008年国家级非遗；戴花盼出海的人平安回来（澎湃2023、光明网2025）；异域花卉顺着海丝传来（人民日报2024、中国日报2025）；蟳埔在古刺桐港边（人民日报2024））。结尾引到蚵壳厝。
+- 没用的线索：开始戴簪花围的年龄，人民日报说十一二岁、澎湃说十五六岁，正文只写“长大以后”；妈祖巡香日期，人民日报说三月廿三和九月初九，澎湃说正月二十九，没写；“是不是第二批国家级非遗”打开的五个页面都没写批次，正文没写；赵丽颖2023年初带火、店铺从五六家到两百多家（澎湃2023一个来源）留给第5集。
+- 第3集 深挖：蚵壳厝。商船压舱带回海蛎壳的说法现在有两个来源（人民日报2024、澎湃2021），可以写“据说”；“最老三百多年、五十多座”仍只有凤凰网2015一个来源，要再找。
+- 🎬 灵感同上（https://www.instagram.com/p/Deyea9Ts9k8/ ）。
+
+### 新的 刷一刷 选题
+- 大胃王吃播与《反食品浪费法》 → 已写（content/feed/dawei-wang-chibo.md）。🎬 https://www.instagram.com/ur.chinese.unc/reel/Dgrfi4jTBqP/ （“China's only real mukbanger... is a fake?”，视频讲的是一个具体主播，卡片不写个人）。没用的线索：法律条文用了维基文库全文（第22条、第30条罚一万到十万元、第7条厨余垃圾处理费），官方人大网页面没打开；2020年8月网信办一个月处理1.36万个违规吃播账号只有中新网一个来源，没写；河北2020-09-24地方立法、杭州主播用牙刷催吐吞进胃里（2025光明网）没写；“二十斤小龙虾挑战”只是光明网举的例子，卡片标题用作钩子。
+- 饭馆“厨余垃圾处理费”真的有人收吗？可做后续卡片，要找实际收费的新闻。
+- 本次只看了 ur.chinese.unc 的主页和最新一条 reel；joemi.in.chengdu 主页没读出视频链接；其他频道和搜索这次没看。
+
 ## 2026-12-07
 
 ### 泉州 · 家乡必做（新系列，进行中：content/series/quanzhou）
@@ -241,3 +254,4 @@ Researched or half-researched topics waiting to be written. Newest first. Reels 
 - 2026-12-01 斑鳖 → content/feed/banbie.md
 - 2026-12-02 剧本杀 → content/feed/jubensha.md
 - 2026-12-07 故宫千龙吐水 → content/feed/gugong-qianlong-tushui.md
+- 2026-12-08 大胃王吃播与反食品浪费法 → content/feed/dawei-wang-chibo.md

@@ -13,6 +13,12 @@ sources:
   - { title: "凤凰网（福建日报）：蟳埔风俗海丝韵（2015-10-29）", url: "https://news.ifeng.com/c/7ff0tUZ0Mat" }
   - { title: "UNESCO: Quanzhou: Emporium of the World in Song-Yuan China", url: "https://whc.unesco.org/en/list/1561" }
   - { title: "维基百科：泉州：宋元中国的世界海洋商贸中心", url: "https://zh.wikipedia.org/wiki/泉州：宋元中国的世界海洋商贸中心" }
+  - { title: "人民日报：蟳埔簪花春常在（2024-11-11）", url: "https://paper.people.com.cn/rmrbwap/html/2024-11/11/nw.D110000renmrb_20241111_2-20.htm" }
+  - { title: "澎湃新闻：蟳埔簪花火爆，背后是渔家女对幸福的追求（2023-04-16）", url: "https://www.thepaper.cn/newsDetail_forward_22725477" }
+  - { title: "扬子晚报（光明网）：繁花簪头 活得漂亮（2025-06-15）", url: "https://www.yzwb.net/news/yw/202506/t20250615_221925.html" }
+  - { title: "澎湃：时隔22年福州重回省内经济第一，然后呢？（2022）", url: "https://m.thepaper.cn/newsDetail_forward_16849468" }
+  - { title: "每日经济新闻：泉州经济总量连续22年居全省首位（2021-07-27）", url: "https://www.nbd.com.cn/articles/2021-07-27/1855043.html" }
+  - { title: "Wiktionary: satin (etymology)", url: "https://en.wiktionary.org/wiki/satin" }
 inspiration:
   - https://www.instagram.com/p/Deyea9Ts9k8/
 ---
