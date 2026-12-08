@@ -11,6 +11,30 @@
   "w": 640,
   "h": 480
  },
+ "city/akesu": {
+  "spec": "Q421638?",
+  "qid": "Q421638",
+  "label": "阿克苏地区",
+  "desc": "新疆的一个地区",
+  "file": "塔克拉克牧场 - panoramio (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A1%94%E5%85%8B%E6%8B%89%E5%85%8B%E7%89%A7%E5%9C%BA_-_panoramio_(3).jpg",
+  "artist": "landagent",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 360
+ },
+ "city/aletai": {
+  "spec": "喀纳斯湖",
+  "qid": "Q1723644",
+  "label": "喀纳斯湖",
+  "desc": "中华人民共和国湖泊",
+  "file": "喀納斯湖11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%96%80%E7%B4%8D%E6%96%AF%E6%B9%9611.jpg",
+  "artist": "Newbamboo",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 300
+ },
  "city/ali": {
   "spec": "冈仁波齐",
   "qid": "Q229107",
@@ -105,6 +129,18 @@
   "w": 640,
   "h": 480
  },
+ "city/bayinguoleng": {
+  "spec": "Q812564?",
+  "qid": "Q812564",
+  "label": "巴音郭楞蒙古自治州",
+  "desc": "新疆的一个自治州",
+  "file": "Xinjiang Bayinbuluke China (3715440219).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xinjiang_Bayinbuluke_China_(3715440219).jpg",
+  "artist": "lwtt93 from Shanghai, China",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 425
+ },
  "city/bazhong": {
   "spec": "Q178945?",
   "qid": "Q178945",
@@ -153,6 +189,18 @@
   "w": 500,
   "h": 288
  },
+ "city/boertala": {
+  "spec": "Q874291?",
+  "qid": "Q874291",
+  "label": "博尔塔拉蒙古自治州",
+  "desc": "中国新疆的一个自治州",
+  "file": "Morning sunshine 3 - Lake Sailimu, aka Sayram.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morning_sunshine_3_-_Lake_Sailimu,_aka_Sayram.jpg",
+  "artist": "George Lu",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
  "city/bozhou": {
   "spec": "Q360769?",
   "qid": "Q360769",
@@ -200,6 +248,18 @@
   "license": "CC BY-SA 3.0",
   "w": 250,
   "h": 169
+ },
+ "city/changji": {
+  "spec": "Q989898?",
+  "qid": "Q989898",
+  "label": "昌吉回族自治州",
+  "desc": "新疆的一个自治州",
+  "file": "天山天池2 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%B1%B1%E5%A4%A9%E6%B1%A02_-_panoramio.jpg",
+  "artist": "zhanyoun",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/changsha": {
   "spec": "橘子洲",
@@ -662,6 +722,18 @@
   "w": 640,
   "h": 426
  },
+ "city/hami": {
+  "spec": "Q989892?",
+  "qid": "Q989892",
+  "label": "哈密市",
+  "desc": "中国新疆维吾尔自治区的地级市",
+  "file": "Downtown Hami City night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Downtown_Hami_City_night.jpg",
+  "artist": "Baycrest",
+  "license": "CC BY-SA 2.5",
+  "w": 640,
+  "h": 426
+ },
  "city/hangzhou": {
   "spec": "灵隐寺",
   "qid": "Q1070228",
@@ -729,6 +801,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Huiyanfeng_20170210_04.jpg",
   "artist": "凡尔礼",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/hetian": {
+  "spec": "Q989885?",
+  "qid": "Q989885",
+  "label": "和田地區",
+  "desc": "新疆的地級行政區",
+  "file": "Khotan-mezquita-d04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Khotan-mezquita-d04.jpg",
+  "artist": "Colegota",
+  "license": "CC BY-SA 2.5 es",
   "w": 640,
   "h": 480
  },
@@ -910,6 +994,18 @@
   "w": 640,
   "h": 374
  },
+ "city/huoerguosi": {
+  "spec": "霍尔果斯市",
+  "qid": "Q10565907",
+  "label": "霍尔果斯市",
+  "desc": "中國新疆伊犁哈薩克自治州的縣級市",
+  "file": "Chinese-Kazakh Khorgas border.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese-Kazakh_Khorgas_border.jpg",
+  "artist": "Purplepumpkins",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
  "city/huzhou": {
   "spec": "南浔镇",
   "qid": "Q6849907",
@@ -1060,6 +1156,42 @@
   "license": "Public domain",
   "w": 640,
   "h": 470
+ },
+ "city/kashi": {
+  "spec": "艾提尕尔清真寺",
+  "qid": "Q1325825",
+  "label": "艾提尕尔清真寺",
+  "desc": "新疆喀什的清真寺",
+  "file": "Hëytgah Mosque, Kashi (20230923100109).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C3%ABytgah_Mosque,_Kashi_(20230923100109).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "city/kelamayi": {
+  "spec": "Q658240?",
+  "qid": "Q658240",
+  "label": "克拉玛依市",
+  "desc": "中国新疆维吾尔自治区的地级市",
+  "file": "Karamay river.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karamay_river.jpg",
+  "artist": "Rart",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/kezilesu": {
+  "spec": "Q861035?",
+  "qid": "Q861035",
+  "label": "克孜勒苏柯尔克孜自治州",
+  "desc": "中国新疆的自治州",
+  "file": "Karakul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karakul.jpg",
+  "artist": "Alexandr frolov",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 300
  },
  "city/kunming": {
   "spec": "Stone Forest",
@@ -1958,6 +2090,18 @@
   "w": 500,
   "h": 276
  },
+ "city/tacheng": {
+  "spec": "Q644863?",
+  "qid": "Q644863",
+  "label": "塔城地区",
+  "desc": "中华人民共和国新疆维吾尔自治区伊犁哈萨克自治州下辖的地区",
+  "file": "Usu, Qoqek, Xinjiang, China - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Usu,_Qoqek,_Xinjiang,_China_-_panoramio_(2).jpg",
+  "artist": "shannabian",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/taian": {
   "spec": "岱庙",
   "qid": "Q569025",
@@ -2040,6 +2184,18 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "city/tulufan": {
+  "spec": "火焰山",
+  "qid": "Q508454",
+  "label": "火焰山",
+  "desc": "位于中国新疆吐鲁番盆地的中北部",
+  "file": "Turpan-flaming-mountains-d02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turpan-flaming-mountains-d02.jpg",
+  "artist": "es:User:Colegota",
+  "license": "CC BY-SA 2.5 es",
+  "w": 640,
+  "h": 480
  },
  "city/weifang": {
   "spec": "File:Weifang World Kite Museum.jpg",
@@ -2464,6 +2620,17 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 397
+ },
+ "city/yili": {
+  "spec": "File:Nalati Grassland 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nalati Grassland 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nalati_Grassland_1.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC0",
+  "w": 640,
+  "h": 463
  },
  "city/yiwu": {
   "spec": "义乌国际商贸城",
@@ -4063,6 +4230,40 @@
   "w": 640,
   "h": 853
  },
+ "wiki/banchao": {
+  "spec": "班超",
+  "qid": "Q366132",
+  "label": "班超",
+  "desc": "",
+  "file": "Statue commemorating Ban Chao, Kashgar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_commemorating_Ban_Chao,_Kashgar.jpg",
+  "artist": "John Hill",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 668
+ },
+ "wiki/banchao/1": {
+  "spec": "File:汉班超立像.png",
+  "label": "",
+  "desc": "",
+  "file": "汉班超立像.png",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E7%8F%AD%E8%B6%85%E7%AB%8B%E5%83%8F.png",
+  "artist": "Unknown artist Unknown artist",
+  "license": "Public domain",
+  "w": 500,
+  "h": 1067
+ },
+ "wiki/banchao/2": {
+  "spec": "File:Ban Chao (32-102) on Chinese porcelain, Xianfeng period (M&P).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ban Chao (32-102) on Chinese porcelain, Xianfeng period (M&P).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ban_Chao_(32-102)_on_Chinese_porcelain,_Xianfeng_period_(M%26P).jpg",
+  "artist": "Arno Jacobs",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 464
+ },
  "wiki/baotuquan": {
   "spec": "趵突泉",
   "qid": "Q4857485",
@@ -4425,6 +4626,41 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 853
+ },
+ "wiki/censhen": {
+  "spec": "岑参",
+  "qid": "Q3274331",
+  "label": "岑参",
+  "desc": "中国唐代诗人（717?～769）",
+  "file": "Tang dynasty poet Cen Shen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tang_dynasty_poet_Cen_Shen.jpg",
+  "artist": "Kanō Tsunenobu",
+  "license": "Public domain",
+  "w": 250,
+  "h": 357
+ },
+ "wiki/censhen/1": {
+  "spec": "File:Tianchi Lake.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Tianchi Lake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 436
+ },
+ "wiki/censhen/2": {
+  "spec": "乐山大佛",
+  "qid": "Q205131",
+  "label": "乐山大佛",
+  "desc": "四川省佛像",
+  "file": "Leshan Giant Buddha, 20161102.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha,_20161102.jpg",
+  "artist": "王计",
+  "license": "CC BY 2.5",
+  "w": 640,
+  "h": 360
  },
  "wiki/chama-gudao": {
   "spec": "File:A Hui Muslim mule caravan passing through a village in western Yunnan c.1905.jpg",
@@ -5786,6 +6022,41 @@
   "w": 640,
   "h": 534
  },
+ "wiki/gaochang": {
+  "spec": "交河故城",
+  "qid": "Q1330939",
+  "label": "交河故城",
+  "desc": "西域古城",
+  "file": "Turpan-jiaohe-ruinas-d27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turpan-jiaohe-ruinas-d27.jpg",
+  "artist": "Colegota",
+  "license": "CC BY-SA 2.5 es",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/gaochang/1": {
+  "spec": "File:Astana-view.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Astana-view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Astana-view.jpg",
+  "artist": "Otebig at English Wikipedia",
+  "license": "Public domain",
+  "w": 500,
+  "h": 160
+ },
+ "wiki/gaochang/2": {
+  "spec": "高昌故城",
+  "qid": "Q877381",
+  "label": "高昌故城",
+  "desc": "位于今新疆吐鲁番的西域古国",
+  "file": "Turpan-gaochang-d10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turpan-gaochang-d10.jpg",
+  "artist": "Colegota",
+  "license": "CC BY-SA 2.5 es",
+  "w": 640,
+  "h": 480
+ },
  "wiki/gesaer-wang": {
   "spec": "格萨尔王传",
   "qid": "Q842370",
@@ -6100,6 +6371,17 @@
   "w": 330,
   "h": 1421
  },
+ "wiki/hamigua": {
+  "spec": "File:1965-10 1965年 新疆哈密瓜.jpg",
+  "label": "",
+  "desc": "",
+  "file": "1965-10 1965年 新疆哈密瓜.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1965-10_1965%E5%B9%B4_%E6%96%B0%E7%96%86%E5%93%88%E5%AF%86%E7%93%9C.jpg",
+  "artist": "《人民画报》",
+  "license": "Public domain",
+  "w": 640,
+  "h": 818
+ },
  "wiki/hani-titian": {
   "spec": "File:Yuanyang Hani Rice Terraces at Sunrise.jpg",
   "label": "",
@@ -6237,6 +6519,29 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 424
+ },
+ "wiki/hetian-yu": {
+  "spec": "File:Nephrite-jade-pebble-tu-lieu-bach-ngoc-hoa-dien-kimquigems.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nephrite-jade-pebble-tu-lieu-bach-ngoc-hoa-dien-kimquigems.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nephrite-jade-pebble-tu-lieu-bach-ngoc-hoa-dien-kimquigems.jpg",
+  "artist": "Lê Phạm Gia Hy",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 794
+ },
+ "wiki/hetian-yu/1": {
+  "spec": "妇好墓",
+  "qid": "Q6112269",
+  "label": "妇好墓",
+  "desc": "墓葬",
+  "file": "Tomb Fu Hao YinXu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomb_Fu_Hao_YinXu.jpg",
+  "artist": "Chris Gyford",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 375
  },
  "wiki/hezun": {
   "spec": "何尊",
@@ -7065,6 +7370,18 @@
   "w": 640,
   "h": 787
  },
+ "wiki/huoyanshan": {
+  "spec": "火焰山",
+  "qid": "Q508454",
+  "label": "火焰山",
+  "desc": "位于中国新疆吐鲁番盆地的中北部",
+  "file": "Turpan-flaming-mountains-d02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turpan-flaming-mountains-d02.jpg",
+  "artist": "es:User:Colegota",
+  "license": "CC BY-SA 2.5 es",
+  "w": 640,
+  "h": 480
+ },
  "wiki/huqiu": {
   "spec": "虎丘塔",
   "qid": "Q1581102",
@@ -7379,6 +7696,39 @@
   "w": 640,
   "h": 414
  },
+ "wiki/jieyou-gongzhu": {
+  "spec": "File:Wusun king Kunmo (Balbal).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wusun king Kunmo (Balbal).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wusun_king_Kunmo_(Balbal).jpg",
+  "artist": "User:Vmenkov",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 764
+ },
+ "wiki/jieyou-gongzhu/1": {
+  "spec": "File:Nalati Grassland 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nalati Grassland 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nalati_Grassland_2.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/jieyou-gongzhu/2": {
+  "spec": "File:Han Guangling Tomb Museum - Li Xijun exhibit - balbal - P1120995.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Han Guangling Tomb Museum - Li Xijun exhibit - balbal - P1120995.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Han_Guangling_Tomb_Museum_-_Li_Xijun_exhibit_-_balbal_-_P1120995.JPG",
+  "artist": "User:Vmenkov",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/jinghang-dayunhe": {
   "spec": "File:Yangzhou-Modern-Grand-Canal-barges-3361.JPG",
   "label": "",
@@ -7515,6 +7865,42 @@
   "w": 640,
   "h": 424
  },
+ "wiki/jiumoluoshi": {
+  "spec": "鸠摩罗什",
+  "qid": "Q335293",
+  "label": "鸠摩罗什",
+  "desc": "西域僧人、汉传佛教佛经翻译家（344～411）",
+  "file": "Kumarajiva at Kizil Caves, Kuqa (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kumarajiva_at_Kizil_Caves,_Kuqa_(cropped).jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC BY-SA 3.0",
+  "w": 330,
+  "h": 471
+ },
+ "wiki/jiumoluoshi/1": {
+  "spec": "克孜尔千佛洞",
+  "qid": "Q1234019",
+  "label": "克孜尔千佛洞",
+  "desc": "",
+  "file": "Kizil caves 2006 10 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kizil_caves_2006_10_01.jpg",
+  "artist": "Rolfmueller",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/jiumoluoshi/2": {
+  "spec": "草堂寺",
+  "qid": "Q15606714",
+  "label": "草堂寺",
+  "desc": "中国古寺庙",
+  "file": "Caotang Temple.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Caotang_Temple.JPG",
+  "artist": "Acstar",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/kaiguo-dadian": {
   "spec": "天安门",
   "qid": "Q83973",
@@ -7584,6 +7970,29 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 960
+ },
+ "wiki/kanasi-hu": {
+  "spec": "喀纳斯湖",
+  "qid": "Q1723644",
+  "label": "喀纳斯湖",
+  "desc": "中华人民共和国湖泊",
+  "file": "喀納斯湖11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%96%80%E7%B4%8D%E6%96%AF%E6%B9%9611.jpg",
+  "artist": "Newbamboo",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 300
+ },
+ "wiki/kanerjing": {
+  "spec": "File:Turpan karez system IGP4205.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Turpan karez system IGP4205.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turpan_karez_system_IGP4205.jpg",
+  "artist": "w0zny",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 963
  },
  "wiki/kangmei-yuanchao": {
   "spec": "鸭绿江断桥",
@@ -7699,6 +8108,18 @@
   "desc": "康有为在北京的居所",
   "file": "Former Residence of Kang Youwei, Beijing (20250526181556).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Kang_Youwei,_Beijing_(20250526181556).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/kashi-gucheng": {
+  "spec": "艾提尕尔清真寺",
+  "qid": "Q1325825",
+  "label": "艾提尕尔清真寺",
+  "desc": "新疆喀什的清真寺",
+  "file": "Hëytgah Mosque, Kashi (20230923100109).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C3%ABytgah_Mosque,_Kashi_(20230923100109).jpg",
   "artist": "N509FZ",
   "license": "CC BY-SA 4.0",
   "w": 640,
@@ -8710,6 +9131,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/lizicheng": {
+  "spec": "File:Statue of Li Zicheng, Rebel Leader of 1644 (9863732505).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue of Li Zicheng, Rebel Leader of 1644 (9863732505).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Li_Zicheng,_Rebel_Leader_of_1644_(9863732505).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 444
+ },
+ "wiki/lizicheng/1": {
+  "spec": "File:李自成行宫 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "李自成行宫 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E8%87%AA%E6%88%90%E8%A1%8C%E5%AE%AB_-_panoramio.jpg",
+  "artist": "dayu490301",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 354
+ },
+ "wiki/lizicheng/2": {
+  "spec": "File:Wanchun Pavilion (Jingshan Park) 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wanchun Pavilion (Jingshan Park) 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wanchun_Pavilion_(Jingshan_Park)_1.jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/lizongren": {
   "spec": "File:Li Zongren.jpg",
   "label": "",
@@ -8797,6 +9251,40 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 838
+ },
+ "wiki/loulan": {
+  "spec": "File:The Ruins of Lou-lan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "The Ruins of Lou-lan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ruins_of_Lou-lan.jpg",
+  "artist": "Albert Herrmann & Georg Westermann",
+  "license": "Public domain",
+  "w": 640,
+  "h": 474
+ },
+ "wiki/loulan/1": {
+  "spec": "File:Loulan beauty face.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Loulan beauty face.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loulan_beauty_face.jpg",
+  "artist": "漫漫长冬",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 656
+ },
+ "wiki/loulan/2": {
+  "spec": "罗布泊",
+  "qid": "Q319412",
+  "label": "罗布泊",
+  "desc": "新疆湖泊",
+  "file": "Basin of Lop Nur 90.25E, 40.10N, Kum Tagh and Astin Tagh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basin_of_Lop_Nur_90.25E,_40.10N,_Kum_Tagh_and_Astin_Tagh.jpg",
+  "artist": "NASA. Color adjusting of this image (using Adobe Photoshop 6.0): Michael Gaebler",
+  "license": "Public domain",
+  "w": 500,
+  "h": 383
  },
  "wiki/lucai": {
   "spec": "File:葱烧海参 001.jpg",
@@ -9059,6 +9547,29 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/mahemude-kashigeli": {
+  "spec": "麻赫穆德·喀什噶里",
+  "qid": "Q563564",
+  "label": "麻赫穆德·喀什噶里",
+  "desc": "",
+  "file": "2015-09-11-080312 - Upal, Mausoleum des Uigurischen Philologen Muhamad Al Kashgari.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:2015-09-11-080312_-_Upal,_Mausoleum_des_Uigurischen_Philologen_Muhamad_Al_Kashgari.JPG",
+  "artist": "Zossolino",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/mahemude-kashigeli/1": {
+  "spec": "File:Mahmud al-Kashgari map.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mahmud al-Kashgari map.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahmud_al-Kashgari_map.jpg",
+  "artist": "Maytham Mahdipoor",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 585
  },
  "wiki/maodun": {
   "spec": "茅盾",
@@ -9429,6 +9940,17 @@
   "license": "CC BY-SA 3.0",
   "w": 330,
   "h": 247
+ },
+ "wiki/nang": {
+  "spec": "File:KashgarNaan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "KashgarNaan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KashgarNaan.jpg",
+  "artist": "User:Doron",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 528
  },
  "wiki/nanjing-datusha": {
   "spec": "侵华日军南京大屠杀遇难同胞纪念馆",
@@ -11252,6 +11774,17 @@
   "w": 640,
   "h": 444
  },
+ "wiki/talimu-he": {
+  "spec": "File:20240321 Aerial view of Tarim River in Xayar County.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20240321 Aerial view of Tarim River in Xayar County.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20240321_Aerial_view_of_Tarim_River_in_Xayar_County.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/tangtaizong": {
   "spec": "唐太宗",
   "qid": "Q9701",
@@ -11367,6 +11900,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 349
+ },
+ "wiki/tianshan": {
+  "spec": "天山天池",
+  "qid": "Q965252",
+  "label": "天山天池",
+  "desc": "中国新疆湖泊",
+  "file": "Tianchi Lake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 436
  },
  "wiki/tiansheng-sanqiao": {
   "spec": "天生三桥",
@@ -11664,6 +12209,17 @@
   "license": "CC0",
   "w": 640,
   "h": 360
+ },
+ "wiki/weiwuerzu": {
+  "spec": "File:El muqam uyghur del Xinjiang.jpg",
+  "label": "",
+  "desc": "",
+  "file": "El muqam uyghur del Xinjiang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_muqam_uyghur_del_Xinjiang.jpg",
+  "artist": "Liang Li",
+  "license": "CC0",
+  "w": 640,
+  "h": 429
  },
  "wiki/wenchenggongzhu": {
   "spec": "File:Statue of Princess Wencheng 01.jpg",
@@ -12302,6 +12858,41 @@
   "w": 640,
   "h": 426
  },
+ "wiki/xiangfei-rongfei": {
+  "spec": "File:Afaq Khoja Mausoleum (2017, 3 by 4 crop).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Afaq Khoja Mausoleum (2017, 3 by 4 crop).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Afaq_Khoja_Mausoleum_(2017,_3_by_4_crop).jpg",
+  "artist": "David Stanley from Nanaimo, Canada",
+  "license": "CC BY 2.0",
+  "w": 500,
+  "h": 375
+ },
+ "wiki/xiangfei-rongfei/1": {
+  "spec": "清东陵",
+  "qid": "Q306978",
+  "label": "清东陵",
+  "desc": "陵墓",
+  "file": "Eastern Qing Tombs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastern_Qing_Tombs.jpg",
+  "artist": "gongfu_king",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 425
+ },
+ "wiki/xiangfei-rongfei/2": {
+  "spec": "新华门",
+  "qid": "Q11081673",
+  "label": "新华门",
+  "desc": "北京市中南海正门",
+  "file": "中南海 傍晚 正方向.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%97%E6%B5%B7_%E5%82%8D%E6%99%9A_%E6%AD%A3%E6%96%B9%E5%90%91.jpg",
+  "artist": "維基小霸王",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/xiangfei/1": {
   "spec": "File:Portraits of Famous Men - Emperor Shun 2.jpg",
   "label": "",
@@ -12644,6 +13235,39 @@
   "file": "Yanshan Xin Qiji Mu 2017.01.14 15-43-45.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Yanshan_Xin_Qiji_Mu_2017.01.14_15-43-45.jpg",
   "artist": "Zhangzhugang",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/xiongnu": {
+  "spec": "File:Warring States Xiongnu Gold Crown - a (cropped).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Warring States Xiongnu Gold Crown - a (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warring_States_Xiongnu_Gold_Crown_-_a_(cropped).jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "w": 640,
+  "h": 623
+ },
+ "wiki/xiongnu/1": {
+  "spec": "File:Lady Zhaojun Leaves China, by You Qiu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Lady Zhaojun Leaves China, by You Qiu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lady_Zhaojun_Leaves_China,_by_You_Qiu.jpg",
+  "artist": "You Qiu",
+  "license": "Public domain",
+  "w": 640,
+  "h": 45
+ },
+ "wiki/xiongnu/2": {
+  "spec": "File:Inscription of Baruun ilgen hills (2016).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Inscription of Baruun ilgen hills (2016).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Inscription_of_Baruun_ilgen_hills_(2016).jpg",
+  "artist": "Badamsambu",
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
@@ -13209,6 +13833,18 @@
   "w": 640,
   "h": 425
  },
+ "wiki/yili-he": {
+  "spec": "伊犁河",
+  "qid": "Q192567",
+  "label": "伊犁河",
+  "desc": "流经中国和哈萨克斯坦的跨境河流",
+  "file": "River-ili-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:River-ili-2.jpg",
+  "artist": "en:User:Edmon2004",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 375
+ },
  "wiki/yinxu": {
   "spec": "殷墟",
   "qid": "Q464904",
@@ -13362,6 +13998,29 @@
   "license": "CC BY-SA 3.0",
   "w": 630,
   "h": 969
+ },
+ "wiki/yucong": {
+  "spec": "玉琮",
+  "qid": "Q1125665",
+  "label": "玉琮",
+  "desc": "",
+  "file": "Jade Cong Jinsha.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Jade_Cong_Jinsha.JPG",
+  "artist": "Farm",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 960
+ },
+ "wiki/yucong/1": {
+  "spec": "File:Jade Cong King, 2018-06-09 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jade Cong King, 2018-06-09 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jade_Cong_King,_2018-06-09_01.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
  },
  "wiki/yuefei": {
   "spec": "岳飞",

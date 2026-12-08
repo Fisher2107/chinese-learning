@@ -52,7 +52,9 @@ const RIVERS = [
   { zh: '塔里木河', ne: ['Tarim'], at: [84.5, 40.9] },
   { zh: '叶尔羌河', ne: ['Yarkant'], box: [73, 35, 82, 41] },
   { zh: '额尔齐斯河', ne: ['Ertis', 'Ertix'], box: [85, 46, 91, 49] },
-  { zh: '伊犁河', ne: ['Ile'], box: [80, 43, 85, 45] },
+  // 伊犁河: Natural Earth's "Ile" runs mostly through Kazakhstan, so the old [80, 43, 85, 45] box
+  // (a quarter of the points must be inside) dropped it. Whole river, plus "Künes" (巩乃斯河) upstream.
+  { zh: '伊犁河', ne: ['Ile', 'Künes'], box: [73, 42.5, 86, 46.5], at: [81.3, 43.9] },
   { zh: '汉江', ne: ['Han'], box: [105, 30, 115, 34.5] },
   { zh: '嘉陵江', ne: ['Jialing'] },
   { zh: '岷江', ne: ['Min'], box: [102, 28, 105, 34] },
