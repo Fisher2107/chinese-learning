@@ -4,7 +4,7 @@ name: 吴三桂
 en: Wu Sangui
 kind: 人物
 era: [ming, qing]
-aka: [平西王, 平西伯, 吴周, 三藩之乱, 三藩, 陈圆圆, 圆圆曲, 冲冠一怒为红颜, 山海关, 一片石, 永历帝, 南明]
+aka: [平西王, 平西伯, 吴周, 三藩之乱, 三藩, 陈圆圆, 圆圆曲, 冲冠一怒为红颜, 一片石, 永历帝, 南明]
 province: [liaoning, hebei, yunnan, hunan]
 city: [kunming, hengyang]
 image: 'File:Wu Sangui.jpg'

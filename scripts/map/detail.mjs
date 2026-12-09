@@ -69,6 +69,10 @@ const RIVERS = [
   { zh: '汾河', ne: ['Fen'] },
   // 北京's river: 卢沟桥 crosses it
   { zh: '永定河', ne: ['Yongding'], box: [113, 39, 117.5, 41], at: [116.0, 39.95], lz: 1.6 },
+  // 天津's river and 河北's: Natural Earth has only the short main stream, 三岔河口 to 大沽口
+  { zh: '海河', ne: ['Hai'], box: [116.8, 38.8, 118, 39.5], at: [117.35, 39.1], lz: 1.6 },
+  // 承德 and 唐山's river, from the 坝上 to the 渤海
+  { zh: '滦河', ne: ['Luan'], box: [116, 39, 119.5, 42.5], at: [118.3, 40.6], lz: 1.6 },
   // 新安江 → 富春江 → 钱塘江: Natural Earth calls the whole river "Fuchun" and stops at 杭州, so the
   // estuary out past 盐官 (where people watch the tidal bore) is added by hand.
   {
