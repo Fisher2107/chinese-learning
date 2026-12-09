@@ -1,0 +1,29 @@
+---
+title: 泉州 · 头上的花园
+subtitle: 来泉州，必须做的一件事
+place: 福建 · 泉州
+provinces: [fujian]
+kind: 家乡必做
+color: "#D9577A"
+sources:
+  - { title: "新华网：活力中国调研行｜福建蟳埔村：簪花如潮涌 古村焕新生（2025-08-20）", url: "https://www.news.cn/culture/20250820/7dcf4597b0a54e3b996cf54d702f7d41/c.html" }
+  - { title: "新华网：泉州蟳埔：非遗火爆出圈 古村焕发新生（2026-12-01）", url: "https://www.news.cn/culture/20261201/2b7d16489e27449b982030abb829e87b/c.html" }
+  - { title: "中国日报网：何以中国丨簪花摇曳闽韵间：非遗里的花漾美学（2025-04-19）", url: "https://cn.chinadaily.com.cn/a/202504/19/WS680311b0a310e29a7c4aa203.html" }
+  - { title: "澎湃（闽南网）：泉州蚵壳厝：成就一种建筑奇迹（2021-05-07）", url: "https://m.thepaper.cn/baijiahao_12556544" }
+  - { title: "凤凰网（福建日报）：蟳埔风俗海丝韵（2015-10-29）", url: "https://news.ifeng.com/c/7ff0tUZ0Mat" }
+  - { title: "UNESCO: Quanzhou: Emporium of the World in Song-Yuan China", url: "https://whc.unesco.org/en/list/1561" }
+  - { title: "维基百科：泉州：宋元中国的世界海洋商贸中心", url: "https://zh.wikipedia.org/wiki/泉州：宋元中国的世界海洋商贸中心" }
+  - { title: "人民日报：蟳埔簪花春常在（2024-11-11）", url: "https://paper.people.com.cn/rmrbwap/html/2024-11/11/nw.D110000renmrb_20241111_2-20.htm" }
+  - { title: "澎湃新闻：蟳埔簪花火爆，背后是渔家女对幸福的追求（2023-04-16）", url: "https://www.thepaper.cn/newsDetail_forward_22725477" }
+  - { title: "扬子晚报（光明网）：繁花簪头 活得漂亮（2025-06-15）", url: "https://www.yzwb.net/news/yw/202506/t20250615_221925.html" }
+  - { title: "澎湃：时隔22年福州重回省内经济第一，然后呢？（2022）", url: "https://m.thepaper.cn/newsDetail_forward_16849468" }
+  - { title: "每日经济新闻：泉州经济总量连续22年居全省首位（2021-07-27）", url: "https://www.nbd.com.cn/articles/2021-07-27/1855043.html" }
+  - { title: "Wiktionary: satin (etymology)", url: "https://en.wiktionary.org/wiki/satin" }
+  - { title: "闽声（福建日报）：蚵壳厝，海滨小镇独有的悠长余韵（2020-12-04）", url: "https://www.fjdaily.com/app/content/2020-12/04/content_882216.html" }
+  - { title: "泉州非物质文化遗产库：泉州蚵壳厝营造技艺", url: "http://www.mnwhstq.com/szzy/qzfwzwhyck/201606/t20160612_83627.htm" }
+  - { title: "澎湃新闻：中国运动品牌四十年：一条从晋江车间延展出的产业进阶之路（2026-06-25）", url: "https://www.thepaper.cn/newsDetail_forward_33444867" }
+  - { title: "第一财经：中国“运动鞋之都”的故事，可以从一座家族祠堂说起（2026-08-07）", url: "https://www.yicai.com/news/103309164.html" }
+inspiration:
+  - https://www.instagram.com/p/Deyea9Ts9k8/
+---
+问一个泉州人，来泉州必须做什么？她说：去海边的渔村，在头上戴一圈花。可是在那个村子里，戴花的不只是游客。

@@ -3,7 +3,7 @@ id: xinjiang-jiaopei
 name: 新疆的“教培中心”
 kind: 事件
 era: [new-era]
-aka: [新疆问题, 教培中心, 职业技能教育培训中心, 再教育营, 去极端化, 反恐, 七五事件, 乌鲁木齐七五事件, 昆明火车站暴恐案, 新疆棉花, 维吾尔族, 涉疆, 新疆人权报告, 新疆公安文件]
+aka: [新疆问题, 教培中心, 职业技能教育培训中心, 再教育营, 去极端化, 反恐, 七五事件, 乌鲁木齐七五事件, 昆明火车站暴恐案, 新疆棉花, 涉疆, 新疆人权报告, 新疆公安文件]
 sensitive: true
 province: [xinjiang]
 city: [wulumuqi, kashi, hetian]

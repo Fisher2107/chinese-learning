@@ -18,8 +18,26 @@ const RIVERS = [
   { zh: '通天河', ne: ['Tongtian'], major: true },
   { zh: '黄河', ne: ['Huang'], major: true, at: [109.8, 40.6] },
   { zh: '淮河', ne: ['Huai'], at: [116.6, 32.75] },
-  { zh: '珠江', ne: ['Xi'], at: [112.2, 23.3] },
+  // 西江 main stem: Natural Earth's "Xi" (梧州 down) and "Xun" (浔江, 桂平–梧州); the 黔江 stretch
+  // from 石龙 (where the 柳江 joins the 红水河) past 武宣 to 桂平 is missing, so it is drawn by hand.
+  {
+    zh: '珠江', ne: ['Xi', 'Xun'], at: [112.2, 23.3],
+    extra: [[109.53, 23.8], [109.62, 23.68], [109.66, 23.59], [109.8, 23.52], [109.95, 23.5], [110.03, 23.45], [110.09, 23.41]],
+  },
   { zh: '红水河', ne: ['Hongshui'] },
+  // 广西's rivers: 邕江 through 南宁 (Natural Earth "Yu", 郁江), 柳江 through 柳州, and 漓江, which
+  // Natural Earth doesn't have: drawn by hand from the 灵渠 mouth at 溶江 past 灵川, 桂林, 大圩,
+  // 杨堤, 兴坪 and 阳朔 to 平乐, where it becomes the 桂江.
+  { zh: '邕江', ne: ['Yu'], box: [107.5, 22.4, 110.2, 23.6], at: [108.45, 22.8], lz: 1.6 },
+  { zh: '柳江', ne: ['Liu'], box: [109, 23.5, 110, 24.6], at: [109.45, 24.1], lz: 1.6 },
+  {
+    zh: '漓江', ne: [], at: [110.47, 25.05], lz: 1.6,
+    extra: [
+      [110.53, 25.54], [110.45, 25.49], [110.36, 25.43], [110.32, 25.39], [110.3, 25.32], [110.296, 25.27],
+      [110.36, 25.24], [110.44, 25.21], [110.5, 25.13], [110.52, 25.05], [110.5, 24.97], [110.52, 24.92],
+      [110.5, 24.85], [110.49, 24.78], [110.55, 24.72], [110.6, 24.67], [110.64, 24.63],
+    ],
+  },
   { zh: '黑龙江', ne: ['Heilong Jiang', 'Amur'], box: [119, 45, 136, 54], at: [127.4, 49.9] },
   { zh: '额尔古纳河', ne: ['Argun’'], box: [115, 47, 122, 54] },
   { zh: '乌苏里江', ne: ['Ussuri'], box: [130, 44, 136, 49] },
@@ -34,7 +52,9 @@ const RIVERS = [
   { zh: '塔里木河', ne: ['Tarim'], at: [84.5, 40.9] },
   { zh: '叶尔羌河', ne: ['Yarkant'], box: [73, 35, 82, 41] },
   { zh: '额尔齐斯河', ne: ['Ertis', 'Ertix'], box: [85, 46, 91, 49] },
-  { zh: '伊犁河', ne: ['Ile'], box: [80, 43, 85, 45] },
+  // 伊犁河: Natural Earth's "Ile" runs mostly through Kazakhstan, so the old [80, 43, 85, 45] box
+  // (a quarter of the points must be inside) dropped it. Whole river, plus "Künes" (巩乃斯河) upstream.
+  { zh: '伊犁河', ne: ['Ile', 'Künes'], box: [73, 42.5, 86, 46.5], at: [81.3, 43.9] },
   { zh: '汉江', ne: ['Han'], box: [105, 30, 115, 34.5] },
   { zh: '嘉陵江', ne: ['Jialing'] },
   { zh: '岷江', ne: ['Min'], box: [102, 28, 105, 34] },
