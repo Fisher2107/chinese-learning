@@ -1,4 +1,5 @@
 import type { Era, HistoryIndex } from './history.ts'
+import type { GeoCardsFile, GeoFile } from './geo.ts'
 import { useEffect, useState } from 'react'
 import type { CitiesFile, ContentIndex, DialectFile, FeedFile, PhotosFile, PlacesFile, RegionsFile, SeriesFile, TextFile, WikiIndex, WikiPage } from './types.ts'
 
@@ -26,6 +27,8 @@ export const loadFeed = () => getJson<FeedFile>('content/feed.json')
 export const loadCities = () => getJson<CitiesFile>('content/cities.json')
 export const loadDialect = () => getJson<DialectFile>('content/dialect.json')
 export const loadRegions = () => getJson<RegionsFile>('content/regions.json')
+export const loadGeo = () => getJson<GeoFile>('content/geo.json')
+export const loadGeoCards = () => getJson<GeoCardsFile>('content/geo-cards.json')
 export const loadHistory = () => getJson<HistoryIndex>('content/history.json')
 export const loadEra = (id: string) => getJson<Era>(`content/history/${id}.json`)
 export const loadPhotos = () => getJson<PhotosFile>('content/photos.json')

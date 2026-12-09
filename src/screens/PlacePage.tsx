@@ -1,5 +1,5 @@
 import { Photo } from '../components/Photo.tsx'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'motion/react'
 import { ArrowRightIcon, BooksIcon, CaretRightIcon, ChatCircleDotsIcon, CheckCircleIcon, DiceFiveIcon, InfoIcon, MapPinIcon, PathIcon, PlayIcon, SealCheckIcon, StampIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from '../lib/live.ts'
@@ -41,7 +41,6 @@ export function PlacePage({ id }: { id: string }) {
   useEffect(() => {
     visitPlace(id)
   }, [id])
-  const isLearnt = useCallback((c: string) => marks.learnt.has(markKey('city', c)), [marks.learnt])
   const links = useMemo(() => (placesFile ? placeLinks(placesFile.places) : undefined), [placesFile])
   const names = useMemo(() => new Map((placesFile?.places ?? []).map((p) => [p.id, p.name])), [placesFile])
   const written = useMemo(() => new Set((citiesFile?.cities ?? []).filter((c) => c.intro.length).map((c) => c.id)), [citiesFile])
@@ -171,7 +170,7 @@ export function PlacePage({ id }: { id: string }) {
 
         <Fold id="place-map" title={cities.length ? `地图 · ${cities.length}个城市` : '地图'}>
           <div className="tile overflow-hidden">
-            <ProvinceMap prov={id} names={names} learnt={isLearnt} stories={written} color={color} sights={pins} rivers={rivers} />
+            <ProvinceMap prov={id} names={names} stories={written} color={color} sights={pins} rivers={rivers} />
           </div>
           {(cities.length > 0 || pins.length > 0) && <MapKey sights={pins.length > 0} />}
           <div className="mt-3 flex gap-2">

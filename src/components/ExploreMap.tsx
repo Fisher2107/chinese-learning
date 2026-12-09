@@ -2,9 +2,13 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, type Ref } from 
 import { MAP } from '../lib/places.ts'
 import { CITIES, DETAIL, isCanal, type MapCity } from '../lib/cities.ts'
 import type { EraLayer, MapPin } from '../lib/history.ts'
+import { ALL_LAYERS, GEO_LINES, distToLines, type Landmark, type LayerId } from '../lib/geo.ts'
 
-/** What a tap picked: on the 历史 map also a state or a neighbour (its index in the layer) or a pin (its id). */
-export type Selection = { kind: 'province' | 'city' | 'country' | 'state' | 'pin' | 'neighbour'; id: string }
+/**
+ * What a tap picked: on the 历史 map also a state or a neighbour (its index in the layer) or a pin (its id);
+ * `geo` is a river, lake, range, peak, landform, sea or 名胜 with no 百科 page, by name.
+ */
+export type Selection = { kind: 'province' | 'city' | 'country' | 'state' | 'pin' | 'neighbour' | 'geo'; id: string }
 /** a big name over a block of provinces (分区), in map coordinates */
 /** A name over an area: a 分区 region, or a state on the 历史 map (`small`: a port or a lost territory). */
 export type Area = { key: string; text: string; x: number; y: number; color: string; small?: boolean }
@@ -16,17 +20,8 @@ export type MapSight = { id: string; name: string; x: number; y: number; person?
 /** sights show from this zoom on (all of China = 1) */
 const SIGHT_Z = 2.4
 
-/**
- * How much the map draws, least to most: each step adds to the one before.
- * 省份 just the provinces · 省会 + capitals · 城市 + every city · 地理 + rivers, lakes, mountains,
- * seas and other countries · 全部 + the 百科 pins.
- */
-export const MAP_LEVELS = ['省份', '省会', '城市', '地理', '全部'] as const
-export const FULL_LEVEL = MAP_LEVELS.length - 1
-const L_CAPITALS = 1
-const L_CITIES = 2
-const L_GEO = 3
-const L_SIGHTS = 4
+/** 名胜 by fame: the top ones show on the whole-China map, the rest as you zoom in */
+const landmarkZ = (l: Landmark) => (l.famous && l.famous <= 10 ? 0 : l.famous ? 1.3 : 2)
 
 /** screen = map · k + (x, y) */
 interface View {
@@ -68,7 +63,6 @@ export function ExploreMap({
   fill,
   selected,
   onSelect,
-  learnt,
   stories,
   insets = { top: 0, bottom: 0 },
   initialBox,
@@ -76,11 +70,17 @@ export function ExploreMap({
   sights = [],
   onSight,
   layer,
-  level = FULL_LEVEL,
+  layers = ALL_LAYERS,
+  landmarks = [],
+  geoTaps = false,
   api,
 }: {
-  /** how much to draw, an index into MAP_LEVELS (the selection always shows) */
-  level?: number
+  /** what to draw (see LAYERS); the selection always shows */
+  layers?: ReadonlySet<LayerId>
+  /** 名胜: tapping one with a 百科 page calls onSight, one without selects it as `geo` */
+  landmarks?: Landmark[]
+  /** rivers, lakes, ranges, peaks, landforms and seas can be tapped (selected as `geo`) */
+  geoTaps?: boolean
   /** open looking at this box instead of where the user left off */
   initialBox?: Box
   /** province id → name */
@@ -89,8 +89,6 @@ export function ExploreMap({
   fill: (id: string) => string
   selected?: Selection
   onSelect: (s?: Selection) => void
-  /** ids marked 学会了, as `p:<province>` and `c:<city>` */
-  learnt: Set<string>
   /** city ids that have a written page: they show up earlier */
   stories: Set<string>
   /** parts of the screen covered by floating UI, for fitting */
@@ -111,7 +109,7 @@ export function ExploreMap({
   const base = useRef<View>(undefined)
   const live = useRef<View>(undefined)
   const anim = useRef(0)
-  const hits = useRef<{ labels: LabelHit[]; cities: CityHit[]; sights: CityHit[] }>({ labels: [], cities: [], sights: [] })
+  const hits = useRef<{ labels: LabelHit[]; cities: CityHit[]; sights: CityHit[]; landmarks: (CityHit & { page?: string })[] }>({ labels: [], cities: [], sights: [], landmarks: [] })
   const insetsRef = useRef(insets)
   insetsRef.current = insets
 
@@ -414,6 +412,10 @@ export function ExploreMap({
     for (const h of hits.current.sights) {
       if (Math.hypot(h.x - x, h.y - y) / scale < h.r) return onSight?.(h.id)
     }
+    // a 名胜: its 百科 page, or its card
+    for (const h of hits.current.landmarks) {
+      if (Math.hypot(h.x - x, h.y - y) / scale < h.r) return h.page && onSight ? onSight(h.page) : onSelect({ kind: 'geo', id: h.id })
+    }
 
     // Then try the nearest city dot.
     let best: string | undefined
@@ -423,6 +425,22 @@ export function ExploreMap({
       if (d < bestD) [best, bestD] = [h.id, d]
     }
     if (best) return onSelect({ kind: 'city', id: best })
+    // a river, or a mountain range's ridge, close to the finger
+    if (geoTaps) {
+      const mx = (sx - v.x) / v.k
+      const my = (sy - v.y) / v.k
+      let geo: string | undefined
+      let geoD = Infinity
+      for (const g of GEO_LINES) {
+        if (!layers.has(g.kind === 'river' ? 'water' : 'mountains')) continue
+        // in screen pixels: rivers are thin lines, ranges wide bands
+        const reach = (g.kind === 'river' ? 13 : 9) / v.k
+        if (mx < g.box[0] - reach || mx > g.box[2] + reach || my < g.box[1] - reach || my > g.box[3] + reach) continue
+        const d = distToLines(mx, my, g.lines)
+        if (d < reach && d * (g.kind === 'river' ? 1 : 1.4) < geoD) [geo, geoD] = [g.name, d * (g.kind === 'river' ? 1 : 1.4)]
+      }
+      if (geo) return onSelect({ kind: 'geo', id: geo })
+    }
     // tiny divisions (Hong Kong, Macau…) catch taps near them
     for (const p of MAP.provinces) {
       if (!p.small) continue
@@ -470,10 +488,9 @@ export function ExploreMap({
       return 2.7
     }
     const labelZ = (c: MapCity) => (c.rank === 1 ? 0 : c.rank === 2 ? 1.45 : c.rank === 3 ? 2.1 : stories.has(c.id) ? 2.5 : 3.2)
-    // 省份 draws no cities, 省会 only the capitals (rank 1–2); a picked city shows either way.
+    // 省会 is 北京 and the capitals (rank 1–2), 城市 the rest; a picked city shows either way.
     // 历史 draws none: the era's own capitals and places stand in for today's cities.
-    const shown = (c: MapCity) =>
-      !layer && (level >= L_CITIES || (level >= L_CAPITALS && c.rank <= 2) || (selected?.kind === 'city' && selected.id === c.id))
+    const shown = (c: MapCity) => (selected?.kind === 'city' && selected.id === c.id) || (!layer && layers.has(c.rank <= 2 ? 'capitals' : 'cities'))
     const dots = CITIES.filter((c) => shown(c) && z >= minZ(c) && onScreen(sx(c.x), sy(c.y)))
     const selCity = selected?.kind === 'city' ? dots.find((c) => c.id === selected.id) : undefined
 
@@ -485,8 +502,9 @@ export function ExploreMap({
       const r = c.rank === 1 ? 7 : c.rank === 2 ? 4.5 : 3.5
       const px = sx(c.x)
       const py = sy(c.y)
-      const size = active ? 19 : c.rank <= 2 ? 17 : c.rank === 3 ? 16 : 15
-      const text = c.name + (learnt.has(`c:${c.id}`) ? ' ✓' : '')
+      // a size or two under the province names, so the provinces still read first
+      const size = active ? 17 : c.rank === 1 ? 15 : c.rank === 2 ? 14 : 13
+      const text = c.name
       const gap = r + (active ? 7 : 5)
       const positions: [number, number, Anchor][] = [
         [px + gap, py + size * 0.32, 'start'],
@@ -512,12 +530,42 @@ export function ExploreMap({
       const py = sy(p.cy)
       const name = names.get(p.id)
       if (!name || !onScreen(px, py, 0)) return
-      const text = name + (learnt.has(`p:${p.id}`) ? ' ✓' : '')
+      const text = name
       const size = active ? 19 : z < 1.3 ? 16 : 18
       const box = textBox(px, py, text, size, 'middle', 0.04)
       if (!fits(box)) return
       labels.push({ key: `p-${p.id}`, x: px, y: py, text, size, anchor: 'middle', cls: active ? 'map-province map-selected' : 'map-province' })
       labelHits.push({ selection: { kind: 'province', id: p.id }, box })
+    }
+
+    // Geography: a river, lake, range, peak, landform or sea's name (tap it for its card)
+    const selGeo = selected?.kind === 'geo' ? selected.id : undefined
+    type GeoSpec = { x: number; y: number; dy: number; text: string; size: number; cls: string; tracking: number }
+    const labelSpec = (l: (typeof DETAIL.labels)[number]): GeoSpec =>
+      l.kind === 'sea'
+        ? { x: l.x, y: l.y, dy: 0, text: l.zh, size: 13, cls: 'map-sea', tracking: 0.4 }
+        : l.kind === 'peak'
+          ? { x: l.x, y: l.y, dy: 0, text: `▲${l.zh}`, size: 11, cls: 'map-shan', tracking: 0 }
+          : l.kind === 'shan'
+            ? { x: l.x, y: l.y, dy: 0, text: l.zh, size: 12, cls: 'map-range', tracking: 0.25 }
+            : { x: l.x, y: l.y, dy: 0, text: l.zh, size: 12, cls: 'map-land', tracking: 0.3 }
+    const geoSpec = (name: string): GeoSpec | undefined => {
+      const r = DETAIL.rivers.find((g) => g.zh === name)
+      if (r) return { x: r.x, y: r.y, dy: -4, text: name, size: 11, cls: 'map-water', tracking: 0 }
+      const k = DETAIL.lakes.labels.find((g) => g.zh === name)
+      if (k) return { x: k.x, y: k.y, dy: 14, text: name, size: 11, cls: 'map-water', tracking: 0 }
+      const l = DETAIL.labels.find((g) => g.zh === name)
+      return l && labelSpec(l)
+    }
+    const geoLabel = (name: string, g: GeoSpec) => {
+      const on = name === selGeo
+      const size = on ? g.size + 4 : g.size
+      const px = sx(g.x)
+      const py = sy(g.y) + g.dy
+      const box = textBox(px, py, g.text, size, 'middle', g.tracking)
+      if (!onScreen(px, py) || !fits(box)) return
+      labels.push({ key: `g-${name}`, x: px, y: py, text: g.text, size, anchor: 'middle', cls: on ? `${g.cls} map-selected` : g.cls })
+      if (geoTaps && !layer) labelHits.push({ selection: { kind: 'geo', id: name }, box })
     }
 
     // Region names first: they're what the 分区 map is for. Taps go through them to the province.
@@ -561,9 +609,11 @@ export function ExploreMap({
     if (selCity) cityLabel(selCity, true)
     const selProvince = selected?.kind === 'province' ? PROVINCE_CENTRE.get(selected.id) : undefined
     if (selProvince) provinceLabel(selProvince, true)
+    const selGeoSpec = selGeo ? geoSpec(selGeo) : undefined
+    if (selGeo && selGeoSpec) geoLabel(selGeo, selGeoSpec)
     for (const c of dots.filter((c) => c.rank === 1)) if (c !== selCity) cityLabel(c)
     // zoomed in, province names make way for cities; with no cities to show they stay
-    if ((z < 2.9 || level < L_CITIES) && z >= 0.6 && !layer)
+    if (layers.has('provinces') && (z < 2.9 || !layers.has('cities')) && z >= 0.6 && !layer)
       for (const p of MAP.provinces)
         if (p !== selProvince && (!p.small || z >= 1.6)) provinceLabel(p)
     if (z < 0.6 && fits(textBox(sx(W * 0.55), sy(H * 0.55), '中国', 20, 'middle', 0.2)))
@@ -571,10 +621,32 @@ export function ExploreMap({
     const ranked = dots.filter((c) => c.rank > 1 && c !== selCity && z >= labelZ(c)).sort((a, b) => a.rank - b.rank || +stories.has(b.id) - +stories.has(a.id) || b.pop - a.pop)
     for (const c of ranked) cityLabel(c)
 
+    // 名胜: the famous ones from the start, the rest as you zoom in (the picked one always)
+    const marks: (Landmark & { px: number; py: number; on: boolean })[] = []
+    const landmarkHits: (CityHit & { page?: string })[] = []
+    if (!layer)
+      for (const l of [...landmarks].sort((a, b) => (a.famous ?? 99) - (b.famous ?? 99))) {
+        const on = selGeo === l.name
+        if (!on && (!layers.has('landmarks') || z < landmarkZ(l))) continue
+        const px = sx(l.x)
+        const py = sy(l.y)
+        if (!onScreen(px, py, 0)) continue
+        marks.push({ ...l, px, py, on })
+        landmarkHits.push({ id: l.name, page: l.page, x: px, y: py, r: 15 })
+        const size = on ? 16 : 12
+        for (const [x, y, anchor] of [[px + 10, py + 4, 'start'], [px - 10, py + 4, 'end'], [px, py + 20, 'middle']] as [number, number, Anchor][]) {
+          const box = textBox(x, y, l.name, size, anchor)
+          if (!fits(box)) continue
+          labels.push({ key: `m-${l.name}`, x, y, text: l.name, size, anchor, cls: on ? 'map-city map-selected' : 'map-city map-landmark' })
+          landmarkHits.push({ id: l.name, page: l.page, x: (box[0] + box[2]) / 2, y: (box[1] + box[3]) / 2, r: Math.max(14, (box[2] - box[0]) / 2) })
+          break
+        }
+      }
+
     // 百科 pins: once zoomed in, after cities, before the background geography
     const pins: (MapSight & { px: number; py: number })[] = []
     const sightHits: CityHit[] = []
-    if (z >= SIGHT_Z && onSight && level >= L_SIGHTS)
+    if (z >= SIGHT_Z && onSight && layers.has('wiki'))
       for (const p of sights) {
         const px = sx(p.x)
         const py = sy(p.y)
@@ -591,10 +663,8 @@ export function ExploreMap({
         }
       }
 
-    const geo = level >= L_GEO
-    for (const l of DETAIL.labels)
-      if (geo && l.kind === 'sea' && z >= 0.6 && onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), l.zh, 13, 'middle', 0.4)))
-        labels.push({ key: `l-${l.zh}`, x: sx(l.x), y: sy(l.y), text: l.zh, size: 13, anchor: 'middle', cls: 'map-sea' })
+    const world = layers.has('world')
+    for (const l of DETAIL.labels) if (l.kind === 'sea' && world && z >= 0.6 && l.zh !== selGeo) geoLabel(l.zh, labelSpec(l))
     // countries: China's neighbours always, the rest of the world as there's room (big ones first)
     const selCountry = selected?.kind === 'country' ? DETAIL.neighbours.find((n) => n.id === selected.id) : undefined
     const countryZ = (rank: number) => (rank <= 1 ? 0 : rank === 2 ? 0.25 : rank === 3 ? 0.7 : rank === 4 ? 1.4 : 2.4)
@@ -603,7 +673,7 @@ export function ExploreMap({
     if (z < 6 && (!layer || layer.today))
       for (const n of countries) {
         const active = n === selCountry
-        if (!active && (!geo || z < countryZ(n.rank))) continue
+        if (!active && (!world || z < countryZ(n.rank))) continue
         const size = active ? 17 : 12
         const box = textBox(sx(n.x), sy(n.y), n.zh, size, 'middle', 0.15)
         if (onScreen(sx(n.x), sy(n.y)) && fits(box)) {
@@ -616,28 +686,22 @@ export function ExploreMap({
         if (onScreen(sx(r.x), sy(r.y)) && fits(textBox(sx(r.x), sy(r.y) - 6, r.name, 12, 'middle')))
           labels.push({ key: `route-${r.name}`, x: sx(r.x), y: sy(r.y) - 6, text: r.name, size: 12, anchor: 'middle', cls: 'map-route' })
     // water and land last: they give way to cities
-    if (geo) {
-      for (const r of DETAIL.rivers)
-        if (z >= r.lz && onScreen(sx(r.x), sy(r.y)) && fits(textBox(sx(r.x), sy(r.y) - 4, r.zh, 11, 'middle')))
-          labels.push({ key: `r-${r.zh}`, x: sx(r.x), y: sy(r.y) - 4, text: r.zh, size: 11, anchor: 'middle', cls: 'map-water' })
-      if (z >= 1.8)
-        for (const l of DETAIL.lakes.labels)
-          if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y) + 14, l.zh, 11, 'middle')))
-            labels.push({ key: `k-${l.zh}`, x: sx(l.x), y: sy(l.y) + 14, text: l.zh, size: 11, anchor: 'middle', cls: 'map-water' })
-      for (const l of DETAIL.labels) {
-        if (l.kind === 'sea') continue
-        if (l.kind === 'peak' && z < 2.4) continue
-        if (l.kind === 'shan' && z < 1.15) continue
-        if (l.kind === 'land' && z < 0.7) continue
-        const text = l.kind === 'peak' ? `▲${l.zh}` : l.zh
-        const size = l.kind === 'land' ? 12 : 11
-        if (onScreen(sx(l.x), sy(l.y)) && fits(textBox(sx(l.x), sy(l.y), text, size, 'middle', l.kind === 'land' ? 0.3 : 0)))
-          labels.push({ key: `g-${l.zh}`, x: sx(l.x), y: sy(l.y), text, size, anchor: 'middle', cls: l.kind === 'land' ? 'map-land' : 'map-shan' })
-      }
+    if (layers.has('water')) {
+      for (const r of DETAIL.rivers) if (z >= r.lz && r.zh !== selGeo) geoLabel(r.zh, geoSpec(r.zh)!)
+      if (z >= 1.5) for (const l of DETAIL.lakes.labels) if (l.zh !== selGeo) geoLabel(l.zh, geoSpec(l.zh)!)
     }
-    return { z, dots, pins, labels, hits: { labels: labelHits, cities: cityHits, sights: sightHits } }
+    const rangeRank = new Map(DETAIL.ranges.map((r) => [r.zh, r.rank]))
+    for (const l of DETAIL.labels) {
+      if (l.kind === 'sea' || l.zh === selGeo) continue
+      if (!layers.has(l.kind === 'land' ? 'land' : 'mountains')) continue
+      if (l.kind === 'peak' && z < 1.8) continue
+      if (l.kind === 'shan' && z < (rangeRank.get(l.zh) === 1 ? 0.9 : 1.6)) continue
+      if (l.kind === 'land' && z < 0.7) continue
+      geoLabel(l.zh, labelSpec(l))
+    }
+    return { z, dots, pins, marks, labels, selGeoSpec, hits: { labels: labelHits, cities: cityHits, sights: sightHits, landmarks: landmarkHits } }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, learnt, stories, names, areas, sights, onSight, layer, level])
+  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, stories, names, areas, sights, onSight, layer, layers, landmarks, geoTaps])
 
   useLayoutEffect(() => {
     if (layout) hits.current = layout.hits
@@ -649,6 +713,10 @@ export function ExploreMap({
   const selCountry = selected?.kind === 'country' ? selected.id : undefined
   const selState = selected?.kind === 'state' ? selected.id : undefined
   const riverW = (major: boolean) => (layout ? (major ? Math.min(3.2, 1.3 + layout.z * 0.12) : Math.min(2, 0.6 + layout.z * 0.1)) : 1)
+  /** a range's band, in screen pixels: wider as you zoom in */
+  const rangeW = (rank: number) => (layout ? (rank === 1 ? Math.min(13, 5 + layout.z * 1.6) : Math.min(9, 3.5 + layout.z * 1.2)) : 6)
+  const selGeo = selected?.kind === 'geo' ? selected.id : undefined
+  const selRiver = selGeo ? DETAIL.rivers.find((r) => r.zh === selGeo) : undefined
 
   return (
     <div ref={wrap} className="map-ocean absolute inset-0 touch-none overflow-hidden select-none" style={{ cursor: 'grab' }}>
@@ -693,13 +761,29 @@ export function ExploreMap({
                 vectorEffect="non-scaling-stroke"
               />
             ))}
-            {level >= L_GEO && <path d={DETAIL.lakes.d} className="map-lake" />}
-            {level >= L_GEO && DETAIL.rivers.map((r) =>
-              isCanal(r.zh) ? (
-                <path key={r.zh} d={r.d} fill="none" className="map-canal" strokeWidth={riverW(false) + 0.4} strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
+            {/* mountain ranges: a soft band with a darker ridge down the middle */}
+            {DETAIL.ranges.map((r) =>
+              layers.has('mountains') || r.zh === selGeo ? (
+                <g key={r.zh} pointerEvents="none" className={r.zh === selGeo ? 'map-ridge map-ridge-on' : 'map-ridge'}>
+                  <path d={r.d} strokeWidth={rangeW(r.rank)} className="map-ridge-band" vectorEffect="non-scaling-stroke" />
+                  <path d={r.d} strokeWidth={rangeW(r.rank) * 0.38} className="map-ridge-line" vectorEffect="non-scaling-stroke" />
+                </g>
+              ) : null,
+            )}
+            {layers.has('water') && <path d={DETAIL.lakes.d} className="map-lake" pointerEvents="none" />}
+            {DETAIL.rivers.map((r) =>
+              !layers.has('water') && r.zh !== selGeo ? null : isCanal(r.zh) ? (
+                <path key={r.zh} d={r.d} fill="none" className="map-canal" strokeWidth={riverW(false) + 0.4} strokeDasharray="5 4" vectorEffect="non-scaling-stroke" pointerEvents="none" />
               ) : (
-                <path key={r.zh} d={r.d} fill="none" className="map-river" strokeWidth={riverW(r.major)} strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                <path key={r.zh} d={r.d} fill="none" className="map-river" strokeWidth={riverW(r.major)} strokeLinecap="round" vectorEffect="non-scaling-stroke" pointerEvents="none" />
               ),
+            )}
+            {/* the picked river: drawn again on top, thicker, with a halo */}
+            {selRiver && (
+              <g pointerEvents="none" fill="none" strokeLinecap="round">
+                <path d={selRiver.d} stroke="var(--map-halo)" strokeWidth={riverW(true) + 7} vectorEffect="non-scaling-stroke" />
+                <path d={selRiver.d} className="map-river-on" strokeWidth={riverW(true) + 2.5} vectorEffect="non-scaling-stroke" />
+              </g>
             )}
             {layer?.routes.map((r) => (
               <path key={r.name} d={r.d} fill="none" stroke="var(--map-route)" strokeWidth={2.4} strokeDasharray="7 5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" pointerEvents="none" />
@@ -735,7 +819,6 @@ export function ExploreMap({
               {layout.dots.map((c) => {
                 const cx = c.x * v.k + v.x
                 const cy = c.y * v.k + v.y
-                const isLearnt = learnt.has(`c:${c.id}`)
                 const r = c.rank <= 2 ? 4.5 : 3.5
                 return (
                   <g key={c.id}>
@@ -747,14 +830,25 @@ export function ExploreMap({
                         cx={cx}
                         cy={cy}
                         r={c.id === selCity ? r + 1.5 : r}
-                        fill={isLearnt ? '#2BAE85' : c.kind === 'spot' ? '#F7A43A' : 'var(--map-halo)'}
-                        stroke={isLearnt ? 'var(--map-halo)' : c.rank <= 2 ? 'var(--text)' : 'var(--mute)'}
+                        fill={c.kind === 'spot' ? '#F7A43A' : 'var(--map-halo)'}
+                        stroke={c.rank <= 2 ? 'var(--text)' : 'var(--mute)'}
                         strokeWidth={c.rank <= 2 ? 2 : 1.5}
                       />
                     )}
                   </g>
                 )
               })}
+              {/* a picked lake, peak, landform or sea: a ring where it is */}
+              {layout.selGeoSpec && !selRiver && !DETAIL.ranges.some((r) => r.zh === selGeo) && (
+                <circle cx={layout.selGeoSpec.x * v.k + v.x} cy={layout.selGeoSpec.y * v.k + v.y} r={13} className="map-pulse" />
+              )}
+              {layout.marks.map((m) => (
+                <g key={`lm-${m.name}`}>
+                  {m.on && <circle cx={m.px} cy={m.py} r={13} className="map-pulse" />}
+                  <circle cx={m.px} cy={m.py} r={m.on ? 8 : m.famous && m.famous <= 10 ? 7 : 6} className="map-landmark-dot" strokeWidth={1.5} />
+                  <path d={roof(m.px, m.py, m.on ? 1.2 : m.famous && m.famous <= 10 ? 1.05 : 0.9)} fill="white" />
+                </g>
+              ))}
               {layout.pins.map((p) =>
                 p.person ? (
                   <g key={`pin-${p.id}`}>
@@ -830,6 +924,12 @@ function PinMark({ pin, x, y, on, z }: { pin: MapPin; x: number; y: number; on: 
       <circle cx={x} cy={y} r={on ? 6.5 : 5} fill="var(--color-dai)" stroke="var(--map-halo)" strokeWidth={2} />
     </g>
   )
+}
+
+/** A little temple, white on the 名胜 dot: a roof over a wall. */
+function roof(x: number, y: number, s: number) {
+  const r = (n: number) => n.toFixed(1)
+  return `M${r(x - 4 * s)} ${r(y - 0.4 * s)}L${r(x)} ${r(y - 4 * s)}L${r(x + 4 * s)} ${r(y - 0.4 * s)}ZM${r(x - 2.6 * s)} ${r(y + 0.2 * s)}h${r(5.2 * s)}v${r(3.4 * s)}h${r(-5.2 * s)}Z`
 }
 
 function star(cx: number, cy: number, r: number) {
