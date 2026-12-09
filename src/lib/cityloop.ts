@@ -58,9 +58,9 @@ export function planRound(file: CityCardsFile, rows: Map<string, CityProgress>, 
   return { reviews, fresh: waiting.slice(0, n), metToday, next: waiting[n], left: waiting.length }
 }
 
-/** What the start button says: "5 座新城市 · 3 座复习". */
+/** What the start button says: "新学 5 座，复习 3 座". */
 export function roundLabel(plan: Plan): string {
-  return [plan.fresh.length && `${plan.fresh.length} 座新城市`, plan.reviews.length && `${plan.reviews.length} 座复习`].filter(Boolean).join(' · ')
+  return [plan.fresh.length && `新学 ${plan.fresh.length} 座`, plan.reviews.length && `复习 ${plan.reviews.length} 座`].filter(Boolean).join('，')
 }
 
 /** Shown its 名片 for the first time: it gets a card, due now. */
@@ -166,7 +166,7 @@ export function makeQuestion(id: string, kind: QKind, file: CityCardsFile, met: 
         key,
         city: id,
         kind,
-        prompt: `“${card.food!.short}”是哪座城市的？`,
+        prompt: `“${card.food!.short}”是哪座城市的名吃？`,
         options: cityOptions(others(id, file, met, (cid) => !!file.cards[cid].food)),
         answer: id,
         explain: card.food!.long,
@@ -191,7 +191,7 @@ export function makeQuestion(id: string, kind: QKind, file: CityCardsFile, met: 
         key,
         city: id,
         kind,
-        prompt: c.kind === 'capital' && c.prov !== 'taiwan' ? `${c.name}是哪里的${seat(c)}？` : `${c.name}在哪个省？`,
+        prompt: c.kind === 'capital' && c.prov !== 'taiwan' ? `${c.name}是哪个${seat(c) === '首府' ? '自治区的首府' : '省的省会'}？` : `${c.name}在哪个省？`,
         options: opts.map((p) => ({ id: p, label: provinceName(p) })),
         answer: c.prov,
       }

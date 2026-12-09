@@ -49,19 +49,19 @@ export function CityHome() {
         </div>
         <ProgressBar value={known / COUNTED.length} className="mt-3" />
         <p className="mt-3 text-[15px] font-bold text-mute">
-          <PeekText text="每天认识五座城市：名字怎么来的、在哪、出名的东西、吃什么、一段历史。都答对了，才算认识。" />
+          <PeekText text="每天学五座新城市：名字的由来、在哪儿、最出名的东西、吃什么，还有一段历史。每道题都答对了，才算认识。" />
         </p>
         <div className="mt-4">
           {plan.fresh.length + plan.reviews.length > 0 ? (
             <Button className="w-full" onClick={() => go('cities/go')}>
-              开始 · {roundLabel(plan)}
+              开始：{roundLabel(plan)}
             </Button>
           ) : plan.left > 0 ? (
             <Button tone="plain" className="w-full" onClick={() => go('cities/more')}>
-              今天的都学完了 · 再学 5 座
+              今天的学完了，再学 5 座
             </Button>
           ) : (
-            <p className="text-[15px] font-extrabold text-mute">新的城市名片还在写，明天再来。</p>
+            <p className="text-[15px] font-extrabold text-mute">新的城市还在准备，明天再来吧。</p>
           )}
         </div>
         {next && plan.fresh.length === 0 && (
@@ -267,7 +267,7 @@ export function CityCardView({ id, file }: { id: string; file: CityCardsFile }) 
           'where',
         )}
         {pair('famous', '招牌')}
-        {pair('food', '吃')}
+        {pair('food', '美食')}
         {row(
           '历史',
           <>
@@ -322,14 +322,14 @@ function QuestionStep({ q, file, onDone }: { q: Question; file: CityCardsFile; o
         <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="mt-4">
           <div className={`flex items-center gap-2 text-[18px] font-black ${right ? 'text-lv' : 'text-zhu'}`}>
             {right ? <CheckCircleIcon size={24} weight="fill" /> : <XCircleIcon size={24} weight="fill" />}
-            {right ? '对了！' : `是“${q.options.find((o) => o.id === q.answer)?.label}”`}
+            {right ? '对了！' : `答案是“${q.options.find((o) => o.id === q.answer)?.label}”`}
           </div>
           {q.explain && (
             <div className="tile mt-2 p-3">
               <Say id={`q-${q.key}`} sentences={q.explain} glossary={file.glossary} city={q.city} className="text-[15px] !leading-relaxed" />
             </div>
           )}
-          {!right && <p className="mt-2 text-[14px] font-bold text-mute">这道题等一下还会再问一次。</p>}
+          {!right && <p className="mt-2 text-[14px] font-bold text-mute">这道题一会儿还会再考一次。</p>}
           <Button className="mt-4 w-full" tone={right ? 'lv' : 'zhu'} onClick={() => onDone(right)}>
             继续
           </Button>
@@ -379,7 +379,7 @@ function Summary({ file, plan, learnt, missed, coins, onMore }: { file: CityCard
         </div>
       )}
       <div className="mt-4 grid gap-3">
-        <Button onClick={() => go('', true)}>好了</Button>
+        <Button onClick={() => go('', true)}>完成</Button>
         {upNext && (
           <Button tone="plain" onClick={onMore}>
             再学 5 座

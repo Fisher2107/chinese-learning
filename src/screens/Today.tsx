@@ -67,7 +67,7 @@ export function Today() {
     {
       Icon: CityIcon,
       color: '#ED5126',
-      title: cityWork && cityPlan ? `认城市：${roundLabel(cityPlan)}` : '今天的城市都认识了',
+      title: cityWork && cityPlan ? `认城市：${roundLabel(cityPlan)}` : '认城市：今天的学完了',
       sub: `已认识 ${known}/${COUNTED.length} 座城市`,
       done: !!cityPlan && cityWork === 0,
       to: cityWork ? 'cities/go' : 'cities',
@@ -231,7 +231,7 @@ function CityHero({ known, work, next }: { known: number; work: string; next: st
         </span>
         <div className="min-w-0 flex-1">
           <div className="text-[19px] font-black">认城市</div>
-          <div className="truncate text-sm font-bold text-mute">{work ? `今天：${work}` : next ? `今天的学完了 · 下一座：${next}` : '今天的学完了'}</div>
+          <div className="truncate text-sm font-bold text-mute">{work ? `今天${work}` : next ? `今天的学完了，下一座是${next}` : '今天的学完了'}</div>
         </div>
         <div className="text-right">
           <div className="text-[22px] leading-none font-black">{known}</div>
