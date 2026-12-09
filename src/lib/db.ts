@@ -98,6 +98,13 @@ export interface CityProgress {
   read?: number
   learnt?: number
   tested?: { at: number; right: boolean }
+  /** 认城市: first shown its 名片 */
+  met?: number
+  /** 认城市: first got all its questions right; what 已认识 counts */
+  known?: number
+  /** 认城市: its FSRS card and when it's next due */
+  card?: Record<string, unknown>
+  due?: number
   updated: number
 }
 

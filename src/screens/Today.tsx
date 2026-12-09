@@ -7,22 +7,24 @@ import {
   CardsThreeIcon,
   CaretRightIcon,
   CheckIcon,
+  CityIcon,
   CoinsIcon,
   DropIcon,
   FlowerTulipIcon,
   LeafIcon,
-  MapTrifoldIcon,
   PlayIcon,
   SnowflakeIcon,
   SunIcon,
   type Icon,
 } from '@phosphor-icons/react'
 import { db } from '../lib/db.ts'
-import { loadIndex, loadPlaces, useLoad } from '../lib/content.ts'
+import { loadCityCards, loadIndex, useLoad } from '../lib/content.ts'
+import { COUNTED, planRound, roundLabel, useCityRows } from '../lib/cityloop.ts'
+import { CITY_BY_ID } from '../lib/cities.ts'
 import { currentJieqi } from '../lib/jieqi.ts'
 import { go } from '../lib/router.ts'
 import { finishMorning, today, useStats, useToday } from '../lib/stats.ts'
-import type { Place, Sentence } from '../lib/types.ts'
+import type { Sentence } from '../lib/types.ts'
 import { TopStats } from '../components/chrome.tsx'
 import { GardenGrid } from '../components/Garden.tsx'
 import { Pill, ProgressBar, Section } from '../components/ui.tsx'
@@ -39,40 +41,37 @@ const SEASON = {
   winter: { color: '#425066', Icon: SnowflakeIcon },
 }
 
-const startOfDay = () => new Date(new Date().setHours(0, 0, 0, 0)).getTime()
-
 function greeting() {
   const h = new Date().getHours()
   return h < 11 ? '早上好' : h < 14 ? '中午好' : h < 18 ? '下午好' : '晚上好'
-}
-
-/** Today's place to meet: one the user hadn't read about before today, the same all day. */
-function placeOfTheDay(places: Place[], readBefore: Set<string>): Place | undefined {
-  const pool = places.filter((p) => !readBefore.has(p.id))
-  const list = pool.length ? pool : places
-  if (!list.length) return undefined
-  const seed = [...today()].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
-  return list[seed % list.length]
 }
 
 export function Today() {
   const stats = useStats()
   const day = useToday()
   const index = useLoad(loadIndex, 'index').data
-  const places = useLoad(loadPlaces, 'places').data?.places
   const jieqiText = useLoad(loadJieqi, 'jieqi').data
   const progress = useLiveQuery(() => db.series.toArray(), [], [])
   const lastText = useLiveQuery(() => db.texts.orderBy('updated').last(), [])
-  const visits = useLiveQuery(() => db.places.toArray(), [], [])
   const words = useLiveQuery(() => db.words.orderBy('created').reverse().limit(8).toArray(), [], [])
   const { term, next, days } = currentJieqi()
   const season = SEASON[term.season]
 
-  const start = startOfDay()
-  // Read about a place today already (pressed 我读完了)? That counts, whichever it was.
-  const met = places?.find((p) => visits.some((v) => v.id === p.id && (v.read ?? 0) >= start))
-  const place = met ?? (places && placeOfTheDay(places, new Set(visits.filter((v) => v.read && v.read < start).map((v) => v.id))))
+  // 认城市: the app's one goal, so it comes first
+  const cityFile = useLoad(loadCityCards, 'city-cards').data
+  const cityRows = useCityRows()
+  const cityPlan = cityFile && cityRows ? planRound(cityFile, cityRows) : undefined
+  const cityWork = cityPlan ? cityPlan.fresh.length + cityPlan.reviews.length : 0
+  const known = cityRows ? COUNTED.filter((c) => cityRows.get(c.id)?.known).length : 0
   const steps: Step[] = [
+    {
+      Icon: CityIcon,
+      color: '#ED5126',
+      title: cityWork && cityPlan ? `认城市：${roundLabel(cityPlan)}` : '认城市：今天的学完了',
+      sub: `已认识 ${known}/${COUNTED.length} 座城市`,
+      done: !!cityPlan && cityWork === 0,
+      to: cityWork ? 'cities/go' : 'cities',
+    },
     stats.words === 0 && stats.dueEggs === 0
       ? { Icon: DropIcon, color: '#3D8FB8', title: '种下第一个生词', sub: '读的时候点一个词，加入生词本', done: false, to: 'feed' }
       : stats.due > 0
@@ -86,16 +85,6 @@ export function Today() {
           }
         : { Icon: DropIcon, color: '#3D8FB8', title: '生词都浇过水了', sub: '去花园看看它们', done: true, to: 'words' },
     { Icon: CardsThreeIcon, color: '#8E5BB5', title: '读 5 张卡片', sub: `读完一张就点“读完了” · ${Math.min(day.cards, 5)}/5`, done: day.cards >= 5, to: 'feed' },
-    place
-      ? {
-          Icon: MapTrifoldIcon,
-          color: '#F7A43A',
-          title: `认识一个地方：${place.name}`,
-          sub: met ? `${place.region} · 简称“${place.short}”` : `读完点“我读完了” · ${place.region}`,
-          done: !!met,
-          to: `place/${place.id}`,
-        }
-      : { Icon: MapTrifoldIcon, color: '#F7A43A', title: '认识一个地方', sub: '', done: false, to: 'map' },
   ]
   const doneCount = steps.filter((s) => s.done).length
 
@@ -113,6 +102,8 @@ export function Today() {
       <div className="safe-top flex h-16 items-center justify-between">
         <TopStats />
       </div>
+
+      <CityHero known={known} work={cityWork ? roundLabel(cityPlan!) : ''} next={cityPlan?.next && cityFile ? `${CITY_BY_ID.get(cityPlan.next)?.name} · ${cityFile.cards[cityPlan.next]?.famous.short}` : ''} />
 
       {/* 节气 banner */}
       <div className="relative overflow-hidden rounded-[20px] p-4 text-white" style={{ background: season.color }}>
@@ -227,6 +218,28 @@ export function Today() {
       )}
       <div className="h-6" />
     </div>
+  )
+}
+
+/** 认城市 at the top of Today: how many you know, and today's round. */
+function CityHero({ known, work, next }: { known: number; work: string; next: string }) {
+  return (
+    <button onClick={() => go(work ? 'cities/go' : 'cities')} className="tile mb-4 block w-full p-4 text-left active:bg-sunken">
+      <div className="flex items-center gap-3">
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-zhu-soft">
+          <CityIcon size={26} weight="fill" className="text-zhu" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <div className="text-[19px] font-black">认城市</div>
+          <div className="truncate text-sm font-bold text-mute">{work ? `今天${work}` : next ? `今天的学完了，下一座是${next}` : '今天的学完了'}</div>
+        </div>
+        <div className="text-right">
+          <div className="text-[22px] leading-none font-black">{known}</div>
+          <div className="text-xs font-extrabold text-mute">/ {COUNTED.length}</div>
+        </div>
+      </div>
+      <ProgressBar value={known / COUNTED.length} className="mt-3 h-3" color="var(--color-zhu)" />
+    </button>
   )
 }
 

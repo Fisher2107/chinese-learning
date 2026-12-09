@@ -21,6 +21,20 @@ The daily task `zhongguotong-wiki-daily` (10:00 every day) works through this fi
 - [ ] **Its city pages** link into the new pages, and every city in the province has a photo.
 - [ ] **Quiz**: every page has 1–3 `quiz:` questions with a `why`. The stamp quiz builds itself from these, from the photos and from the pages' cities.
 - [ ] **Wanted pages**: at least 3 pages from the most-wanted list (section 3) are written.
+- [ ] **名片 for every city** in the province, 小城 included (section 1b), each city with a photo.
+
+## 1b. 名片: what 认城市 teaches about each city
+
+Every city on the map gets a `## 名片` section in `content/cities/<id>.md`, before `## 聊天彩蛋` (format in the README). If the city has no page yet, write the page too: frontmatter `id`, `name` (as the map has it), an intro of 2–4 sentences, and `## 聊天彩蛋` with 3 bullets, each with its `问：` line. The 34 capitals are the quality bar: read `content/cities/xian.md`, `hangzhou.md`, `haerbin.md` and `taibei.md` before writing.
+
+- **名：<short>｜<long>** where the name really comes from. If it's disputed, say so (说法不一, 一般说) and give the main versions. The short half is a quiz answer: 12 字 at most, and not the city's own name.
+- **在：** where it is in the province, with one thing to place it by: a river, a mountain, a neighbour, how far from the capital.
+- **招牌：<short>｜<long>** the one thing most Chinese people know it for. The short half must not contain the city's name (the build checks). Prefer something that has, or deserves, a 百科 page.
+- **吃：<short>｜<long>** a dish really from there, or one the city is known for. Leave the line out rather than force one.
+- **史：** one real moment, with a date and people where there are any. Add **源：** with the classical source when it comes from one (《史记·…》, 《三国志·…》). Modern events need no 源.
+- **敏感：** when a line touches a 敏感 topic, give the official view and the other one, and say who says what.
+- Every fact checked against two sources. Legends are told as legends (传说, 据说). Where the sources are silent, say so (史书没写) rather than fill the gap.
+- Every city with a 名片 needs a photo: `node scripts/fetch-images.mjs --only city/<id>,…`, checked by eye.
 
 ## 2. How to write a page that pulls you onward
 
@@ -101,44 +115,47 @@ Every claim needs a source you read; numbers and dates need two where possible. 
 
 ## Queue
 
-One province a day, in this order. 浙江 is done as the template.
+**Since 2026-12-09 the app's one goal is learning every city in China** (认城市: five new cities a day, each from its `## 名片`). So the queue follows the order 认城市 teaches the cities in (`PROVINCE_ORDER` in scripts/build-content.mjs): one province a day, and a province's day is
 
-- [x] 浙江 zhejiang (template 2026-11-21, finished 2026-11-22)
-- [x] 江苏 jiangsu (2026-11-23)
-- [x] 四川 sichuan (2026-11-24)
-- [x] 陕西 shaanxi (2026-11-25)
-- [x] 北京 beijing (2026-11-25, asked for early)
-- [x] 广东 guangdong (2026-11-26)
-- [x] 云南 yunnan (2026-11-27)
-- [x] 福建 fujian (2026-11-28)
-- [x] 河南 henan (2026-11-29)
-- [x] 上海 shanghai (2026-11-30)
-- [x] 湖北 hubei (2026-12-01)
-- [x] 山东 shandong (2026-12-02)
-- [x] 湖南 hunan (2026-12-03)
-- [x] 安徽 anhui (2026-12-04)
-- [x] 重庆 chongqing (2026-12-05)
-- [x] 广西 guangxi (2026-12-06)
-- [x] 西藏 xizang (2026-12-07)
-- [x] 新疆 xinjiang (2026-12-08)
-- [ ] 甘肃 gansu
-- [ ] 山西 shanxi
-- [ ] 贵州 guizhou
-- [ ] 江西 jiangxi
-- [ ] 河北 hebei
-- [ ] 天津 tianjin
-- [ ] 辽宁 liaoning
-- [ ] 吉林 jilin
-- [ ] 黑龙江 heilongjiang
-- [ ] 内蒙古 neimenggu
-- [ ] 海南 hainan
-- [ ] 青海 qinghai
-- [ ] 宁夏 ningxia
-- [ ] 香港 xianggang
-- [ ] 澳门 aomen
-- [ ] 台湾 taiwan
+1. **名片 for every city in it**, its 小城 included, first: the learner meets five new cities a day and the loop has nothing to give once the 名片 run out (§1b);
+2. **then its 百科** (§1), if that isn't done yet.
 
-After the last province: go back to the start and deepen (more cities, more people, more wanted pages), one province a day.
+Tick a line when both are done. If the 名片 are done and the 百科 isn't finished, write "名片 done <date>, 百科 half done" on the line, and the next run finishes the 百科 before moving on. The old queue's dates are kept on each line.
+
+- [x] 名片 for the 34 capitals and 直辖市/特区 (2026-12-09)
+- [ ] 河北 hebei · 10 名片 · 百科 to do
+- [ ] 山西 shanxi · 11 名片 · 百科 to do
+- [ ] 内蒙古 neimenggu · 12 名片 · 百科 to do
+- [ ] 辽宁 liaoning · 13 名片 · 百科 to do
+- [ ] 吉林 jilin · 8 名片 · 百科 to do
+- [ ] 黑龙江 heilongjiang · 13 名片 · 百科 to do
+- [ ] 江苏 jiangsu · 13 名片 · 百科 done 2026-11-23
+- [ ] 浙江 zhejiang · 12 名片 · 百科 done 2026-11-22
+- [ ] 安徽 anhui · 16 名片 · 百科 done 2026-12-04
+- [ ] 福建 fujian · 9 名片 · 百科 done 2026-11-28
+- [ ] 江西 jiangxi · 12 名片 · 百科 to do
+- [ ] 山东 shandong · 16 名片 · 百科 done 2026-12-02
+- [ ] 河南 henan · 16 名片 · 百科 done 2026-11-29
+- [ ] 湖北 hubei · 12 名片 · 百科 done 2026-12-01
+- [ ] 湖南 hunan · 14 名片 · 百科 done 2026-12-03
+- [ ] 广东 guangdong · 20 名片 · 百科 done 2026-11-26
+- [ ] 广西 guangxi · 14 名片 · 百科 done 2026-12-06
+- [ ] 海南 hainan · 3 名片 · 百科 to do
+- [ ] 四川 sichuan · 24 名片 · 百科 done 2026-11-24
+- [ ] 贵州 guizhou · 8 名片 · 百科 to do
+- [ ] 云南 yunnan · 16 名片 · 百科 done 2026-11-27
+- [ ] 西藏 xizang · 6 名片 · 百科 done 2026-12-07
+- [ ] 陕西 shaanxi · 9 名片 · 百科 done 2026-11-25
+- [ ] 甘肃 gansu · 14 名片 · 百科 to do
+- [ ] 青海 qinghai · 7 名片 · 百科 to do
+- [ ] 宁夏 ningxia · 4 名片 · 百科 to do
+- [ ] 新疆 xinjiang · 14 名片 · 百科 done 2026-12-08
+- [ ] 台湾 taiwan · 5 名片 · 百科 to do
+- [ ] 天津 tianjin · 名片 done with the capitals · 百科 to do
+- [ ] 香港 xianggang · 名片 done with the capitals · 百科 to do
+- [ ] 澳门 aomen · 名片 done with the capitals · 百科 to do
+
+After the last line: go back to the start and deepen (more cities, more people, more wanted pages), one province a day.
 
 ## Ideas that need an OK first (code changes)
 

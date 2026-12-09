@@ -589,9 +589,12 @@ for (const file of existsSync(cityDir) ? (await readdir(cityDir)).filter((f) => 
   if (!c) errors.push(`${where}: "${meta.id}" is not a city on the map (see the ids printed by build-map)`)
   else if (meta.name && meta.name !== c.name) errors.push(`${where}: name "${meta.name}" but the map calls it "${c.name}"`)
   if (`${meta.id}.md` !== file) errors.push(`${where}: id should match the file name`)
-  const [intro, eggs = ''] = body.split(/^## 聊天彩蛋\s*$/m)
-  if (!eggs.trim()) errors.push(`${where}: needs a ## 聊天彩蛋 section`)
-  written.set(meta.id, { meta, intro, eggs, where })
+  // ## 名片: the five lines the 认城市 loop teaches (built further down, once 百科 is loaded)
+  const [rest, card] = takeSection(body, '名片')
+  const [intro, eggs = ''] = rest.split(/^## 聊天彩蛋\s*$/m)
+  // 北京, 上海 …: their page is the province page, so their file is only a 名片
+  if (!eggs.trim() && c?.kind !== 'muni') errors.push(`${where}: needs a ## 聊天彩蛋 section`)
+  written.set(meta.id, { meta, intro, eggs, where, card })
 }
 const wan = (n) => (n >= 100 ? `${Math.round(n / 10) * 10}万` : `${n}万`)
 function cityFacts(c) {
@@ -1042,6 +1045,62 @@ for (const l of landmarks) {
   if (rank >= 0) l.famous = rank + 1
 }
 
+// ---------- 认城市: every city's 名片 ----------
+// `## 名片` in content/cities/<id>.md, one field a line:
+//   名：<short>｜<long>   where the name comes from (the short one is a quiz answer: 济水的南边)
+//   在：<long>            where it is
+//   招牌：<short>｜<long> the one thing it's famous for (the short one: 趵突泉)
+//   吃：<short>｜<long>   one dish (optional)
+//   史：<long>            one real moment, 源：<the source> under it when there is one
+//   敏感：<long>          both views, for a 敏感 one
+// The order you meet them in: the capitals first, then province by province, biggest first, the 小城 last.
+const PROVINCE_ORDER = ['beijing', 'tianjin', 'hebei', 'shanxi', 'neimenggu', 'liaoning', 'jilin', 'heilongjiang', 'shanghai', 'jiangsu', 'zhejiang', 'anhui', 'fujian', 'jiangxi', 'shandong', 'henan', 'hubei', 'hunan', 'guangdong', 'guangxi', 'hainan', 'chongqing', 'sichuan', 'guizhou', 'yunnan', 'xizang', 'shaanxi', 'gansu', 'qinghai', 'ningxia', 'xinjiang', 'taiwan', 'xianggang', 'aomen']
+const provRank = (id) => {
+  const i = PROVINCE_ORDER.indexOf(id)
+  if (i < 0) errors.push(`build-content: province "${id}" is missing from PROVINCE_ORDER`)
+  return i
+}
+const cityOrder = [...detail.cities].sort((a, b) => {
+  const tier = (c) => (c.kind === 'muni' || c.kind === 'capital' ? 0 : c.kind === 'spot' ? 2 : 1)
+  return tier(a) - tier(b) || provRank(a.prov) - provRank(b.prov) || a.rank - b.rank || b.pop - a.pop
+}).map((c) => c.id)
+const cityCards = {}
+const cityCardsGlossary = {}
+const CARD_FIELDS = ['名', '在', '招牌', '吃', '史', '源', '敏感']
+for (const [id, w] of written) {
+  if (!w.card.trim()) continue
+  const where = `${w.where} ## 名片`
+  const field = {}
+  for (const line of w.card.split('\n').map((l) => l.trim()).filter(Boolean)) {
+    const m = line.match(/^([^：]+)：\s*(.+)$/)
+    if (!m || !CARD_FIELDS.includes(m[1])) errors.push(`${where}: "${line.slice(0, 20)}…" should start with one of ${CARD_FIELDS.join(' ')} and a ：`)
+    else if (field[m[1]]) errors.push(`${where}: two ${m[1]}： lines`)
+    else field[m[1]] = m[2]
+  }
+  for (const k of ['名', '在', '招牌', '史']) if (!field[k]) errors.push(`${where}: needs a ${k}： line`)
+  const say = (t) => makeSentences(t, cityCardsGlossary, where)
+  const name = mapCities.get(id)?.name ?? id
+  const pair = (k) => {
+    if (!field[k]) return undefined
+    const [short, long = ''] = field[k].split('｜').map((x) => x.trim())
+    if (!long) errors.push(`${where}: ${k}：${field[k].slice(0, 12)}… should be "<short>｜<long>"`)
+    if (short.length > 12) errors.push(`${where}: ${k}： "${short}" is long for a quiz answer (12 字 at most)`)
+    // its 百科 page, by name or alias (烤鸭 → 北京烤鸭 too)
+    const route = [short, `${name}${short}`].map((k) => routeOf.get(k)).find((r) => r?.startsWith('wiki/'))
+    return { short, long: say(long), ...(route ? { page: route.slice(5) } : {}) }
+  }
+  for (const k of ['招牌', '吃']) if (field[k]?.split('｜')[0].includes(name)) errors.push(`${where}: ${k}： gives the answer away: it says "${name}"`)
+  cityCards[id] = {
+    name: pair('名'),
+    where: say(field['在'] ?? ''),
+    famous: pair('招牌'),
+    ...(field['吃'] ? { food: pair('吃') } : {}),
+    history: say(field['史'] ?? ''),
+    ...(field['源'] ? { source: field['源'] } : {}),
+    ...(field['敏感'] ? { sensitive: say(field['敏感']) } : {}),
+  }
+}
+
 if (errors.length) {
   console.error(`\n${errors.length} content error(s):\n  ${errors.join('\n  ')}`)
   process.exit(1)
@@ -1107,6 +1166,7 @@ if (!CHECK) {
   await writeFile('public/content/geo-cards.json', JSON.stringify({ cards: geoCards, glossary: geoGlossary }))
   await writeFile('public/content/feed.json', JSON.stringify({ cards: feed, glossary: feedGlossary }))
   await writeFile('public/content/cities.json', JSON.stringify({ cities, glossary: citiesGlossary }))
+  await writeFile('public/content/city-cards.json', JSON.stringify({ order: cityOrder, cards: cityCards, glossary: cityCardsGlossary }))
   await writeFile('public/content/photos.json', JSON.stringify(photos))
 }
-console.log(`\n${seriesOut.length} series, ${textOut.length} texts, ${places.length} places, ${written.size}/${cities.length} city pages, ${feed.length} feed cards, ${wiki.length} 百科 pages (${wanted.size} wanted), ${eras.length} eras ${CHECK ? 'checked' : 'built'}.`)
+console.log(`\n${seriesOut.length} series, ${textOut.length} texts, ${places.length} places, ${written.size}/${cities.length} city pages, ${Object.keys(cityCards).length}/${cityOrder.length} 名片, ${feed.length} feed cards, ${wiki.length} 百科 pages (${wanted.size} wanted), ${eras.length} eras ${CHECK ? 'checked' : 'built'}.`)
