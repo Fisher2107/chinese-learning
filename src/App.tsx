@@ -20,6 +20,7 @@ const StampBook = lazy(() => import('./screens/MapScreen.tsx').then((m) => ({ de
 const ReadingCollection = lazy(() => import('./screens/ReadingCollections.tsx').then(m => ({ default: m.ReadingCollection })))
 const CityPage = lazy(() => import('./screens/CityPage.tsx').then((m) => ({ default: m.CityPage })))
 const MapTest = lazy(() => import('./screens/MapTest.tsx').then((m) => ({ default: m.MapTest })))
+const PictureQuiz = lazy(() => import('./screens/PictureQuiz.tsx').then((m) => ({ default: m.PictureQuiz })))
 const PlacePage = lazy(() => import('./screens/PlacePage.tsx').then((m) => ({ default: m.PlacePage })))
 const StampQuiz = lazy(() => import('./screens/PlacePage.tsx').then((m) => ({ default: m.StampQuiz })))
 const Feed = lazy(() => import('./screens/Feed.tsx').then((m) => ({ default: m.Feed })))
@@ -69,7 +70,7 @@ function Screen({ route }: { route: string[] }): { tab?: string; el: React.React
         return { tab: 'map', el: <MapScreen key="history" history={b ?? ''} /> }
       }
       if (a === 'stamps') return { el: <StampBook /> }
-      if (a === 'test') return { el: <MapTest /> }
+      if (a === 'test') return { el: <MapTest key={route.join('/')} deck={b} mode={route[3]} scope={route[4]} /> }
       if (a === 'regions') return { tab: 'map', el: <MapScreen key={`regions/${b ?? ''}`} blocks={b ?? ''} /> }
       if (a === 'geo' && b) return { tab: 'map', el: <MapScreen key={`geo/${b}`} focus={{ kind: 'geo', id: b }} /> }
       if ((a === 'city' || a === 'place') && b) return { tab: 'map', el: <MapScreen key={`${a}/${b}`} focus={{ kind: a === 'city' ? 'city' : 'province', id: b }} /> }
@@ -85,6 +86,8 @@ function Screen({ route }: { route: string[] }): { tab?: string; el: React.React
     case 'place':
       if (b === 'stamp') return { el: <StampQuiz key={a} id={a} /> }
       return { el: <PlacePage key={a} id={a} /> }
+    case 'quiz':
+      return { el: <PictureQuiz key={route.join('/')} app={a} scene={b} mode={route[3]} kind={route[4]} /> }
     case 'review':
       return { el: <Review /> }
     case 'series':
