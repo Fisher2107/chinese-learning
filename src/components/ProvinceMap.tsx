@@ -46,7 +46,6 @@ export function ProvinceMap({
   prov,
   current,
   names,
-  learnt,
   stories,
   color,
   sights = [],
@@ -61,7 +60,6 @@ export function ProvinceMap({
   current?: string
   /** province id → name */
   names: Map<string, string>
-  learnt: (cityId: string) => boolean
   /** cities with a written page */
   stories: Set<string>
   color: string
@@ -140,7 +138,7 @@ export function ProvinceMap({
       const here = c.id === current
       const px = here ? 16 : c.rank <= 2 ? 14.5 : c.kind === 'spot' ? 12 : 13
       const gap = (dotR(c, here) + 4) * u
-      const text = c.name + (learnt(c.id) ? ' ✓' : '')
+      const text = c.name
       const g = gap * 0.75
       const spots: [number, number, Anchor][] = [
         [c.x + gap, c.y + px * 0.32 * u, 'start'],
@@ -214,7 +212,7 @@ export function ProvinceMap({
       out.push({ key: `s-${l.zh}`, x: l.x, y: l.y, text: l.zh, px: 12, anchor: 'middle', cls: 'map-sea', box: b })
     }
     return out
-  }, [width, still, u, view, x0, y0, x1, y1, pins, zoomed, current, stories, learnt, names, prov, rivers])
+  }, [width, still, u, view, x0, y0, x1, y1, pins, zoomed, current, stories, names, prov, rivers])
 
   // the +n badges, at a corner of their dot that no name or other dot covers
   const badges = useMemo(() => {
@@ -371,8 +369,8 @@ export function ProvinceMap({
                 cx={c.x}
                 cy={c.y}
                 r={r}
-                fill={learnt(c.id) ? '#2BAE85' : c.kind === 'spot' ? '#F7A43A' : story ? 'var(--map-ink)' : 'var(--map-halo)'}
-                stroke={story || learnt(c.id) ? 'var(--map-halo)' : 'var(--mute)'}
+                fill={c.kind === 'spot' ? '#F7A43A' : story ? 'var(--map-ink)' : 'var(--map-halo)'}
+                stroke={story ? 'var(--map-halo)' : 'var(--mute)'}
                 strokeWidth={1.5}
                 vectorEffect="non-scaling-stroke"
               />

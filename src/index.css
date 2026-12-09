@@ -26,6 +26,10 @@
   --map-halo: #ffffff;
   --map-ink: #3b4450;
   --map-route: #8e3b1f;
+  --map-ridge: #9c7a4f;
+  --map-water-strong: #1f6fb0;
+  --map-landmark: #c7791a;
+  --map-landmark-ink: #94560a;
   --link: #1f63a8;
   --link-seen: #7b4fa6;
   color-scheme: light;
@@ -56,6 +60,10 @@
     --map-halo: #15181c;
     --map-ink: #c9d1da;
     --map-route: #f0a07a;
+    --map-ridge: #c29a6c;
+    --map-water-strong: #63b1ec;
+    --map-landmark: #d98a2b;
+    --map-landmark-ink: #f2b66c;
     --link: #7fb6ea;
     --link-seen: #c3a6e6;
     color-scheme: dark;
@@ -271,7 +279,8 @@
   .map-country,
   .map-water,
   .map-land,
-  .map-shan {
+  .map-shan,
+  .map-range {
     font-family: var(--font-ui);
     paint-order: stroke;
     stroke: var(--map-halo);
@@ -364,6 +373,52 @@
   .map-shan {
     fill: #8a6d4c;
     font-weight: 700;
+  }
+  /* 山脉: the range's name along its band */
+  .map-range {
+    fill: #8a6d4c;
+    font-weight: 800;
+    letter-spacing: 0.25em;
+  }
+  .map-water.map-selected,
+  .map-land.map-selected,
+  .map-shan.map-selected,
+  .map-range.map-selected,
+  .map-sea.map-selected {
+    fill: var(--color-zhu);
+    opacity: 1;
+    font-weight: 900;
+  }
+  /* 山脉: a soft band with a darker ridge down the middle; the picked one turns red along the ridge */
+  .map-ridge path {
+    fill: none;
+    stroke: var(--map-ridge);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .map-ridge-band {
+    stroke-opacity: 0.18;
+  }
+  .map-ridge-line {
+    stroke-opacity: 0.36;
+  }
+  .map-ridge-on .map-ridge-band {
+    stroke-opacity: 0.45;
+  }
+  .map-ridge-on path.map-ridge-line {
+    stroke: var(--color-zhu);
+    stroke-opacity: 0.85;
+  }
+  .map-river-on {
+    stroke: var(--map-water-strong);
+  }
+  /* 名胜: an amber dot with a little temple, and its name */
+  .map-landmark-dot {
+    fill: var(--map-landmark);
+    stroke: var(--map-halo);
+  }
+  .map-landmark {
+    fill: var(--map-landmark-ink);
   }
   /* 分区: a region's name over its provinces, in the region's colour */
   /* 历史: a route's name, and the characters inside pins */

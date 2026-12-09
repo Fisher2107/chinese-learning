@@ -4,7 +4,7 @@ import { regionColor } from '../lib/places.ts'
 import { go } from '../lib/router.ts'
 import type { FeedCard, Place, RegionInfo, RegionsFile } from '../lib/types.ts'
 import { LocatorMap } from './ChinaMap.tsx'
-import { ZhText } from './ZhText.tsx'
+import { PeekText, ZhText } from './ZhText.tsx'
 
 const source = (r: RegionInfo) => ({ kind: 'place' as const, route: `map/regions/${r.id}`, title: `${r.name} · 分区` })
 const cardTitle = (c: FeedCard) => c.title.flatMap((s) => s.tokens.map((t) => t.t)).join('')
@@ -84,21 +84,21 @@ export function BlocksCard({
       {picked ? (
         <div className="flex flex-wrap items-baseline gap-x-2 pr-8">
           <span className="text-[24px] leading-tight font-black" style={{ color }}>
-            {picked.name}
+            <PeekText text={picked.name} source={source(picked)} glossary={file.glossary} />
           </span>
           <span className="text-sm font-extrabold text-mute">
-            {picked.kind === '分区' ? '七大地区之一' : '常说的叫法'} · {picked.provinces.length}个省级行政区
+            <PeekText text={`${picked.kind === '分区' ? '七大地区之一' : '常说的叫法'} · ${picked.provinces.length}个省级行政区`} source={source(picked)} />
           </span>
         </div>
       ) : (
         <>
-          <div className="pr-8 text-[20px] leading-tight font-black">中国七大地区</div>
-          <p className="mt-1 text-[15px] font-bold text-mute">地理课上常把中国分成七块。点地图上的一块，或者下面的名字。</p>
+          <PeekText text="中国七大地区" className="block pr-8 text-[20px] leading-tight font-black" />
+          <PeekText text="地理课上常把中国分成七块。点地图上的一块，或者下面的名字。" className="mt-1 block text-[15px] font-bold text-mute" />
         </>
       )}
       <div className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4">{chips('分区')}</div>
       <div className="no-scrollbar -mx-4 mt-2 flex items-center gap-2 overflow-x-auto px-4">
-        <span className="shrink-0 text-sm font-black text-mute">还常说</span>
+        <PeekText text="还常说" className="shrink-0 text-sm font-black text-mute" />
         {chips('常说')}
       </div>
       {picked && (

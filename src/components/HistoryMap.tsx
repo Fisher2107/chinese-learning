@@ -7,7 +7,11 @@ import { plain } from '../lib/wiki.ts'
 import { Photo, usePhoto } from './Photo.tsx'
 import { Seal } from './Seal.tsx'
 import { NoPhoto } from './WikiCards.tsx'
-import { ZhText } from './ZhText.tsx'
+import { PeekText, ZhText } from './ZhText.tsx'
+import type { WordSource } from '../lib/db.ts'
+
+/** words pressed on the 历史 map are saved as coming from the era */
+const eraSource = (era: Era): WordSource => ({ kind: 'history', route: `history/${era.id}`, title: era.name })
 
 const KIND_LABEL: Record<MapState['kind'], string> = { state: '', lost: '被割走的土地', leased: '被租借的地方', occupied: '被占领的地方', zone: '经济特区' }
 
@@ -113,9 +117,11 @@ export function EraCard({ era, index, wiki, read, sealed }: { era: Era; index: H
         <div className="min-w-0 flex-1">
           <div className="flex items-baseline gap-x-2">
             <span className="shrink-0 text-[22px] leading-tight font-black" style={{ color: era.color }}>
-              {era.name}
+              <PeekText text={era.name} source={eraSource(era)} glossary={era.glossary} />
             </span>
-            <span className="truncate text-sm font-extrabold text-mute">{era.dates}</span>
+            <span className="truncate text-sm font-extrabold text-mute">
+              <PeekText text={era.dates} source={eraSource(era)} glossary={era.glossary} />
+            </span>
             {sealed && <CheckCircleIcon size={15} weight="fill" className="shrink-0 self-center text-lv" aria-label="盖过章" />}
           </div>
           <ZhText
@@ -148,7 +154,7 @@ export function EraCard({ era, index, wiki, read, sealed }: { era: Era; index: H
         <>
           <div className="mt-3 flex items-center gap-3">
             <Seal char={era.seal} earned={sealed} size={40} />
-            <span className="flex-1 text-sm font-extrabold text-mute">{pages.length > 0 ? `故事 · 读完 ${done}/${total}` : ''}</span>
+            <span className="flex-1 text-sm font-extrabold text-mute">{pages.length > 0 && <PeekText text={`故事 · 读完 ${done}/${total}`} />}</span>
             <button onClick={() => go('history')} className="flex h-10 items-center gap-1.5 rounded-xl bg-sunken px-3 text-[15px] font-extrabold">
               <ScrollIcon size={18} weight="fill" className="text-zhu-dark" /> 长卷
             </button>
@@ -171,9 +177,9 @@ export function NeighbourCard({ era, neighbour, onClose }: { era: Era; neighbour
   return (
     <Shell onClose={onClose}>
       <div className="pr-8">
-        <div className="text-sm font-extrabold text-mute">{era.name}的邻居 · 大致位置</div>
-        <div className="text-[22px] leading-tight font-black">{neighbour.name}</div>
-        {neighbour.note && <p className="mt-1 text-[16px] font-bold">{neighbour.note}</p>}
+        <PeekText text={`${era.name}的邻居 · 大致位置`} source={eraSource(era)} glossary={era.glossary} className="block text-sm font-extrabold text-mute" />
+        <PeekText text={neighbour.name} source={eraSource(era)} glossary={era.glossary} className="block text-[22px] leading-tight font-black" />
+        {neighbour.note && <PeekText text={neighbour.note} source={eraSource(era)} glossary={era.glossary} className="mt-1 block text-[16px] font-bold" />}
       </div>
     </Shell>
   )
@@ -188,17 +194,20 @@ export function StateCard({ era, state, wiki, onClose }: { era: Era; state: MapS
     <Shell onClose={onClose}>
       <div className="flex flex-wrap items-baseline gap-x-2 pr-8">
         <span className="text-[24px] leading-tight font-black" style={{ color: state.color }}>
-          {state.name}
+          <PeekText text={state.name} source={eraSource(era)} glossary={era.glossary} />
         </span>
-        {state.sensitive && <span className="self-center rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark">敏感</span>}
-        <span className="text-sm font-extrabold text-mute">{KIND_LABEL[state.kind] || `${era.name} · 大致范围`}</span>
+        {state.sensitive && <PeekText text="敏感" className="self-center rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark" />}
+        <span className="text-sm font-extrabold text-mute">
+          <PeekText text={KIND_LABEL[state.kind] || `${era.name} · 大致范围`} source={eraSource(era)} glossary={era.glossary} />
+        </span>
       </div>
-      {state.note && <p className="mt-1 text-[16px] font-bold">{state.note}</p>}
+      {state.note && <PeekText text={state.note} source={eraSource(era)} glossary={era.glossary} className="mt-1 block text-[16px] font-bold" />}
       {shown.length > 0 && (
-        <p className="mt-1.5 text-[15px] font-bold text-mute">
-          大约是今天的{shown.join('、')}
-          {state.today.length > shown.length ? '等地' : ''}。
-        </p>
+        <PeekText
+          text={`大约是今天的${shown.join('、')}${state.today.length > shown.length ? '等地' : ''}。`}
+          source={eraSource(era)}
+          className="mt-1.5 block text-[15px] font-bold text-mute"
+        />
       )}
       {pages.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-1.5">
@@ -221,33 +230,42 @@ export function PinCard({ era, pin, wiki, onClose }: { era: Era; pin: MapPin; wi
   return (
     <Shell onClose={onClose}>
       {page ? (
-        <button onClick={() => go(`wiki/${page.id}`)} className="flex w-full items-stretch gap-3 pr-8 text-left">
-          {photo && <Photo k={`wiki/${page.id}`} ratio="1 / 1" credit={false} className="w-20 shrink-0 rounded-xl" />}
+        <div className="flex w-full items-stretch gap-3 pr-8">
+          {photo && (
+            <button onClick={() => go(`wiki/${page.id}`)} aria-label={page.name} className="w-20 shrink-0">
+              <Photo k={`wiki/${page.id}`} ratio="1 / 1" credit={false} className="rounded-xl" />
+            </button>
+          )}
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-1.5">
-              <span className="text-[22px] leading-tight font-black">{page.name}</span>
-              {page.sensitive && <span className="rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark">敏感</span>}
+              <PeekText text={page.name} source={eraSource(era)} className="text-[22px] leading-tight font-black" />
+              {page.sensitive && <PeekText text="敏感" className="rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark" />}
             </div>
-            <p className="mt-0.5 line-clamp-3 text-[15px] font-bold text-mute">{plain(page.lede)}</p>
-            <span className="mt-1 flex items-center gap-1 text-[14px] font-black text-[var(--link)]">
+            <PeekText text={plain(page.lede)} source={eraSource(era)} className="mt-0.5 line-clamp-3 block text-[15px] font-bold text-mute" />
+            <button onClick={() => go(`wiki/${page.id}`)} className="mt-1 flex h-9 items-center gap-1 text-[14px] font-black text-[var(--link)]">
               读这个故事 <ArrowRightIcon size={14} weight="bold" />
-            </span>
+            </button>
           </div>
-        </button>
+        </div>
       ) : event ? (
-        <button onClick={() => go(`history/${era.id}/${pin.n}`)} className="w-full pr-8 text-left">
-          <div className="text-sm font-extrabold text-mute">{event.date}</div>
-          <div className="text-[22px] leading-tight font-black">{event.title}</div>
-          {event.place && <p className="mt-0.5 text-[15px] font-bold text-mute">{event.place}</p>}
-          <span className="mt-1 flex items-center gap-1 text-[14px] font-black text-[var(--link)]">
+        <div className="w-full pr-8">
+          <PeekText text={event.date} source={eraSource(era)} glossary={era.glossary} className="block text-sm font-extrabold text-mute" />
+          <PeekText text={event.title} source={eraSource(era)} glossary={era.glossary} className="block text-[22px] leading-tight font-black" />
+          {event.place && <PeekText text={event.place} source={eraSource(era)} glossary={era.glossary} className="mt-0.5 block text-[15px] font-bold text-mute" />}
+          <button onClick={() => go(`history/${era.id}/${pin.n}`)} className="mt-1 flex h-9 items-center gap-1 text-[14px] font-black text-[var(--link)]">
             在大事年表里看 <ArrowRightIcon size={14} weight="bold" />
-          </span>
-        </button>
+          </button>
+        </div>
       ) : (
         <div className="pr-8">
-          <div className="text-sm font-extrabold text-mute">{pin.kind === 'capital' ? (pin.of ? `${pin.of}的都城` : `${era.name}的都城`) : era.name}</div>
-          <div className="text-[22px] leading-tight font-black">{pin.name}</div>
-          {pin.note && <p className="mt-1 text-[15px] font-bold">{pin.note}</p>}
+          <PeekText
+            text={pin.kind === 'capital' ? (pin.of ? `${pin.of}的都城` : `${era.name}的都城`) : era.name}
+            source={eraSource(era)}
+            glossary={era.glossary}
+            className="block text-sm font-extrabold text-mute"
+          />
+          <PeekText text={pin.name} source={eraSource(era)} glossary={era.glossary} className="block text-[22px] leading-tight font-black" />
+          {pin.note && <PeekText text={pin.note} source={eraSource(era)} glossary={era.glossary} className="mt-1 block text-[15px] font-bold" />}
         </div>
       )}
     </Shell>

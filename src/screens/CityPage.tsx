@@ -1,5 +1,5 @@
 import { Photo } from '../components/Photo.tsx'
-import { useCallback, useEffect, useMemo } from 'react'
+import { useEffect, useMemo } from 'react'
 import { BooksIcon, ChatCircleDotsIcon, MapPinIcon } from '@phosphor-icons/react'
 import { db, progressKey, type WordSource } from '../lib/db.ts'
 import { loadCities, loadFeed, loadPlaces, loadWikiIndex, useLoad } from '../lib/content.ts'
@@ -34,7 +34,6 @@ export function CityPage({ id }: { id: string }) {
   useEffect(() => {
     visitCity(id)
   }, [id])
-  const isLearnt = useCallback((c: string) => marks.learnt.has(markKey('city', c)), [marks.learnt])
   const links = useMemo(() => (placesFile ? placeLinks(placesFile.places) : undefined), [placesFile])
   const names = useMemo(() => new Map((placesFile?.places ?? []).map((p) => [p.id, p.name])), [placesFile])
   const written = useMemo(() => new Set((file?.cities ?? []).filter((c) => c.intro.length).map((c) => c.id)), [file])
@@ -118,7 +117,7 @@ export function CityPage({ id }: { id: string }) {
 
         <Fold id="city-map" title={prov ? `地图 · ${prov.name}` : '地图'}>
           <div className="tile overflow-hidden">
-            <ProvinceMap prov={city.prov} current={id} names={names} learnt={isLearnt} stories={written} color={color} sights={pins} />
+            <ProvinceMap prov={city.prov} current={id} names={names} stories={written} color={color} sights={pins} />
           </div>
           <MapKey sights={pins.length > 0} />
           <div className="mt-3 flex gap-2">

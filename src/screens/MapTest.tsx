@@ -69,7 +69,7 @@ function optionsFor(q: Q): string[] {
 
 const SMALL = new Set(['beijing', 'tianjin', 'shanghai', 'xianggang', 'aomen'])
 
-/** 认地图: every place marked 学会了, shown on a map with no names. Type the name (or pick it). */
+/** 认地图: the places marked 学会了 (or all 34 provinces), shown on a map with no names. Type the name (or pick it). */
 export function MapTest() {
   // kept with the page, so following a link (a missed place, a word's card) and coming back
   // carries on where you were
@@ -81,13 +81,17 @@ export function MapTest() {
   const [log, setLog] = usePageState<{ q: Q; right: boolean }[]>('log', [])
   const input = useRef<HTMLInputElement>(null)
 
-  /** A new round: every learnt place, or only `only` (the ones missed last time). */
+  /**
+   * A new round: every place marked 学会了 (from before the map lost that button), or else all 34
+   * provinces; or only `only` (the ones missed last time).
+   */
   async function start(only?: string[]) {
     const [places, cities] = await Promise.all([db.places.toArray(), db.cities.toArray()])
-    const all = [
+    const marked = [
       ...places.filter((p) => p.learnt).map((p) => toQ('province', p.id)),
       ...cities.filter((c) => c.learnt).map((c) => toQ('city', c.id)),
-    ].filter((q): q is Q => !!q)
+    ]
+    const all = (marked.length ? marked : [...MAP_BY_ID.keys()].map((id) => toQ('province', id))).filter((q): q is Q => !!q)
     setQs(shuffle(only ? all.filter((q) => only.includes(`${q.kind}:${q.id}`)) : all))
     setI(0)
     setLog([])

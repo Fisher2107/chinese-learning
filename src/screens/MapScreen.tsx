@@ -13,28 +13,37 @@ import {
   PlusIcon,
   ScrollIcon,
   SealCheckIcon,
-  SpeakerHighIcon,
   SquaresFourIcon,
   StackIcon,
   XIcon,
+  TextTIcon,
+  StarIcon,
+  BuildingsIcon,
+  WavesIcon,
+  MountainsIcon,
+  CompassIcon,
+  BankIcon,
+  BookOpenIcon,
+  GlobeIcon,
+  CheckIcon,
+  type Icon,
 } from '@phosphor-icons/react'
-import { loadCities, loadEra, loadFeed, loadHistory, loadIndex, loadPlaces, loadRegions, loadWikiIndex, useLoad } from '../lib/content.ts'
+import { loadCities, loadEra, loadFeed, loadGeo, loadGeoCards, loadHistory, loadIndex, loadPlaces, loadRegions, loadWikiIndex, useLoad } from '../lib/content.ts'
+import { ALL_LAYERS, GEO_NAMES, LAYERS, geoBox, type GeoCardsFile, type Landmark, type LayerId } from '../lib/geo.ts'
 import { useHistoryProgress, type Era } from '../lib/history.ts'
 import { EraCard, EraStrip, NeighbourCard, PinCard, StateCard } from '../components/HistoryMap.tsx'
 import { CITY_BY_ID, CITIES, cityBox, cityKind, type MapCity } from '../lib/cities.ts'
-import { markKey, setLearnt, useMarks } from '../lib/learn.ts'
 import { LIGHT, MAP_BY_ID, REGIONS, regionColor, usePlaceStats } from '../lib/places.ts'
 import { go } from '../lib/router.ts'
 import type { CitiesFile, Place, PlacesFile } from '../lib/types.ts'
-import { ExploreMap, FULL_LEVEL, MAP_LEVELS, WORLD_BOX, type Area, type MapApi, type MapSight, type Selection } from '../components/ExploreMap.tsx'
+import { ExploreMap, WORLD_BOX, type Area, type MapApi, type MapSight, type Selection } from '../components/ExploreMap.tsx'
 import { BlocksCard } from '../components/Regions.tsx'
 import { blockBox, blockCentre, blockColor, blocksOf } from '../lib/regions.ts'
 import { DETAIL } from '../lib/cities.ts'
-import { speak } from '../lib/speech.ts'
-import { LearntButton } from '../components/LearntButton.tsx'
 import { Seal } from '../components/Seal.tsx'
 import { Button, Loading, PageHeader, Section } from '../components/ui.tsx'
-import { ZhText } from '../components/ZhText.tsx'
+import { PeekText, ZhText } from '../components/ZhText.tsx'
+import type { Sentence } from '../lib/types.ts'
 
 const STEPS = ['读完介绍', '考一考盖章', '再读两篇', '存三个词']
 
@@ -43,16 +52,30 @@ let remembered: Selection | undefined
 let rememberedBlocks: { on: boolean; id?: string } = { on: false }
 let rememberedHistory: { on: boolean; era?: string } = { on: false }
 
-/** How much the map shows (an index into MAP_LEVELS), remembered on this device. */
-const LEVEL_KEY = 'zgt-map-level'
-const LEVEL_HINTS = ['只看省、自治区和直辖市', '再加上省会', '再加上所有城市', '再加上河流、山脉、海和邻国', '再加上百科里的名胜和人物']
-let rememberedLevel = FULL_LEVEL
+/** Which layers the map shows, remembered on this device. */
+const LAYERS_KEY = 'zgt-map-layers'
+/** the detail slider this replaced: 省份 · 省会 · 城市 · 地理 · 全部, each adding to the one before */
+const OLD_LEVEL_KEY = 'zgt-map-level'
+const OLD_LEVELS: LayerId[][] = [['provinces'], ['capitals'], ['cities'], ['water', 'mountains', 'land', 'world'], ['landmarks', 'wiki']]
+const LAYER_ICON: Record<LayerId, Icon> = {
+  provinces: TextTIcon,
+  capitals: StarIcon,
+  cities: BuildingsIcon,
+  water: WavesIcon,
+  mountains: MountainsIcon,
+  land: CompassIcon,
+  landmarks: BankIcon,
+  wiki: BookOpenIcon,
+  world: GlobeIcon,
+}
+let rememberedLayers: ReadonlySet<LayerId> = ALL_LAYERS
 try {
-  const raw = localStorage.getItem(LEVEL_KEY)
-  const n = Number(raw)
-  if (raw !== null && Number.isInteger(n) && n >= 0 && n <= FULL_LEVEL) rememberedLevel = n
+  const raw = localStorage.getItem(LAYERS_KEY)
+  const old = localStorage.getItem(OLD_LEVEL_KEY)
+  if (raw !== null) rememberedLayers = new Set((JSON.parse(raw) as string[]).filter((id): id is LayerId => ALL_LAYERS.has(id as LayerId)))
+  else if (old !== null && Number.isInteger(Number(old))) rememberedLayers = new Set(OLD_LEVELS.slice(0, Number(old) + 1).flat())
 } catch {
-  // no storage: start with everything
+  // no storage (or something odd in it): start with everything
 }
 
 /** 卷二 is written first: the map opens on 晚清 until you pick another era. */
@@ -100,24 +123,35 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
     [wikiIndex],
   )
   const stats = usePlaceStats(feed?.cards, index?.series)
-  const marks = useMarks()
   const [sel, setSelState] = useState(() => (focus ? (remembered = focus) : remembered))
   const [initialBox] = useState(() => (focus ? boxFor(focus) : undefined))
   const [searching, setSearching] = useState(false)
   const [cardH, setCardH] = useState(120)
-  const [level, setLevelState] = useState(rememberedLevel)
+  const [layers, setLayersState] = useState(rememberedLayers)
   const [levelOpen, setLevelOpen] = useState(false)
   const levelBox = useRef<HTMLDivElement>(null)
+  // 名胜 (small, needed to draw them) and the cards for rivers, mountains… (bigger: only once one is tapped)
+  const geoFile = useLoad(layers.has('landmarks') || focus?.kind === 'geo' ? loadGeo : nothing, layers.has('landmarks') || focus?.kind === 'geo' ? 'geo' : 'off').data
+  const landmarks = geoFile?.landmarks
+  const landmarkPages = useMemo(() => new Set((landmarks ?? []).map((l) => l.page).filter(Boolean)), [landmarks])
+  // 名胜 with a 百科 page draw as 名胜, not again as a 百科 pin
+  const otherSights = useMemo(() => sights.filter((p) => !landmarkPages.has(p.id)), [sights, landmarkPages])
   const api = useRef<MapApi>(null)
   const card = useRef<HTMLDivElement>(null)
 
-  const setLevel = (n: number) => {
-    setLevelState((rememberedLevel = n))
+  const setLayers = (next: ReadonlySet<LayerId>) => {
+    setLayersState((rememberedLayers = next))
     try {
-      localStorage.setItem(LEVEL_KEY, String(n))
+      localStorage.setItem(LAYERS_KEY, JSON.stringify([...next]))
     } catch {
       // private mode: remembered until the app closes
     }
+  }
+  const toggleLayer = (id: LayerId) => {
+    const next = new Set(layers)
+    if (next.has(id)) next.delete(id)
+    else next.add(id)
+    setLayers(next)
   }
   // the slider folds away when you touch anything else
   useEffect(() => {
@@ -196,12 +230,13 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
   const place = sel?.kind === 'province' ? placesFile.places.find((p) => p.id === sel.id) : undefined
   const city = sel?.kind === 'city' ? CITY_BY_ID.get(sel.id) : undefined
   const country = sel?.kind === 'country' ? DETAIL.neighbours.find((n) => n.id === sel.id) : undefined
+  const geoSel = sel?.kind === 'geo' ? sel.id : undefined
 
   function pick(s: Selection) {
     if (blocks.on) setBlocks({ on: false })
     setSel(s)
     setSearching(false)
-    const b = boxFor(s)
+    const b = boxFor(s, landmarks)
     if (b) api.current?.flyToBox(b, 12)
   }
 
@@ -232,15 +267,16 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
         fill={fill}
         selected={hist.on ? histSel : blocks.on ? undefined : sel}
         onSelect={hist.on ? setHistSel : blocks.on ? tapBlocks : setSel}
-        learnt={marks.learnt}
         stories={stories}
         insets={{ top: 112, bottom: cardH + 16 }}
         initialBox={initialBox ?? (routeBlock && blockBox(routeBlock)) ?? (historyRoute !== undefined ? era?.layer.box : undefined)}
         areas={areas}
-        sights={blocks.on || layer ? undefined : sights}
+        sights={blocks.on || layer ? undefined : otherSights}
         onSight={(id) => go(`wiki/${id}`)}
         layer={layer}
-        level={level}
+        layers={layers}
+        landmarks={blocks.on || layer ? undefined : landmarks}
+        geoTaps={!blocks.on && !layer}
         api={api}
       />
 
@@ -277,7 +313,8 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
               aria-label="地图细节"
               className={`pointer-events-auto flex h-9 items-center gap-1.5 rounded-full border-2 px-3.5 text-[15px] font-extrabold shadow-[0_2px_8px_rgba(0,0,0,0.08)] select-none ${levelOpen ? 'border-dai bg-surface text-dai' : 'border-line bg-surface'}`}
             >
-              <StackIcon size={17} weight="fill" /> {MAP_LEVELS[level]}
+              <StackIcon size={17} weight="fill" /> 图层
+              {layers.size < LAYERS.length && <span className="text-[13px] tabular-nums opacity-70">{layers.size}/{LAYERS.length}</span>}
             </button>
             <AnimatePresence>
               {levelOpen && (
@@ -286,10 +323,9 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
                   animate={{ y: 0, opacity: 1 }}
                   exit={{ y: -8, opacity: 0 }}
                   transition={{ duration: 0.15 }}
-                  className="tile pointer-events-auto absolute inset-x-0 top-full mt-2 p-4 pb-3 shadow-[0_4px_18px_rgba(0,0,0,0.12)] select-none"
+                  className="tile pointer-events-auto absolute inset-x-0 top-full mt-2 p-3 shadow-[0_4px_18px_rgba(0,0,0,0.12)] select-none"
                 >
-                  <LevelSlider value={level} onChange={setLevel} />
-                  <p className="mt-2.5 text-center text-[14px] font-bold text-mute">{LEVEL_HINTS[level]}</p>
+                  <LayerPanel layers={layers} onToggle={toggleLayer} onAll={(on) => setLayers(on ? ALL_LAYERS : new Set())} />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -350,7 +386,6 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
                   file={placesFile}
                   light={light(place.id)}
                   stamp={!!stats.get(place.id)?.stamp}
-                  learnt={marks.learnt.has(markKey('province', place.id))}
                   onClose={() => setSel(undefined)}
                   onZoom={() => pick({ kind: 'province', id: place.id })}
                 />
@@ -361,9 +396,12 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
                   city={city}
                   file={citiesFile}
                   province={placesFile.places.find((p) => p.id === city.prov)}
-                  learnt={marks.learnt.has(markKey('city', city.id))}
                   onClose={() => setSel(undefined)}
                 />
+              </Slide>
+            ) : geoSel ? (
+              <Slide key={`g-${geoSel}`}>
+                <GeoCardView name={geoSel} landmark={landmarks?.find((l) => l.name === geoSel)} onClose={() => setSel(undefined)} />
               </Slide>
             ) : country ? (
               <Slide key={`n-${country.id}`}>
@@ -371,19 +409,20 @@ export function MapScreen({ focus, blocks: blocksRoute, history: historyRoute }:
               </Slide>
             ) : (
               <Slide key="home">
-                <HomeCard learnt={marks.learnt.size} stamps={placesFile.places.filter((p) => stats.get(p.id)?.stamp).length} onHistory={() => setHist({ ...hist, on: true })} />
+                <HomeCard stamps={placesFile.places.filter((p) => stats.get(p.id)?.stamp).length} onHistory={() => setHist({ ...hist, on: true })} />
               </Slide>
             )}
           </AnimatePresence>
         </div>
       </div>
 
-      <AnimatePresence>{searching && <Search places={placesFile.places} onPick={pick} onClose={() => setSearching(false)} />}</AnimatePresence>
+      <AnimatePresence>{searching && <Search places={placesFile.places} landmarks={landmarks} onPick={pick} onClose={() => setSearching(false)} />}</AnimatePresence>
     </div>
   )
 }
 
-function boxFor(s: Selection): [number, number, number, number] | undefined {
+function boxFor(s: Selection, landmarks?: Landmark[]): [number, number, number, number] | undefined {
+  if (s.kind === 'geo') return geoBox(s.id, landmarks)
   if (s.kind === 'country') {
     const n = DETAIL.neighbours.find((c) => c.id === s.id)
     return n && [n.x - 120, n.y - 120, n.x + 120, n.y + 120]
@@ -406,56 +445,45 @@ function ModeChip({ on, onClick, children }: { on: boolean; onClick: () => void;
   )
 }
 
-/** 省份 → 全部: drag along it or tap a stop; the map changes as you go. */
-function LevelSlider({ value, onChange }: { value: number; onChange: (n: number) => void }) {
-  const track = useRef<HTMLDivElement>(null)
-  const last = MAP_LEVELS.length - 1
-  // the stops sit in the middle of equal columns, so the track runs from 1/2n to 1 − 1/2n
-  const edge = 50 / MAP_LEVELS.length
-  const at = (clientX: number) => {
-    const r = track.current!.getBoundingClientRect()
-    const inner = r.width * (1 - (2 * edge) / 100)
-    const f = (clientX - r.left - (r.width * edge) / 100) / inner
-    return Math.round(Math.min(1, Math.max(0, f)) * last)
-  }
-  const set = (n: number) => n !== value && onChange(n)
+/** The map's layers, each on or off: from bare outlines (全关) to everything (全开). */
+function LayerPanel({ layers, onToggle, onAll }: { layers: ReadonlySet<LayerId>; onToggle: (id: LayerId) => void; onAll: (on: boolean) => void }) {
+  const [last, setLast] = useState<LayerId>()
+  const hint = last ? LAYERS.find((l) => l.id === last)!.hint : '点一下打开或者关掉，可以全关了只看省界'
   return (
-    <div
-      ref={track}
-      role="slider"
-      tabIndex={0}
-      aria-label="地图细节"
-      aria-valuemin={0}
-      aria-valuemax={last}
-      aria-valuenow={value}
-      aria-valuetext={MAP_LEVELS[value]}
-      onPointerDown={(e) => {
-        e.currentTarget.setPointerCapture(e.pointerId)
-        set(at(e.clientX))
-      }}
-      onPointerMove={(e) => e.currentTarget.hasPointerCapture(e.pointerId) && set(at(e.clientX))}
-      onKeyDown={(e) => {
-        if (e.key === 'ArrowRight' || e.key === 'ArrowUp') set(Math.min(last, value + 1))
-        else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') set(Math.max(0, value - 1))
-        else return
-        e.preventDefault()
-      }}
-      className="relative grid cursor-pointer touch-none outline-none"
-      style={{ gridTemplateColumns: `repeat(${MAP_LEVELS.length}, 1fr)` }}
-    >
-      <div className="absolute top-[7px] h-1.5 rounded-full bg-line" style={{ left: `${edge}%`, right: `${edge}%` }} />
-      <div
-        className="absolute top-[7px] h-1.5 rounded-full bg-dai transition-[width] duration-150"
-        style={{ left: `${edge}%`, width: `${(value / last) * (100 - 2 * edge)}%` }}
-      />
-      {MAP_LEVELS.map((name, i) => (
-        <div key={name} className="relative flex flex-col items-center gap-1.5">
-          <span
-            className={`size-5 rounded-full border-[3px] transition-transform duration-150 ${i === value ? 'scale-125 border-dai bg-surface' : i < value ? 'border-dai bg-dai' : 'border-line bg-surface'}`}
-          />
-          <span className={`text-[14px] font-extrabold ${i === value ? 'text-dai' : 'text-mute'}`}>{name}</span>
-        </div>
-      ))}
+    <div>
+      <div className="mb-2 flex items-center gap-1 px-1">
+        <PeekText text="地图上显示" className="flex-1 text-[14px] font-extrabold text-mute" />
+        <button onClick={() => onAll(true)} className="h-8 rounded-full px-3 text-[14px] font-extrabold text-dai active:bg-sunken">
+          全开
+        </button>
+        <button onClick={() => onAll(false)} className="h-8 rounded-full px-3 text-[14px] font-extrabold text-mute active:bg-sunken">
+          全关
+        </button>
+      </div>
+      <div className="grid grid-cols-3 gap-2">
+        {LAYERS.map((l) => {
+          const on = layers.has(l.id)
+          const I = LAYER_ICON[l.id]
+          return (
+            <button
+              key={l.id}
+              aria-pressed={on}
+              onClick={() => {
+                setLast(l.id)
+                onToggle(l.id)
+              }}
+              className={`relative flex h-[60px] flex-col items-center justify-center gap-0.5 rounded-xl border-2 text-[15px] font-extrabold transition-colors active:scale-[0.97] ${on ? 'border-dai bg-dai/10 text-dai' : 'border-line text-mute'}`}
+            >
+              <I size={22} weight={on ? 'fill' : 'regular'} />
+              {l.name}
+              {on && <CheckIcon size={12} weight="bold" className="absolute top-1.5 right-1.5" />}
+            </button>
+          )
+        })}
+      </div>
+      <p className="mt-2 min-h-5 text-center text-[13px] font-bold text-mute">
+        <PeekText text={hint} />
+      </p>
     </div>
   )
 }
@@ -468,10 +496,10 @@ function Slide({ children }: { children: React.ReactNode }) {
   )
 }
 
-function HomeCard({ learnt, stamps, onHistory }: { learnt: number; stamps: number; onHistory: () => void }) {
+function HomeCard({ stamps, onHistory }: { stamps: number; onHistory: () => void }) {
   return (
     <div className="tile p-4 shadow-[0_4px_18px_rgba(0,0,0,0.1)]">
-      <p className="text-[15px] font-bold text-mute">拖一拖、放大看看，点一个省、城市或者国家。缩小就能看到全世界。</p>
+      <PeekText text="拖一拖、放大看看，点一个省、城市、河流或者山。缩小就能看到全世界。" className="block text-[15px] font-bold text-mute" />
       <div className="mt-3 grid grid-cols-4 gap-2">
         <button onClick={() => go('wiki')} className="flex flex-col items-center gap-1 rounded-2xl bg-sunken py-2.5 text-[14px] font-extrabold">
           <BooksIcon size={24} weight="fill" className="text-dai" />
@@ -481,9 +509,9 @@ function HomeCard({ learnt, stamps, onHistory }: { learnt: number; stamps: numbe
           <ScrollIcon size={24} weight="fill" className="text-zhu-dark" />
           历史地图
         </button>
-        <button onClick={() => go('map/test')} disabled={!learnt} className="flex flex-col items-center gap-1 rounded-2xl bg-sunken py-2.5 text-[14px] font-extrabold disabled:opacity-50">
+        <button onClick={() => go('map/test')} className="flex flex-col items-center gap-1 rounded-2xl bg-sunken py-2.5 text-[14px] font-extrabold">
           <ExamIcon size={24} weight="fill" className="text-zhu" />
-          考考我{learnt ? ` · ${learnt}` : ''}
+          考考我
         </button>
         <button onClick={() => go('map/stamps')} className="flex flex-col items-center gap-1 rounded-2xl bg-sunken py-2.5 text-[14px] font-extrabold">
           <SealCheckIcon size={24} weight="fill" className="text-zhu-dark" />
@@ -507,7 +535,6 @@ function ProvinceCard({
   file,
   light,
   stamp,
-  learnt,
   onClose,
   onZoom,
 }: {
@@ -515,7 +542,6 @@ function ProvinceCard({
   file: PlacesFile
   light: number
   stamp: boolean
-  learnt: boolean
   onClose: () => void
   onZoom: () => void
 }) {
@@ -529,14 +555,14 @@ function ProvinceCard({
         <Seal char={place.short} earned={stamp} size={50} />
         <div className="min-w-0 flex-1">
           <div className="flex items-baseline gap-2">
-            <span className="text-[24px] leading-tight font-black">{place.name}</span>
+            <PeekText text={place.name} className="text-[24px] leading-tight font-black" />
             <span className="truncate text-sm font-extrabold" style={{ color }}>
-              {place.region} · {place.type}
+              <PeekText text={`${place.region} · ${place.type}`} />
             </span>
           </div>
           <div className="flex items-center gap-2 text-[14px] font-bold text-mute">
             <span className="truncate">
-              简称“{place.short}”{place.capital && ` · 省会${place.capital}`}
+              <PeekText text={`简称“${place.short}”${place.capital ? ` · 省会${place.capital}` : ''}`} />
             </span>
             <span className="flex shrink-0 gap-0.5" aria-label={`亮度 ${light}/4`}>
               {[1, 2, 3, 4].map((i) => (
@@ -560,7 +586,6 @@ function ProvinceCard({
         )}
       </div>
       <div className="mt-3 flex gap-2">
-        <LearntButton on={learnt} onToggle={() => setLearnt('province', place.id, !learnt)} />
         {cityCount > 0 && (
           <button onClick={onZoom} aria-label="放大看城市" className="grid size-12 shrink-0 place-items-center rounded-2xl border-2 border-line">
             <MagnifyingGlassPlusIcon size={22} weight="bold" />
@@ -574,7 +599,7 @@ function ProvinceCard({
   )
 }
 
-function CityCard({ city, file, province, learnt, onClose }: { city: MapCity; file?: CitiesFile; province?: Place; learnt: boolean; onClose: () => void }) {
+function CityCard({ city, file, province, onClose }: { city: MapCity; file?: CitiesFile; province?: Place; onClose: () => void }) {
   const content = file?.cities.find((c) => c.id === city.id)
   const first = content?.intro[0]?.sentences[0] ?? content?.facts[0]
   const muni = city.kind === 'muni'
@@ -583,17 +608,16 @@ function CityCard({ city, file, province, learnt, onClose }: { city: MapCity; fi
       <CloseX onClose={onClose} />
       <div className="pr-8">
         <div className="flex items-baseline gap-2">
-          <span className="text-[24px] leading-tight font-black">{city.name}</span>
+          <PeekText text={city.name} className="text-[24px] leading-tight font-black" />
           <span className="truncate text-sm font-extrabold text-mute">
-            {cityKind(city)}
-            {province && !muni && ` · ${province.name}`}
+            <PeekText text={`${cityKind(city)}${province && !muni ? ` · ${province.name}` : ''}`} />
           </span>
         </div>
         {(content?.nickname || city.pop > 0) && (
           <div className="text-[14px] font-bold text-mute">
-            {content?.nickname && <span>别称“{content.nickname}”</span>}
-            {content?.nickname && city.pop > 0 && ' · '}
-            {city.pop > 0 && <span>人口约{city.pop >= 100 ? Math.round(city.pop / 10) * 10 : city.pop}万</span>}
+            <PeekText
+              text={[content?.nickname && `别称“${content.nickname}”`, city.pop > 0 && `人口约${city.pop >= 100 ? Math.round(city.pop / 10) * 10 : city.pop}万`].filter(Boolean).join(' · ')}
+            />
           </div>
         )}
       </div>
@@ -611,7 +635,6 @@ function CityCard({ city, file, province, learnt, onClose }: { city: MapCity; fi
         )}
       </div>
       <div className="mt-3 flex gap-2">
-        <LearntButton on={learnt} onToggle={() => setLearnt('city', city.id, !learnt)} />
         <Button tone="lv" size="md" className="h-12 min-w-0 flex-1 !px-3" onClick={() => go(muni ? `place/${city.prov}` : `city/${city.id}`)}>
           打开 <ArrowRightIcon size={18} weight="bold" />
         </Button>
@@ -622,35 +645,145 @@ function CityCard({ city, file, province, learnt, onClose }: { city: MapCity; fi
 
 /** Another country: its name in Chinese, to hear and learn. */
 function CountryCard({ country, onClose }: { country: (typeof DETAIL.neighbours)[number]; onClose: () => void }) {
-  const [py, setPy] = useState('')
-  useEffect(() => {
-    import('pinyin-pro').then((m) => setPy(m.pinyin(country.zh)), () => {})
-  }, [country.zh])
   return (
     <div className="tile relative p-4 shadow-[0_4px_18px_rgba(0,0,0,0.1)]">
       <CloseX onClose={onClose} />
       <div className="flex items-center gap-3 pr-8">
         <GlobeHemisphereEastIcon size={40} weight="duotone" className="shrink-0 text-dai" />
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-baseline gap-x-2">
-            <span className="text-[24px] leading-tight font-black">{country.zh}</span>
-            <span className="text-[16px] font-extrabold text-zhu">{py}</span>
-          </div>
+          <PeekText text={country.zh} className="block text-[24px] leading-tight font-black" />
           <div className="truncate text-[14px] font-bold text-mute">{country.en}</div>
         </div>
-        <button aria-label="朗读" onClick={() => speak(country.zh, 0.8)} className="grid size-11 shrink-0 place-items-center rounded-xl bg-sunken text-dai">
-          <SpeakerHighIcon size={22} weight="fill" />
-        </button>
       </div>
       {'border' in country && country.border && (
-        <p className="mt-2 rounded-xl bg-sunken px-3 py-2 text-[15px] font-bold">和中国接壤：中国有14个陆地邻国，{country.zh}是其中之一。</p>
+        <PeekText text={`和中国接壤：中国有14个陆地邻国，${country.zh}是其中之一。`} className="mt-2 block rounded-xl bg-sunken px-3 py-2 text-[15px] font-bold" />
       )}
     </div>
   )
 }
 
+const GEO_ICON: Record<string, Icon> = { 河流: WavesIcon, 运河: WavesIcon, 湖泊: WavesIcon, 水库: WavesIcon, 湖: WavesIcon, 海: WavesIcon, 海峡: WavesIcon, 山脉: MountainsIcon, 名山: MountainsIcon, 建筑: BankIcon, 景点: BankIcon, 名胜: BankIcon }
+
+/**
+ * A river, lake, range, peak, landform, sea or 名胜 tapped on the map: the numbers, where the name comes
+ * from, and (one tap more) the places named after it and the fun facts.
+ */
+function GeoCardView({ name, landmark, onClose }: { name: string; landmark?: Landmark; onClose: () => void }) {
+  const file = useLoad(loadGeoCards, 'geo-cards').data
+  const card = file?.cards[name]
+  const kind = card?.kind ?? landmark?.kind ?? ''
+  const page = card?.page ?? landmark?.page
+  const [open, setOpen] = useState<'places' | 'fun'>()
+  const GeoIcon = GEO_ICON[kind] ?? CompassIcon
+  return (
+    <div className="tile relative p-4 shadow-[0_4px_18px_rgba(0,0,0,0.1)]">
+      <CloseX onClose={onClose} />
+      <div className="flex items-center gap-3 pr-8">
+        <GeoIcon size={40} weight="duotone" className={`shrink-0 ${GeoIcon === MountainsIcon || GeoIcon === CompassIcon ? 'text-huang-dark' : GeoIcon === BankIcon ? 'text-zhu' : 'text-dai'}`} />
+        <div className="min-w-0 flex-1">
+          <PeekText text={name} className="block text-[24px] leading-tight font-black" />
+          {card?.en && <div className="truncate text-[14px] font-bold text-mute">{card.en}</div>}
+          <div className="flex items-center gap-1.5 text-[14px] font-bold text-mute">
+            <PeekText text={kind} />
+            {card?.sensitive && <PeekText text="敏感" className="rounded-md bg-huang/25 px-1.5 text-xs leading-5 font-black text-huang-dark" />}
+          </div>
+        </div>
+      </div>
+      {!file ? (
+        <div className="mt-3 h-16 animate-pulse rounded-xl bg-sunken" />
+      ) : card ? (
+        <GeoCardBody name={name} card={card} glossary={file.glossary} open={open} />
+      ) : null}
+      {(card?.places.length || card?.fun.length || page) && (
+        <div className="mt-3 flex gap-2">
+          {!!card?.places.length && (
+            <GeoTab on={open === 'places'} onClick={() => setOpen(open === 'places' ? undefined : 'places')}>
+              地名 {card.places.length}
+            </GeoTab>
+          )}
+          {!!card?.fun.length && (
+            <GeoTab on={open === 'fun'} onClick={() => setOpen(open === 'fun' ? undefined : 'fun')}>
+              趣闻 {card.fun.length}
+            </GeoTab>
+          )}
+          {page && (
+            <Button tone="lv" size="md" className="h-11 min-w-0 flex-1 !px-3" onClick={() => go(`wiki/${page}`)}>
+              百科 <ArrowRightIcon size={18} weight="bold" />
+            </Button>
+          )}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function GeoCardBody({ name, card, glossary, open }: { name: string; card: GeoCardsFile['cards'][string]; glossary: Record<string, string>; open?: 'places' | 'fun' }) {
+  const source = { kind: 'place' as const, route: `map/geo/${name}`, title: `${name} · 地图` }
+  const say = (id: string, sentences: Sentence[], className: string) => (
+    <ZhText ui id={`geo-${name}-${id}`} paras={[{ kind: 'p', sentences }]} glossary={glossary} source={source} className={className} />
+  )
+  // 地名 and 趣闻 take the intro's place, so the card stays about the same size
+  if (open === 'places')
+    return (
+      <ul className="no-scrollbar mt-2 max-h-[38dvh] space-y-2 overflow-y-auto">
+        {card.places.map((p, i) => (
+          <li key={p.name} className="rounded-xl bg-sunken px-3 py-2">
+            <PeekText text={p.name} source={source} glossary={glossary} className="block text-[16px] font-black" />
+            {say(`p${i}`, p.why, 'text-[15px]')}
+          </li>
+        ))}
+      </ul>
+    )
+  if (open === 'fun')
+    return (
+      <ul className="no-scrollbar mt-2 max-h-[38dvh] space-y-2 overflow-y-auto">
+        {card.fun.map((f, i) => (
+          <li key={i} className="rounded-xl bg-sunken px-3 py-2">
+            {say(`f${i}`, f, 'text-[15px]')}
+          </li>
+        ))}
+      </ul>
+    )
+  return (
+    <div className="no-scrollbar mt-2 max-h-[38dvh] overflow-y-auto">
+      {card.stats.length > 0 && (
+        <div className="flex flex-wrap gap-1.5">
+          {card.stats.map((st) => (
+            <PeekText key={st} text={st} source={source} glossary={glossary} className="rounded-lg bg-sunken px-2 py-0.5 text-[13px] font-bold text-mute" />
+          ))}
+        </div>
+      )}
+      {say('intro', card.intro, 'mt-2 text-[16px]')}
+      {card.name && (
+        <div className="mt-2 rounded-xl bg-sunken px-3 py-2">
+          <PeekText text="名字的来历" className="block text-[13px] font-extrabold text-dai" />
+          {say('name', card.name, 'text-[15px]')}
+        </div>
+      )}
+      {card.sensitive && (
+        <div className="mt-2 rounded-xl bg-huang/15 px-3 py-2">
+          <PeekText text="为什么敏感" className="block text-[13px] font-extrabold text-huang-dark" />
+          {say('sens', card.sensitive, 'text-[15px]')}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function GeoTab({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={on}
+      className={`h-11 shrink-0 rounded-xl border-2 px-3.5 text-[15px] font-extrabold ${on ? 'border-dai bg-dai/10 text-dai' : 'border-line'}`}
+    >
+      {children}
+    </button>
+  )
+}
+
 /** Type a name (汉字 or pinyin) to fly there. */
-function Search({ places, onPick, onClose }: { places: Place[]; onPick: (s: Selection) => void; onClose: () => void }) {
+function Search({ places, landmarks, onPick, onClose }: { places: Place[]; landmarks?: Landmark[]; onPick: (s: Selection) => void; onClose: () => void }) {
   const [q, setQ] = useState('')
   const norm = q.trim().toLowerCase().replace(/[\s'’]/g, '').replace(/ü/g, 'v')
   const results = useMemo(() => {
@@ -661,8 +794,11 @@ function Search({ places, onPick, onClose }: { places: Place[]; onPick: (s: Sele
     for (const c of CITIES)
       if (c.kind !== 'muni' && (c.name.includes(norm) || c.full.includes(norm) || c.pin.startsWith(norm)))
         out.push({ s: { kind: 'city', id: c.id }, name: c.name, sub: `${cityKind(c)} · ${places.find((p) => p.id === c.prov)?.name ?? ''}` })
+    // rivers, lakes, mountains, landforms, seas and 名胜, by their Chinese names
+    for (const g of GEO_NAMES) if (g.name.includes(norm)) out.push({ s: { kind: 'geo', id: g.name }, name: g.name, sub: g.sub })
+    for (const l of landmarks ?? []) if (l.name.includes(norm)) out.push({ s: { kind: 'geo', id: l.name }, name: l.name, sub: `名胜 · ${l.kind}` })
     return out.slice(0, 40)
-  }, [norm, places])
+  }, [norm, places, landmarks])
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0 z-30 bg-bg/95 backdrop-blur-sm">
       <div className="safe-top mx-auto max-w-xl px-3 pt-3">
@@ -672,7 +808,7 @@ function Search({ places, onPick, onClose }: { places: Place[]; onPick: (s: Sele
             autoFocus
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="成都、chengdu、四川…"
+            placeholder="成都、chengdu、黄河、泰山…"
             className="min-w-0 flex-1 bg-transparent text-[17px] font-bold outline-none placeholder:text-mute"
           />
           <button onClick={onClose} className="h-10 px-2 text-[15px] font-extrabold text-mute">

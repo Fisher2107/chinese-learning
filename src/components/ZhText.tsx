@@ -1,4 +1,4 @@
-import { memo, useEffect, useMemo, useRef, useState, type PointerEvent } from 'react'
+import { memo, useEffect, useId, useMemo, useRef, useState, type PointerEvent } from 'react'
 import { useLiveQuery } from '../lib/live.ts'
 import type { Para } from '../lib/types.ts'
 import { db, type WordSource } from '../lib/db.ts'
@@ -217,4 +217,15 @@ export function TapText({ text, id, source, glossary, ui = true, inline, classNa
     return <Plain className={`zh ${ui ? 'zh-ui' : ''} ${className}`}>{text}</Plain>
   }
   return <ZhText id={id} paras={paras} glossary={glossary} source={source} ui={ui} inline={inline} className={className} />
+}
+
+const MAP_SOURCE: WordSource = { kind: 'place', route: 'map', title: '地图' }
+
+/**
+ * A short plain string that isn't a button (a title, a label, a line of facts): press a word for its
+ * pinyin and meaning, like any other Chinese in the app. Sits inline in whatever holds it.
+ */
+export function PeekText({ text, className = '', source = MAP_SOURCE, glossary }: { text: string; className?: string; source?: WordSource; glossary?: Record<string, string> }) {
+  const id = useId()
+  return <TapText text={text} id={id} source={source} glossary={glossary} inline className={className} />
 }

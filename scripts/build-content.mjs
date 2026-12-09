@@ -950,6 +950,98 @@ if (fewPictures.length) warnings.push(`${fewPictures.length} history stories hav
 const unfetched = [...pictureSpecs.keys()].filter((k) => !existsSync(`public/img/${k}.jpg`))
 if (unfetched.length) warnings.push(`${unfetched.length} picture(s) in 百科 text not downloaded yet (run npm run images): ${unfetched.slice(0, 5).join(' ')}${unfetched.length > 5 ? ' …' : ''}`)
 if (warnings.length) console.log(`\n${warnings.length} warning(s):\n  ${warnings.join('\n  ')}`)
+// ---------- 地理: what the map says when you tap a river, lake, range, peak or landform, and its 名胜 (content/geo/*.md) ----------
+// `## <名字>` as the map writes it (黄河, 洞庭湖, 秦岭, 泰山, 四川盆地). A line with no marker says what it is;
+// 英： its English name · 数： a few numbers, · between · 名： where the name comes from · 地：<地名>｜<why>, one place named after it per
+// line · 趣： something fun (any number) · 百科： a page id when the names differ · 敏感： both views, for a 敏感 one.
+// A 名胜 with no 百科 page yet adds 在：<lon> <lat> and 类：<建筑|景点|湖|…>; landmarks.md's `## 名胜` lists 大：the
+// famous ones, shown on the map from the start.
+const geoCards = {}
+const geoGlossary = {}
+const geoLandmarks = []
+const geoFamous = []
+const geoKind = new Map()
+for (const r of mapDetail.rivers) geoKind.set(r.zh, r.zh.endsWith('运河') ? '运河' : '河流')
+for (const l of mapDetail.lakes.labels) geoKind.set(l.zh, l.zh.endsWith('水库') ? '水库' : '湖泊')
+for (const l of mapDetail.labels)
+  geoKind.set(l.zh, l.kind === 'shan' ? '山脉' : l.kind === 'peak' ? '名山' : l.kind === 'sea' ? (l.zh.endsWith('海峡') ? '海峡' : '海') : (['高原', '盆地', '平原', '沙漠', '三角洲', '走廊'].find((k) => l.zh.endsWith(k)) ?? '地形'))
+const wikiByName = new Map(wiki.map((w) => [w.name, w]))
+const geoDir = 'content/geo'
+for (const file of existsSync(geoDir) ? (await readdir(geoDir)).filter((f) => f.endsWith('.md')).sort() : []) {
+  // text before the first heading is a note for whoever edits the file
+  const parts = (await readFile(`${geoDir}/${file}`, 'utf8')).split(/^## +(.+?)\s*$/m)
+  for (let i = 1; i < parts.length; i += 2) {
+    const name = parts[i].trim()
+    const where = `geo/${file} ## ${name}`
+    const lines = parts[i + 1].split('\n').map((l) => l.trim()).filter(Boolean)
+    if (name === '名胜') {
+      for (const l of lines) if (l.startsWith('大：')) geoFamous.push(...l.slice(2).split(/\s+/).filter(Boolean))
+      continue
+    }
+    if (geoCards[name]) errors.push(`${where}: "${name}" has two sections`)
+    const field = { 地: [], 趣: [] }
+    const intro = []
+    for (const line of lines) {
+      const m = line.match(/^(英|数|名|地|趣|百科|敏感|在|类)：\s*(.*)$/)
+      if (!m) intro.push(line)
+      else if (m[1] === '地' || m[1] === '趣') field[m[1]].push(m[2])
+      else field[m[1]] = m[2]
+    }
+    let kind = geoKind.get(name)
+    if (field['在']) {
+      if (kind) errors.push(`${where}: "${name}" is already on the map; 在： is for 名胜 that aren't`)
+      const [lon, lat] = field['在'].split(/[\s,，]+/).map(Number)
+      if (!(lon > 70 && lon < 136 && lat > 15 && lat < 54)) errors.push(`${where}: 在： should be "<lon> <lat>" in China`)
+      kind = field['类'] ?? '名胜'
+      if (wikiByName.has(name)) errors.push(`${where}: 百科 has a page "${name}" now: take this section out, the page's pin takes its place`)
+      else if (proj) {
+        const [x, y] = proj([lon, lat]).map((n) => Math.round(n * 10) / 10)
+        geoLandmarks.push({ name, x, y, kind })
+      }
+    }
+    if (!kind) {
+      errors.push(`${where}: no "${name}" on the map (rivers, lakes and landforms are named in scripts/map/detail.mjs)`)
+      continue
+    }
+    if (!intro.length) errors.push(`${where}: needs a line saying what it is`)
+    // its 百科 page: given, the same name, or the range's name without 脉 (武夷山脉 → 武夷山)
+    const page = field['百科'] ? wiki.find((w) => w.id === field['百科']) : (wikiByName.get(name) ?? wikiByName.get(name.replace(/脉$/, '')))
+    if (field['百科'] && !page) errors.push(`${where}: no 百科 page "${field['百科']}"`)
+    onPage(`map/geo/${name}`, `${name} · 地图`)
+    const say = (t) => makeSentences(t, geoGlossary, where)
+    if (!field['英']) warnings.push(`${where}: no 英： (its English name)`)
+    geoCards[name] = {
+      kind,
+      ...(field['英'] ? { en: field['英'] } : {}),
+      intro: say(intro.join('')),
+      stats: (field['数'] ?? '').split('·').map((s) => s.trim()).filter(Boolean),
+      ...(field['名'] ? { name: say(field['名']) } : {}),
+      places: field['地'].map((l) => {
+        const [place, why = ''] = l.split('｜')
+        if (!why) errors.push(`${where}: 地：${l} should be "地名｜为什么"`)
+        return { name: place.trim(), why: say(why.trim()) }
+      }),
+      fun: field['趣'].map(say),
+      ...(field['敏感'] ? { sensitive: say(field['敏感']) } : {}),
+      ...(page ? { page: page.id } : {}),
+    }
+  }
+}
+// every river, lake, range, peak and landform on the map should say something when tapped
+const geoMissing = [...geoKind.keys()].filter((n) => !geoCards[n])
+if (geoMissing.length) warnings.push(`${geoMissing.length} places on the map have no card in content/geo: ${geoMissing.slice(0, 12).join(' ')}${geoMissing.length > 12 ? ' …' : ''}`)
+// 名胜 on the map: 百科's buildings and sights (and lakes the map doesn't name), then the ones with no page yet
+const LANDMARK_KINDS = new Set(['建筑', '景点', '湖'])
+const landmarks = [
+  ...wiki.filter((w) => w.xy && LANDMARK_KINDS.has(w.kind) && !geoKind.has(w.name)).map((w) => ({ name: w.pin || w.name, x: w.xy[0], y: w.xy[1], kind: w.kind, page: w.id })),
+  ...geoLandmarks,
+]
+for (const n of geoFamous) if (!landmarks.some((l) => l.name === n || (l.page && wiki.find((w) => w.id === l.page)?.name === n))) errors.push(`geo/landmarks.md ## 名胜: 大：${n} is neither a 百科 sight with a place nor a section with 在：`)
+for (const l of landmarks) {
+  const rank = geoFamous.findIndex((n) => n === l.name || (l.page && wiki.find((w) => w.id === l.page)?.name === n))
+  if (rank >= 0) l.famous = rank + 1
+}
+
 if (errors.length) {
   console.error(`\n${errors.length} content error(s):\n  ${errors.join('\n  ')}`)
   process.exit(1)
@@ -1011,6 +1103,8 @@ if (!CHECK) {
   await writeFile('public/content/places.json', JSON.stringify({ places, glossary: placesGlossary }))
   await writeFile('public/content/dialect.json', JSON.stringify({ provinces: dialect, glossary: dialectGlossary }))
   await writeFile('public/content/regions.json', JSON.stringify({ regions, glossary: regionsGlossary }))
+  await writeFile('public/content/geo.json', JSON.stringify({ landmarks }))
+  await writeFile('public/content/geo-cards.json', JSON.stringify({ cards: geoCards, glossary: geoGlossary }))
   await writeFile('public/content/feed.json', JSON.stringify({ cards: feed, glossary: feedGlossary }))
   await writeFile('public/content/cities.json', JSON.stringify({ cities, glossary: citiesGlossary }))
   await writeFile('public/content/photos.json', JSON.stringify(photos))

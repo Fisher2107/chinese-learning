@@ -71,6 +71,7 @@ function Screen({ route }: { route: string[] }): { tab?: string; el: React.React
       if (a === 'stamps') return { el: <StampBook /> }
       if (a === 'test') return { el: <MapTest /> }
       if (a === 'regions') return { tab: 'map', el: <MapScreen key={`regions/${b ?? ''}`} blocks={b ?? ''} /> }
+      if (a === 'geo' && b) return { tab: 'map', el: <MapScreen key={`geo/${b}`} focus={{ kind: 'geo', id: b }} /> }
       if ((a === 'city' || a === 'place') && b) return { tab: 'map', el: <MapScreen key={`${a}/${b}`} focus={{ kind: a === 'city' ? 'city' : 'province', id: b }} /> }
       return { tab: 'map', el: <MapScreen /> }
     case 'city':
