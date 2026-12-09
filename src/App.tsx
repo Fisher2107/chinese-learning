@@ -18,6 +18,8 @@ import { Loading } from './components/ui.tsx'
 const MapScreen = lazy(() => import('./screens/MapScreen.tsx').then((m) => ({ default: m.MapScreen })))
 const StampBook = lazy(() => import('./screens/MapScreen.tsx').then((m) => ({ default: m.StampBook })))
 const ReadingCollection = lazy(() => import('./screens/ReadingCollections.tsx').then(m => ({ default: m.ReadingCollection })))
+const CityHome = lazy(() => import('./screens/CityLoop.tsx').then((m) => ({ default: m.CityHome })))
+const CityRound = lazy(() => import('./screens/CityLoop.tsx').then((m) => ({ default: m.CityRound })))
 const CityPage = lazy(() => import('./screens/CityPage.tsx').then((m) => ({ default: m.CityPage })))
 const MapTest = lazy(() => import('./screens/MapTest.tsx').then((m) => ({ default: m.MapTest })))
 const PlacePage = lazy(() => import('./screens/PlacePage.tsx').then((m) => ({ default: m.PlacePage })))
@@ -76,6 +78,9 @@ function Screen({ route }: { route: string[] }): { tab?: string; el: React.React
       return { tab: 'map', el: <MapScreen /> }
     case 'city':
       return { el: <CityPage key={a} id={a} /> }
+    case 'cities':
+      if (a === 'go' || a === 'more') return { el: <CityRound key={a} more={a === 'more'} /> }
+      return { tab: '', el: <CityHome /> }
     case 'history':
       if (a && b === 'seal') return { el: <EraQuiz key={a} id={a} /> }
       if (a) return { el: <EraPage key={a} id={a} n={num(b, 0) || undefined} /> }

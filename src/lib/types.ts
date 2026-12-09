@@ -190,6 +190,37 @@ export interface RegionsFile {
   glossary: Record<string, string>
 }
 
+/** One line of a 名片 with a short answer: 名：济水的南边｜…, 招牌：趵突泉｜… */
+export interface CardPair {
+  /** a few 字: what quizzes ask about */
+  short: string
+  long: Sentence[]
+  /** its 百科 page */
+  page?: string
+}
+
+/** A city's 名片 (`## 名片` in content/cities/<id>.md): the five things the 认城市 loop teaches. */
+export interface CityCard {
+  /** where the name comes from */
+  name: CardPair
+  where: Sentence[]
+  /** the one thing it's famous for */
+  famous: CardPair
+  food?: CardPair
+  /** one real moment */
+  history: Sentence[]
+  /** where the history line comes from: 《史记·…》 */
+  source?: string
+  sensitive?: Sentence[]
+}
+
+export interface CityCardsFile {
+  /** every city on the map, in the order the loop brings them: capitals, then province by province */
+  order: string[]
+  cards: Record<string, CityCard>
+  glossary: Record<string, string>
+}
+
 export interface CitiesFile {
   cities: CityContent[]
   glossary: Record<string, string>
