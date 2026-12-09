@@ -19,6 +19,10 @@ sources:
   - { title: "澎湃：时隔22年福州重回省内经济第一，然后呢？（2022）", url: "https://m.thepaper.cn/newsDetail_forward_16849468" }
   - { title: "每日经济新闻：泉州经济总量连续22年居全省首位（2021-07-27）", url: "https://www.nbd.com.cn/articles/2021-07-27/1855043.html" }
   - { title: "Wiktionary: satin (etymology)", url: "https://en.wiktionary.org/wiki/satin" }
+  - { title: "闽声（福建日报）：蚵壳厝，海滨小镇独有的悠长余韵（2020-12-04）", url: "https://www.fjdaily.com/app/content/2020-12/04/content_882216.html" }
+  - { title: "泉州非物质文化遗产库：泉州蚵壳厝营造技艺", url: "http://www.mnwhstq.com/szzy/qzfwzwhyck/201606/t20160612_83627.htm" }
+  - { title: "澎湃新闻：中国运动品牌四十年：一条从晋江车间延展出的产业进阶之路（2026-06-25）", url: "https://www.thepaper.cn/newsDetail_forward_33444867" }
+  - { title: "第一财经：中国“运动鞋之都”的故事，可以从一座家族祠堂说起（2026-08-07）", url: "https://www.yicai.com/news/103309164.html" }
 inspiration:
   - https://www.instagram.com/p/Deyea9Ts9k8/
 ---
