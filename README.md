@@ -44,6 +44,11 @@ content/
                             dialect, quiz (the 集章 questions, see below);
                             body = intro paragraph, then `## 聊天彩蛋` with - bullets (see below)
   cities/<id>.md            a city page: id, name, nickname?; intro, then `## 聊天彩蛋` the same way
+                            and `## 名片` for the 认城市 loop: 名：<short>｜<long> (where the name comes
+                            from), 在：, 招牌：<short>｜<long>, 吃：<short>｜<long> (optional), 史： (one real
+                            moment), 源： (its source, optional), 敏感： (both views, if needed). The short
+                            halves are quiz answers: 12 字 at most, never the city's own name. 北京, 上海,
+                            天津, 重庆, 香港, 澳门 have a file with only the 名片.
   dialect.md                家乡话 for the 家乡话与地方梗 collection: `## <province id>`, then entries
                             written like 聊天彩蛋 (every province has a section in the app, written or not)
   regions.md                分区: the seven regions (华北…西北) and names people use for groups of provinces

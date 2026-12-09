@@ -1,7 +1,7 @@
 import type { Era, HistoryIndex } from './history.ts'
 import type { GeoCardsFile, GeoFile } from './geo.ts'
 import { useEffect, useState } from 'react'
-import type { CitiesFile, ContentIndex, DialectFile, FeedFile, PhotosFile, PlacesFile, RegionsFile, SeriesFile, TextFile, WikiIndex, WikiPage } from './types.ts'
+import type { CitiesFile, CityCardsFile, ContentIndex, DialectFile, FeedFile, PhotosFile, PlacesFile, RegionsFile, SeriesFile, TextFile, WikiIndex, WikiPage } from './types.ts'
 
 const BASE = import.meta.env.BASE_URL
 const cache = new Map<string, Promise<unknown>>()
@@ -25,6 +25,7 @@ export const loadText = (id: string) => getJson<TextFile>(`content/texts/${id}.j
 export const loadPlaces = () => getJson<PlacesFile>('content/places.json')
 export const loadFeed = () => getJson<FeedFile>('content/feed.json')
 export const loadCities = () => getJson<CitiesFile>('content/cities.json')
+export const loadCityCards = () => getJson<CityCardsFile>('content/city-cards.json')
 export const loadDialect = () => getJson<DialectFile>('content/dialect.json')
 export const loadRegions = () => getJson<RegionsFile>('content/regions.json')
 export const loadGeo = () => getJson<GeoFile>('content/geo.json')
