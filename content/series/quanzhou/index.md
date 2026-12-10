@@ -23,6 +23,12 @@ sources:
   - { title: "泉州非物质文化遗产库：泉州蚵壳厝营造技艺", url: "http://www.mnwhstq.com/szzy/qzfwzwhyck/201606/t20160612_83627.htm" }
   - { title: "澎湃新闻：中国运动品牌四十年：一条从晋江车间延展出的产业进阶之路（2026-06-25）", url: "https://www.thepaper.cn/newsDetail_forward_33444867" }
   - { title: "第一财经：中国“运动鞋之都”的故事，可以从一座家族祠堂说起（2026-08-07）", url: "https://www.yicai.com/news/103309164.html" }
+  - { title: "人民论坛网（转载人民日报）：蟳埔村簪花围与文旅（2025-09-03）", url: "https://www.rmlt.com.cn/2025/0903/738960.shtml" }
+  - { title: "凤凰网（转载澎湃新闻）：蟳埔簪花走红报道（2023-04-16）", url: "https://news.ifeng.com/c/8P26qz7Kbvw" }
+  - { title: "极目新闻（转载红星新闻）：成都洛带簪花旅拍报道（2024-02-29）", url: "https://www.ctdsb.net/c1716_202402/2063273.html" }
+  - { title: "澎湃号：蟳埔簪花围热潮报道（2024-05-24）", url: "https://www.thepaper.cn/newsDetail_forward_27492640" }
+  - { title: "UNESCO: Nanyin (Representative List, 2009)", url: "https://ich.unesco.org/en/RL/nanyin-00199" }
+  - { title: "中国非物质文化遗产网：南音", url: "https://www.ihchina.cn/project_details/10953.html" }
 inspiration:
   - https://www.instagram.com/p/Deyea9Ts9k8/
 ---
