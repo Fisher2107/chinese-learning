@@ -23,6 +23,17 @@
   "w": 640,
   "h": 360
  },
+ "city/alashan": {
+  "spec": "File:内蒙 额济纳 怪树林-【胡杨树“死而千年不倒、倒而千年不朽”】 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "内蒙 额济纳 怪树林-【胡杨树“死而千年不倒、倒而千年不朽”】 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99_%E9%A2%9D%E6%B5%8E%E7%BA%B3_%E6%80%AA%E6%A0%91%E6%9E%97-%E3%80%90%E8%83%A1%E6%9D%A8%E6%A0%91%E2%80%9C%E6%AD%BB%E8%80%8C%E5%8D%83%E5%B9%B4%E4%B8%8D%E5%80%92%E3%80%81%E5%80%92%E8%80%8C%E5%8D%83%E5%B9%B4%E4%B8%8D%E6%9C%BD%E2%80%9D%E3%80%91_-_panoramio.jpg",
+  "artist": "Nyx Ning",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 360
+ },
  "city/aletai": {
   "spec": "喀纳斯湖",
   "qid": "Q1723644",
@@ -126,6 +137,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Heshun_Tengchong_-_panoramio.jpg",
   "artist": "oldhouse.yin",
   "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/baotou": {
+  "spec": "Q569907?",
+  "qid": "Q569907",
+  "label": "包头市",
+  "desc": "中国内蒙古自治区的地级市",
+  "file": "Baotou, Inner Mongolia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baotou,_Inner_Mongolia.jpg",
+  "artist": "Nickm57",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 368
+ },
+ "city/bayannaoer": {
+  "spec": "File:Wuliangsuhai(Ulansuhai) Shore.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wuliangsuhai(Ulansuhai) Shore.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wuliangsuhai(Ulansuhai)_Shore.jpg",
+  "artist": "Phlins Chen",
+  "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
  },
@@ -352,6 +386,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:Natural_fog_pervades_Dongjiang_Lake_of_China.jpg",
   "artist": "Karentang123",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/chifeng": {
+  "spec": "File:Hongshan, Chifeng, Inner Mongolia, China - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hongshan, Chifeng, Inner Mongolia, China - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hongshan,_Chifeng,_Inner_Mongolia,_China_-_panoramio.jpg",
+  "artist": "feihuzhinv",
+  "license": "CC BY 3.0",
   "w": 640,
   "h": 480
  },
@@ -1553,6 +1598,18 @@
   "w": 640,
   "h": 480
  },
+ "city/manzhouli": {
+  "spec": "满洲里市",
+  "qid": "Q890671",
+  "label": "满洲里市",
+  "desc": "中国内蒙古自治区呼伦贝尔市代管的县级市",
+  "file": "Century square Manzhouli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Century_square_Manzhouli.jpg",
+  "artist": "Alexander V. Solomin",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/maoming": {
   "spec": "冼夫人",
   "qid": "Q6470671",
@@ -2311,6 +2368,17 @@
   "w": 640,
   "h": 426
  },
+ "city/tongliao": {
+  "spec": "File:科尔沁草原 - Khorchin Grasslands - 2011.07 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "科尔沁草原 - Khorchin Grasslands - 2011.07 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%91%E5%B0%94%E6%B2%81%E8%8D%89%E5%8E%9F_-_Khorchin_Grasslands_-_2011.07_-_panoramio.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/tongling": {
   "spec": "Q360326?",
   "qid": "Q360326",
@@ -2393,6 +2461,18 @@
   "w": 640,
   "h": 956
  },
+ "city/wuhai": {
+  "spec": "Q570768?",
+  "qid": "Q570768",
+  "label": "乌海市",
+  "desc": "中国内蒙古自治区的地级市",
+  "file": "乌海东山鸟瞰.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E6%B5%B7%E4%B8%9C%E5%B1%B1%E9%B8%9F%E7%9E%B0.JPG",
+  "artist": "GreatHan",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/wuhan": {
   "spec": "武汉长江大桥",
   "qid": "Q8039097",
@@ -2416,6 +2496,17 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 375
+ },
+ "city/wulanchabu": {
+  "spec": "File:Wulanhadavolcaniccluster2019.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wulanhadavolcaniccluster2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wulanhadavolcaniccluster2019.jpg",
+  "artist": "Charlie fong",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
  },
  "city/wulumuqi": {
   "spec": "新疆国际大巴扎",
@@ -2570,6 +2661,28 @@
   "license": "CC0",
   "w": 500,
   "h": 677
+ },
+ "city/xilinguole": {
+  "spec": "File:Yuan Shangdu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yuan Shangdu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuan_Shangdu.jpg",
+  "artist": "Flaumfeder",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "city/xingan": {
+  "spec": "File:Ayishan tinci 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ayishan tinci 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ayishan_tinci_1.jpg",
+  "artist": "S7w4j9",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "city/xingtai": {
   "spec": "Q58576?",
@@ -4258,6 +4371,39 @@
   "w": 500,
   "h": 375
  },
+ "wiki/aletanhan": {
+  "spec": "File:Statue of Altan Khan, Dazhao Temple 20230730.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue of Altan Khan, Dazhao Temple 20230730.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Altan_Khan,_Dazhao_Temple_20230730.jpg",
+  "artist": "Uploaded by Huangdan2060",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/aletanhan/1": {
+  "spec": "File:Statue of Altan Khan, Dazhao Temple 20230730.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue of Altan Khan, Dazhao Temple 20230730.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Altan_Khan,_Dazhao_Temple_20230730.jpg",
+  "artist": "Uploaded by Huangdan2060",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/aletanhan/2": {
+  "spec": "File:Dazhao Temple 20230730.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Dazhao Temple 20230730.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_20230730.jpg",
+  "artist": "Huangdan2060",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/baguo": {
   "spec": "File:Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
   "label": "",
@@ -5067,6 +5213,51 @@
   "w": 640,
   "h": 480
  },
+ "wiki/chengjisihan": {
+  "spec": "成吉思汗",
+  "qid": "Q720",
+  "label": "成吉思汗",
+  "desc": "第1任蒙古大汗、蒙古帝国开创者",
+  "file": "YuanEmperorAlbumGenghisPortrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 813
+ },
+ "wiki/chengjisihan-ling": {
+  "spec": "File:成吉思汗陵2021.jpg",
+  "label": "",
+  "desc": "",
+  "file": "成吉思汗陵2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 344
+ },
+ "wiki/chengjisihan/1": {
+  "spec": "File:GhinggisKhanStatue.jpg",
+  "label": "",
+  "desc": "",
+  "file": "GhinggisKhanStatue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GhinggisKhanStatue.jpg",
+  "artist": "Fanghong",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/chengjisihan/2": {
+  "spec": "File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "label": "",
+  "desc": "",
+  "file": "YuanEmperorAlbumGenghisPortrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 813
+ },
  "wiki/chengyang-qiao": {
   "spec": "程阳永济桥",
   "qid": "Q2035546",
@@ -5202,6 +5393,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/chilege": {
+  "spec": "File:阿古拉草原 - Agula Grasslands - 2011.07 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "阿古拉草原 - Agula Grasslands - 2011.07 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%8F%A4%E6%8B%89%E8%8D%89%E5%8E%9F_-_Agula_Grasslands_-_2011.07_-_panoramio.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/chilege/1": {
+  "spec": "File:呼和浩特北面的大青山(阴山山脉) - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "呼和浩特北面的大青山(阴山山脉) - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%8C%97%E9%9D%A2%E7%9A%84%E5%A4%A7%E9%9D%92%E5%B1%B1(%E9%98%B4%E5%B1%B1%E5%B1%B1%E8%84%89)_-_panoramio.jpg",
+  "artist": "wanghongliu",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 478
+ },
+ "wiki/chilege/2": {
+  "spec": "File:Northern Wei Pottery Ox Cart from Tomb of Yuan Zhao, Luoyang - 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Northern Wei Pottery Ox Cart from Tomb of Yuan Zhao, Luoyang - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Wei_Pottery_Ox_Cart_from_Tomb_of_Yuan_Zhao,_Luoyang_-_1.jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
  },
  "wiki/chongqing-huoguo": {
   "spec": "File:3x3 hot pot in Chongqing (20180217161707).jpg",
@@ -6428,6 +6652,39 @@
   "w": 640,
   "h": 534
  },
+ "wiki/gadameilin": {
+  "spec": "File:民族英魂 - Statue of Gada Meiren - 2011.07 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "民族英魂 - Statue of Gada Meiren - 2011.07 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E6%97%8F%E8%8B%B1%E9%AD%82_-_Statue_of_Gada_Meiren_-_2011.07_-_panoramio.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/gadameilin/1": {
+  "spec": "File:民族英魂 - Statue of Gada Meiren - 2011.07 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "民族英魂 - Statue of Gada Meiren - 2011.07 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E6%97%8F%E8%8B%B1%E9%AD%82_-_Statue_of_Gada_Meiren_-_2011.07_-_panoramio.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/gadameilin/2": {
+  "spec": "File:科尔沁草原 - Khorchin Grasslands - 2011.07 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "科尔沁草原 - Khorchin Grasslands - 2011.07 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%91%E5%B0%94%E6%B2%81%E8%8D%89%E5%8E%9F_-_Khorchin_Grasslands_-_2011.07_-_panoramio.jpg",
+  "artist": "rheins",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/gaochang": {
   "spec": "交河故城",
   "qid": "Q1330939",
@@ -6462,6 +6719,39 @@
   "license": "CC BY-SA 2.5 es",
   "w": 640,
   "h": 480
+ },
+ "wiki/gaxiandong": {
+  "spec": "File:嘎仙洞北魏石刻祝文.jpg",
+  "label": "",
+  "desc": "",
+  "file": "嘎仙洞北魏石刻祝文.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%8E%E4%BB%99%E6%B4%9E%E5%8C%97%E9%AD%8F%E7%9F%B3%E5%88%BB%E7%A5%9D%E6%96%87.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 189
+ },
+ "wiki/gaxiandong/1": {
+  "spec": "File:嘎仙洞北魏石刻祝文.jpg",
+  "label": "",
+  "desc": "",
+  "file": "嘎仙洞北魏石刻祝文.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%8E%E4%BB%99%E6%B4%9E%E5%8C%97%E9%AD%8F%E7%9F%B3%E5%88%BB%E7%A5%9D%E6%96%87.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 189
+ },
+ "wiki/gaxiandong/2": {
+  "spec": "File:Northern Wei Cavalry (2).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Northern Wei Cavalry (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Wei_Cavalry_(2).jpg",
+  "artist": "Flickr user Gary Todd",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/gesaer-wang": {
   "spec": "格萨尔王传",
@@ -6949,6 +7239,17 @@
   "w": 640,
   "h": 424
  },
+ "wiki/hetao": {
+  "spec": "File:Huanghemap zh-hans.png",
+  "label": "",
+  "desc": "",
+  "file": "Huanghemap zh-hans.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Huanghemap_zh-hans.png",
+  "artist": "Huanghemap.png : Upload by Rolfmueller derivative work: Crwx ( talk )",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 326
+ },
  "wiki/hetian-yu": {
   "spec": "File:Nephrite-jade-pebble-tu-lieu-bach-ngoc-hoa-dien-kimquigems.jpg",
   "label": "",
@@ -7059,6 +7360,28 @@
   "file": "Red Flag Canal (45111217064).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Red_Flag_Canal_(45111217064).jpg",
   "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/hongshan-wenhua": {
+  "spec": "File:Hongshan Culture Jade Pig Dragon 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hongshan Culture Jade Pig Dragon 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hongshan_Culture_Jade_Pig_Dragon_01.jpg",
+  "artist": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/hongshan-wenhua/1": {
+  "spec": "File:Hongshan Culture Jade Bird.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hongshan Culture Jade Bird.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hongshan_Culture_Jade_Bird.jpg",
+  "artist": "Gary Todd",
   "license": "CC0",
   "w": 640,
   "h": 426
@@ -7738,6 +8061,28 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/hulunhu": {
+  "spec": "File:HulunLake.jpg",
+  "label": "",
+  "desc": "",
+  "file": "HulunLake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HulunLake.jpg",
+  "artist": "Fanghong",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 392
+ },
+ "wiki/hulunhu/1": {
+  "spec": "File:HulunLake2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "HulunLake2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HulunLake2.jpg",
+  "artist": "Fanghong",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 374
  },
  "wiki/humen-xiaoyan": {
   "spec": "虎门销烟",
@@ -8603,6 +8948,28 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/juyanhai": {
+  "spec": "File:Kharakhoto 2016 distant view.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kharakhoto 2016 distant view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kharakhoto_2016_distant_view.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/juyanhai/1": {
+  "spec": "File:Kharakhoto 2016 main path.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kharakhoto 2016 main path.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kharakhoto_2016_main_path.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/kaiguo-dadian": {
   "spec": "天安门",
@@ -9859,6 +10226,17 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liuyong": {
+  "spec": "File:柳永造像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "柳永造像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9F%B3%E6%B0%B8%E9%80%A0%E5%83%8F.jpg",
+  "artist": "WQL",
+  "license": "CC BY 3.0",
+  "w": 500,
+  "h": 888
+ },
  "wiki/liuyongfu": {
   "spec": "File:Liu Yongfu.jpg",
   "label": "",
@@ -10781,6 +11159,28 @@
   "license": "Public domain",
   "w": 640,
   "h": 480
+ },
+ "wiki/nadamu": {
+  "spec": "File:Zhurihe Ranch at Naadam 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhurihe Ranch at Naadam 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhurihe_Ranch_at_Naadam_1.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 375
+ },
+ "wiki/nadamu/1": {
+  "spec": "File:Zhurihe Ranch at Naadam 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhurihe Ranch at Naadam 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhurihe_Ranch_at_Naadam_2.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC BY-SA 4.0",
+  "w": 500,
+  "h": 375
  },
  "wiki/namucuo": {
   "spec": "纳木错",
@@ -12282,6 +12682,17 @@
   "w": 640,
   "h": 360
  },
+ "wiki/shoubarou": {
+  "spec": "File:Chanasan makh.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chanasan makh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chanasan_makh.jpg",
+  "artist": "Mizu_Basyo",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 510
+ },
  "wiki/shouxian-gucheng": {
   "spec": "寿县古城墙",
   "qid": "Q10956907",
@@ -13091,6 +13502,18 @@
   "license": "Public domain",
   "w": 640,
   "h": 640
+ },
+ "wiki/wangwei": {
+  "spec": "王维",
+  "qid": "Q313605",
+  "label": "王维",
+  "desc": "唐朝诗人、画家（692－761）",
+  "file": "Wang Wei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wang_Wei.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 782
  },
  "wiki/wangxizhi": {
   "spec": "王羲之",
@@ -14383,6 +14806,40 @@
   "w": 250,
   "h": 349
  },
+ "wiki/xixia": {
+  "spec": "西夏陵",
+  "qid": "Q1069411",
+  "label": "西夏陵",
+  "desc": "位於中國寧夏的西夏君主墓地",
+  "file": "XiXia Tomb 3 F.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:XiXia_Tomb_3_F.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xixia/1": {
+  "spec": "File:XiXia Tombs 1 and 2 whole.jpg",
+  "label": "",
+  "desc": "",
+  "file": "XiXia Tombs 1 and 2 whole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:XiXia_Tombs_1_and_2_whole.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xixia/2": {
+  "spec": "File:The Art of War-Tangut script.jpg",
+  "label": "",
+  "desc": "",
+  "file": "The Art of War-Tangut script.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Art_of_War-Tangut_script.jpg",
+  "artist": "Sun Tzu",
+  "license": "Public domain",
+  "w": 500,
+  "h": 293
+ },
  "wiki/xiyouji": {
   "spec": "西游记",
   "qid": "Q70784",
@@ -14941,6 +15398,39 @@
   "w": 500,
   "h": 753
  },
+ "wiki/yelv-abaoji": {
+  "spec": "File:Liao Shangjing Museum Lindong.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liao Shangjing Museum Lindong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liao_Shangjing_Museum_Lindong.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yelv-abaoji/1": {
+  "spec": "File:Liao Shangjing Museum Lindong.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liao Shangjing Museum Lindong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liao_Shangjing_Museum_Lindong.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yelv-abaoji/2": {
+  "spec": "File:Liao Shangjing Khitan Large Script Fragment.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liao Shangjing Khitan Large Script Fragment.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liao_Shangjing_Khitan_Large_Script_Fragment.jpg",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 531
+ },
  "wiki/yeshengjun": {
   "spec": "File:Lanmaoa asiatica.jpg",
   "label": "",
@@ -15114,6 +15604,28 @@
   "w": 640,
   "h": 852
  },
+ "wiki/yinshan": {
+  "spec": "File:呼和浩特北面的大青山(阴山山脉) - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "呼和浩特北面的大青山(阴山山脉) - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%8C%97%E9%9D%A2%E7%9A%84%E5%A4%A7%E9%9D%92%E5%B1%B1(%E9%98%B4%E5%B1%B1%E5%B1%B1%E8%84%89)_-_panoramio.jpg",
+  "artist": "wanghongliu",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 478
+ },
+ "wiki/yinshan/1": {
+  "spec": "File:阴山岩画 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "阴山岩画 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%98%B4%E5%B1%B1%E5%B2%A9%E7%94%BB_-_panoramio.jpg",
+  "artist": "天王星",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/yinxu": {
   "spec": "殷墟",
   "qid": "Q464904",
@@ -15171,6 +15683,40 @@
   "license": "Public domain",
   "w": 640,
   "h": 928
+ },
+ "wiki/yuan-shangdu": {
+  "spec": "元上都遗址",
+  "qid": "Q471765",
+  "label": "元上都遗址",
+  "desc": "元朝陪都,皇帝避暑之地, 爲元世祖忽必烈所建",
+  "file": "Xanadu (54565367991).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xanadu_(54565367991).jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/yuan-shangdu/1": {
+  "spec": "File:Yuan Shangdu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yuan Shangdu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuan_Shangdu.jpg",
+  "artist": "Flaumfeder",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/yuan-shangdu/2": {
+  "spec": "File:Map of the ruins of Shang-Tu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Map of the ruins of Shang-Tu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_ruins_of_Shang-Tu.jpg",
+  "artist": "Albert Herrmann & Georg Westermann",
+  "license": "Public domain",
+  "w": 330,
+  "h": 436
  },
  "wiki/yuanlongping": {
   "spec": "袁隆平",
@@ -16314,6 +16860,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 327
+ },
+ "wiki/zouxikou": {
+  "spec": "File:Greatwall Shahukou Datong Shanxi.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Greatwall Shahukou Datong Shanxi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Greatwall_Shahukou_Datong_Shanxi.jpg",
+  "artist": "Chlukoe",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/zouxikou/1": {
+  "spec": "File:Greatwall Shahukou Datong Shanxi.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Greatwall Shahukou Datong Shanxi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Greatwall_Shahukou_Datong_Shanxi.jpg",
+  "artist": "Chlukoe",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/zouxikou/2": {
+  "spec": "File:G210 Highway Baotou Yellow River Bridge 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "G210 Highway Baotou Yellow River Bridge 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:G210_Highway_Baotou_Yellow_River_Bridge_1.jpg",
+  "artist": "xue siyang (df45086)",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/zuiwengting": {
   "spec": "醉翁亭",
