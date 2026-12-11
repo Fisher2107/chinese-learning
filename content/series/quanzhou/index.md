@@ -29,6 +29,11 @@ sources:
   - { title: "澎湃号：蟳埔簪花围热潮报道（2024-05-24）", url: "https://www.thepaper.cn/newsDetail_forward_27492640" }
   - { title: "UNESCO: Nanyin (Representative List, 2009)", url: "https://ich.unesco.org/en/RL/nanyin-00199" }
   - { title: "中国非物质文化遗产网：南音", url: "https://www.ihchina.cn/project_details/10953.html" }
+  - { title: "封面新闻：为赵丽颖打造簪花造型，蟳埔“晴天姐姐”黄丽泳：头顶繁花，心有希望（2026-10-31）", url: "https://cbgc.scol.com.cn/news/8103666" }
+  - { title: "凤凰网（海峡导报）：簪花围：世遗之美，“圈粉”世界（2026-03-20）", url: "https://news.ifeng.com/c/8rdt7EzFqHw" }
+  - { title: "新华网：镜观·非遗｜在这个千年渔村，这些村民在做一件很潮的事（2024-09-24）", url: "https://www.news.cn/culture/20240924/fd67adf68d8f4fed83643bf7e84fd6e6/c.html" }
+  - { title: "澎湃：泉州洛阳桥：披风砺雨 屹立千年", url: "https://m.thepaper.cn/baijiahao_12159662" }
+  - { title: "网易新闻：洛阳桥报道", url: "https://c.m.163.com/news/a/L36DP4IR05248K9Q.html" }
 inspiration:
   - https://www.instagram.com/p/Deyea9Ts9k8/
 ---
