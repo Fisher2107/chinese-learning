@@ -34,6 +34,13 @@ sources:
   - { title: "新华网：镜观·非遗｜在这个千年渔村，这些村民在做一件很潮的事（2024-09-24）", url: "https://www.news.cn/culture/20240924/fd67adf68d8f4fed83643bf7e84fd6e6/c.html" }
   - { title: "澎湃：泉州洛阳桥：披风砺雨 屹立千年", url: "https://m.thepaper.cn/baijiahao_12159662" }
   - { title: "网易新闻：洛阳桥报道", url: "https://c.m.163.com/news/a/L36DP4IR05248K9Q.html" }
+  - { title: "中国青年报（光明网）：泉州小渔村“簪花+”撬动产业发展（2025-08-26）", url: "https://feiyi.gmw.cn/2025-08/26/content_38242058.htm" }
+  - { title: "人民日报：簪花人（2025-03-03）", url: "http://paper.people.com.cn/rmrb/pc/content/202503/03/content_30059838.html" }
+  - { title: "福建日报：蟳埔女头饰：“行走的花园”（2023-03-28）", url: "https://www.fjdaily.com/app/content/2023-03/28/content_1825255.html" }
+  - { title: "泉州晚报：蟳埔簪花见闻（2025-01-02）", url: "https://szb.qzwb.com/qzwb/pc/cons/202501/02/content_116556.html" }
+  - { title: "泉州市地方标准 DB 3505/T 16—2024：蟳埔女习俗 簪花围技艺", url: "https://scjgj.quanzhou.gov.cn/xxgk/zfxxgk/fdzdgknr/ywgz/202407/P020240722394947013233.pdf" }
+  - { title: "当代中国：福建美食｜土笋冻", url: "https://www.ourchinastory.com/cn/7767" }
+  - { title: "网易：泉州土笋冻、面线糊、海蛎煎介绍", url: "https://c.m.163.com/news/a/KTNTPEU105258M98.html" }
 inspiration:
   - https://www.instagram.com/p/Deyea9Ts9k8/
 ---
