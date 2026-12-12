@@ -82,6 +82,18 @@
   "w": 640,
   "h": 480
  },
+ "city/anshan": {
+  "spec": "Q74957?",
+  "qid": "Q74957",
+  "label": "鞍山市",
+  "desc": "中国辽宁省的地级市",
+  "file": "Anshan City Skyline.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anshan_City_Skyline.jpg",
+  "artist": "Rincewind42",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "city/anyang": {
   "spec": "File:1450s Ming Rebuild of Wenfeng Pagoda, Anyang 6.jpg",
   "label": "",
@@ -211,6 +223,18 @@
   "w": 640,
   "h": 480
  },
+ "city/benxi": {
+  "spec": "Q75091?",
+  "qid": "Q75091",
+  "label": "本溪市",
+  "desc": "中国辽宁省的地级市",
+  "file": "Benxi Blick über die Stadt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benxi_Blick_%C3%BCber_die_Stadt.jpg",
+  "artist": "Andreas",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
  "city/binzhou": {
   "spec": "Q373687?",
   "qid": "Q373687",
@@ -337,6 +361,17 @@
   "file": "20090919 Changzhou Imgp5266.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:20090919_Changzhou_Imgp5266.jpg",
   "artist": "Jakub Hałun",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 425
+ },
+ "city/chaoyang": {
+  "spec": "File:Northern Chaoyang Pagoda 06 2015-09.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Northern Chaoyang Pagoda 06 2015-09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Chaoyang_Pagoda_06_2015-09.jpg",
+  "artist": "猫猫的日记本",
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 425
@@ -670,6 +705,29 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 426
+ },
+ "city/fushun": {
+  "spec": "Q75026?",
+  "qid": "Q75026",
+  "label": "抚顺市",
+  "desc": "中国辽宁省的地级市",
+  "file": "抚顺生命之环 9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%8A%9A%E9%A1%BA%E7%94%9F%E5%91%BD%E4%B9%8B%E7%8E%AF_9.jpg",
+  "artist": "H2v5o68z",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
+ "city/fuxin": {
+  "spec": "File:阜新市海州露天矿坑址 02.jpg",
+  "label": "",
+  "desc": "",
+  "file": "阜新市海州露天矿坑址 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%98%9C%E6%96%B0%E5%B8%82%E6%B5%B7%E5%B7%9E%E9%9C%B2%E5%A4%A9%E7%9F%BF%E5%9D%91%E5%9D%80_02.jpg",
+  "artist": "Jingyao Wen",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 360
  },
  "city/fuyang": {
   "spec": "Q360584?",
@@ -1072,6 +1130,17 @@
   "w": 500,
   "h": 687
  },
+ "city/huludao": {
+  "spec": "File:Xingcheng East Gate.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xingcheng East Gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xingcheng_East_Gate.jpg",
+  "artist": "Pechorin04",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 264
+ },
  "city/hulunbeier": {
   "spec": "Q537374",
   "qid": "Q537374",
@@ -1247,6 +1316,17 @@
   "w": 640,
   "h": 480
  },
+ "city/jinzhou": {
+  "spec": "File:锦州广济寺塔.jpg",
+  "label": "",
+  "desc": "",
+  "file": "锦州广济寺塔.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%94%A6%E5%B7%9E%E5%B9%BF%E6%B5%8E%E5%AF%BA%E5%A1%94.jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 1230
+ },
  "city/jiuzhaigou": {
   "spec": "九寨沟",
   "qid": "Q4111",
@@ -1420,6 +1500,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:20230622_%E5%85%89%E5%B2%B3%E6%A5%BC_01.jpg",
   "artist": "Ngguls",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/liaoyang": {
+  "spec": "File:辽阳白塔 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "辽阳白塔 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E9%98%B3%E7%99%BD%E5%A1%94_-_panoramio.jpg",
+  "artist": "东京村子",
+  "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
  },
@@ -1812,6 +1903,17 @@
   "license": "CC BY-SA 3.0",
   "w": 500,
   "h": 333
+ },
+ "city/panjin": {
+  "spec": "File:盘锦红海滩.JPG",
+  "label": "",
+  "desc": "",
+  "file": "盘锦红海滩.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%98%E9%94%A6%E7%BA%A2%E6%B5%B7%E6%BB%A9.JPG",
+  "artist": "吴张帆",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "city/panzhihua": {
   "spec": "Q425415?",
@@ -2356,6 +2458,18 @@
   "license": "CC BY 2.0",
   "w": 500,
   "h": 375
+ },
+ "city/tieling": {
+  "spec": "Q75268?",
+  "qid": "Q75268",
+  "label": "铁岭市",
+  "desc": "中国辽宁省的地级市",
+  "file": "A rain in Fanhe 20200810 prelude 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_rain_in_Fanhe_20200810_prelude_01.jpg",
+  "artist": "Tomskyhaha",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "city/tongchuan": {
   "spec": "File:Song Celadon Plate, Yaozhou Kiln (10096167713).jpg",
@@ -2917,6 +3031,18 @@
   "license": "CC0",
   "w": 640,
   "h": 463
+ },
+ "city/yingkou": {
+  "spec": "Q75150?",
+  "qid": "Q75150",
+  "label": "营口市",
+  "desc": "中国辽宁省的地级市",
+  "file": "Zhanqian, Yingkou, Liaoning, China - panoramio - Matthew Summerton.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhanqian,_Yingkou,_Liaoning,_China_-_panoramio_-_Matthew_Summerton.jpg",
+  "artist": "Matthew Summerton",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 478
  },
  "city/yiwu": {
   "spec": "义乌国际商贸城",
@@ -4843,6 +4969,28 @@
   "w": 640,
   "h": 478
  },
+ "wiki/benxi-shuidong": {
+  "spec": "File:Benxi watercave boat ride.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Benxi watercave boat ride.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Benxi_watercave_boat_ride.JPG",
+  "artist": "Drew Lietzow - User: (WT-shared) Zepppep at wts wikivoyage",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/benxi-shuidong/1": {
+  "spec": "File:本溪水洞洞口.jpg",
+  "label": "",
+  "desc": "",
+  "file": "本溪水洞洞口.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%BA%AA%E6%B0%B4%E6%B4%9E%E6%B4%9E%E5%8F%A3.jpg",
+  "artist": "Unsonique",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/biangbiangmian": {
   "spec": "File:Biangbiang noodles.jpg",
   "label": "",
@@ -6339,6 +6487,28 @@
   "w": 640,
   "h": 426
  },
+ "wiki/errenzhuan": {
+  "spec": "File:刘老根大舞台二人转 W - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "刘老根大舞台二人转 W - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E8%80%81%E6%A0%B9%E5%A4%A7%E8%88%9E%E5%8F%B0%E4%BA%8C%E4%BA%BA%E8%BD%AC_W_-_panoramio.jpg",
+  "artist": "JtWang",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 384
+ },
+ "wiki/errenzhuan/1": {
+  "spec": "File:二人转舞台，绥化市博物馆.jpg",
+  "label": "",
+  "desc": "",
+  "file": "二人转舞台，绥化市博物馆.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E4%BA%BA%E8%BD%AC%E8%88%9E%E5%8F%B0%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+  "artist": "Amarespeco",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/fanfu": {
   "spec": "秦城监狱",
   "qid": "Q2608384",
@@ -6525,6 +6695,28 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/fengguosi": {
+  "spec": "File:奉国寺大殿内部2019.jpg",
+  "label": "",
+  "desc": "",
+  "file": "奉国寺大殿内部2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A5%89%E5%9B%BD%E5%AF%BA%E5%A4%A7%E6%AE%BF%E5%86%85%E9%83%A82019.jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 456
+ },
+ "wiki/fengguosi/1": {
+  "spec": "File:义县奉国寺.jpg",
+  "label": "",
+  "desc": "",
+  "file": "义县奉国寺.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%89%E5%8E%BF%E5%A5%89%E5%9B%BD%E5%AF%BA.jpg",
+  "artist": "Redpipe",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 335
  },
  "wiki/fengzicai": {
   "spec": "File:Feng Zicai.jpg",
@@ -6764,6 +6956,17 @@
   "license": "CC BY-SA 3.0 de",
   "w": 640,
   "h": 490
+ },
+ "wiki/goubangzi-xunji": {
+  "spec": "File:Goubangzi Smoked Chicken shop at Changchun Railway Station departures (20220827144510).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Goubangzi Smoked Chicken shop at Changchun Railway Station departures (20220827144510).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Goubangzi_Smoked_Chicken_shop_at_Changchun_Railway_Station_departures_(20220827144510).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/goujian": {
   "spec": "越王勾践剑",
@@ -7157,6 +7360,39 @@
   "w": 640,
   "h": 853
  },
+ "wiki/hanshizhong": {
+  "spec": "File:韓世忠.jpg",
+  "label": "",
+  "desc": "",
+  "file": "韓世忠.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%9F%93%E4%B8%96%E5%BF%A0.jpg",
+  "artist": "劉松年繪",
+  "license": "Public domain",
+  "w": 330,
+  "h": 733
+ },
+ "wiki/hanshizhong/1": {
+  "spec": "File:Four Generals of Song.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Four Generals of Song.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_Generals_of_Song.jpg",
+  "artist": "Liu Songnian",
+  "license": "Public domain",
+  "w": 640,
+  "h": 85
+ },
+ "wiki/hanshizhong/2": {
+  "spec": "File:古今百美圖之梁夫人（One hundred beauties Lady Liang）.png",
+  "label": "",
+  "desc": "",
+  "file": "古今百美圖之梁夫人（One hundred beauties Lady Liang）.png",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E4%BB%8A%E7%99%BE%E7%BE%8E%E5%9C%96%E4%B9%8B%E6%A2%81%E5%A4%AB%E4%BA%BA%EF%BC%88One_hundred_beauties_Lady_Liang%EF%BC%89.png",
+  "artist": "Wu Youru(died c. 1893)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 520
+ },
  "wiki/hanwudi": {
   "spec": "汉武帝",
   "qid": "Q7225",
@@ -7273,6 +7509,17 @@
   "w": 500,
   "h": 375
  },
+ "wiki/hetuala": {
+  "spec": "File:Yongling Tomb of Qing Dynasty - 0.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Yongling Tomb of Qing Dynasty - 0.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Yongling_Tomb_of_Qing_Dynasty_-_0.JPG",
+  "artist": "Shallowell",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/hezun": {
   "spec": "何尊",
   "qid": "Q5689054",
@@ -7307,6 +7554,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 596
+ },
+ "wiki/honghaitan": {
+  "spec": "File:盘锦红海滩.JPG",
+  "label": "",
+  "desc": "",
+  "file": "盘锦红海滩.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%98%E9%94%A6%E7%BA%A2%E6%B5%B7%E6%BB%A9.JPG",
+  "artist": "吴张帆",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/honghaitan/1": {
+  "spec": "File:红海滩 red coast - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "红海滩 red coast - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E6%B5%B7%E6%BB%A9_red_coast_-_panoramio.jpg",
+  "artist": "白云悠悠",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/honghaitan/2": {
+  "spec": "File:盘锦芦苇荡.JPG",
+  "label": "",
+  "desc": "",
+  "file": "盘锦芦苇荡.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%98%E9%94%A6%E8%8A%A6%E8%8B%87%E8%8D%A1.JPG",
+  "artist": "吴张帆",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/hongloumeng": {
   "spec": "红楼梦",
@@ -7756,6 +8036,39 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 425
+ },
+ "wiki/huangtaiji": {
+  "spec": "File:清 佚名 《清太宗崇德皇帝朝服像》.jpg",
+  "label": "",
+  "desc": "",
+  "file": "清 佚名 《清太宗崇德皇帝朝服像》.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%A4%AA%E5%AE%97%E5%B4%87%E5%BE%B7%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
+  "artist": "Anonymous Unknown author Qing Dynasty Court Painter",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1152
+ },
+ "wiki/huangtaiji/1": {
+  "spec": "File:中国辽宁-沈阳-清昭陵正门.jpg",
+  "label": "",
+  "desc": "",
+  "file": "中国辽宁-沈阳-清昭陵正门.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81-%E6%B2%88%E9%98%B3-%E6%B8%85%E6%98%AD%E9%99%B5%E6%AD%A3%E9%97%A8.jpg",
+  "artist": "Neal dong2012",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/huangtaiji/2": {
+  "spec": "File:Mukden Palace drone view 5 (cropped & rotated).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mukden Palace drone view 5 (cropped & rotated).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mukden_Palace_drone_view_5_(cropped_%26_rotated).jpg",
+  "artist": "Techyan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 296
  },
  "wiki/huangtingjian": {
   "spec": "黄庭坚",
@@ -8949,6 +9262,39 @@
   "w": 640,
   "h": 426
  },
+ "wiki/jiuyiba": {
+  "spec": "File:Jiǔ-yībā Lìshǐ Bówùguǎn九・一八歴史博物館106997.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jiǔ-yībā Lìshǐ Bówùguǎn九・一八歴史博物館106997.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg",
+  "artist": "陳炬燵",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/jiuyiba/1": {
+  "spec": "File:Japanese soldiers taking an offensive posture on the Mukden Little West Gate.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Japanese soldiers taking an offensive posture on the Mukden Little West Gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_soldiers_taking_an_offensive_posture_on_the_Mukden_Little_West_Gate.jpg",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "w": 500,
+  "h": 345
+ },
+ "wiki/jiuyiba/2": {
+  "spec": "File:193109 mukden incident railway sabotage.jpg",
+  "label": "",
+  "desc": "",
+  "file": "193109 mukden incident railway sabotage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:193109_mukden_incident_railway_sabotage.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 299
+ },
  "wiki/juyanhai": {
   "spec": "File:Kharakhoto 2016 distant view.jpg",
   "label": "",
@@ -9680,6 +10026,17 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liaohe": {
+  "spec": "File:A journey to the Liaohe River Bridge in Tieling County 04.jpg",
+  "label": "",
+  "desc": "",
+  "file": "A journey to the Liaohe River Bridge in Tieling County 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_journey_to_the_Liaohe_River_Bridge_in_Tieling_County_04.jpg",
+  "artist": "Tomskyhaha",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
  "wiki/libai": {
   "spec": "李白",
   "qid": "Q7071",
@@ -9933,6 +10290,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 270
+ },
+ "wiki/lingyinsi": {
+  "spec": "File:Lingyin Temple, Hangzhou 20161003.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Lingyin Temple, Hangzhou 20161003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lingyin_Temple,_Hangzhou_20161003.jpg",
+  "artist": "Tyg728",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 400
+ },
+ "wiki/lingyinsi/1": {
+  "spec": "File:飞来峰造像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "飞来峰造像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%A3%9E%E6%9D%A5%E5%B3%B0%E9%80%A0%E5%83%8F.jpg",
+  "artist": "Patrick20242023",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/lingyinsi/2": {
+  "spec": "File:西湖 灵隐寺之大雄宝殿 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "西湖 灵隐寺之大雄宝殿 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E7%81%B5%E9%9A%90%E5%AF%BA%E4%B9%8B%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_01.jpg",
+  "artist": "Liuxingy",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/linxiangru": {
   "spec": "蔺相如",
@@ -10721,6 +11111,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/lvshun": {
+  "spec": "File:Lüshun Port in 2024，from Baiyu mountain.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Lüshun Port in 2024，from Baiyu mountain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%BCshun_Port_in_2024%EF%BC%8Cfrom_Baiyu_mountain.jpg",
+  "artist": "Sufangxi",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/lvshun/1": {
+  "spec": "File:Порт Артур. Общий вид.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Порт Артур. Общий вид.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D1%82_%D0%90%D1%80%D1%82%D1%83%D1%80._%D0%9E%D0%B1%D1%89%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4.jpg",
+  "artist": "Niva magazine, Russian Empire",
+  "license": "Public domain",
+  "w": 640,
+  "h": 384
+ },
+ "wiki/lvshun/2": {
+  "spec": "File:Gate of Lvshun Prison.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Gate of Lvshun Prison.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Lvshun_Prison.jpg",
+  "artist": "User:unsonique",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/maguan-tiaoyue": {
   "spec": "马关条约",
   "qid": "Q269655",
@@ -11462,6 +11885,39 @@
   "w": 640,
   "h": 853
  },
+ "wiki/nuerhachi": {
+  "spec": "File:清 佚名 《清太祖天命皇帝朝服像》 1361x1869.jpg",
+  "label": "",
+  "desc": "",
+  "file": "清 佚名 《清太祖天命皇帝朝服像》 1361x1869.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%A4%AA%E7%A5%96%E5%A4%A9%E5%91%BD%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B_1361x1869.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 878
+ },
+ "wiki/nuerhachi/1": {
+  "spec": "File:Minggunbattle.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Minggunbattle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Minggunbattle.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 418
+ },
+ "wiki/nuerhachi/2": {
+  "spec": "File:Mukden Palace 010.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mukden Palace 010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mukden_Palace_010.jpg",
+  "artist": "Ffffnm",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/oujiang": {
   "spec": "瓯江",
   "qid": "Q713020",
@@ -11670,6 +12126,39 @@
   "w": 640,
   "h": 283
  },
+ "wiki/puyi": {
+  "spec": "File:溥仪.jpg",
+  "label": "",
+  "desc": "",
+  "file": "溥仪.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 832
+ },
+ "wiki/puyi/1": {
+  "spec": "File:Titular emperor Puyi of China in the Forbidden City, 1910s or 1920s.png",
+  "label": "",
+  "desc": "",
+  "file": "Titular emperor Puyi of China in the Forbidden City, 1910s or 1920s.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Titular_emperor_Puyi_of_China_in_the_Forbidden_City,_1910s_or_1920s.png",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 511
+ },
+ "wiki/puyi/2": {
+  "spec": "File:Emperor Hirohito Handshakes Emperor Puyi of Manchukuo 26 June 1940.png",
+  "label": "",
+  "desc": "",
+  "file": "Emperor Hirohito Handshakes Emperor Puyi of Manchukuo 26 June 1940.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_Handshakes_Emperor_Puyi_of_Manchukuo_26_June_1940.png",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "w": 640,
+  "h": 449
+ },
  "wiki/qiandaohu": {
   "spec": "File:Qiandao Lake on 7 Feb 2017.jpg",
   "label": "",
@@ -11750,6 +12239,28 @@
   "license": "Public domain",
   "w": 640,
   "h": 844
+ },
+ "wiki/qianshan": {
+  "spec": "File:Qianshan Maitreya Buddha.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Qianshan Maitreya Buddha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qianshan_Maitreya_Buddha.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/qianshan/1": {
+  "spec": "File:Qianshan National Park 1, China.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Qianshan National Park 1, China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qianshan_National_Park_1,_China.jpg",
+  "artist": "Yoshi Canopus",
+  "license": "CC BY-SA 3.0",
+  "w": 500,
+  "h": 282
  },
  "wiki/qiantangchao": {
   "spec": "File:Tidal bore of the Qiantang River at Old Yanguan Town.jpg",
@@ -12590,6 +13101,39 @@
   "license": "CC BY-SA 2.0",
   "w": 500,
   "h": 727
+ },
+ "wiki/shenyang-gugong": {
+  "spec": "File:沈阳故宫大政殿2019.jpg",
+  "label": "",
+  "desc": "",
+  "file": "沈阳故宫大政殿2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB%E5%A4%A7%E6%94%BF%E6%AE%BF2019.jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/shenyang-jijia": {
+  "spec": "File:沈阳烤鸡架.jpg",
+  "label": "",
+  "desc": "",
+  "file": "沈阳烤鸡架.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E7%83%A4%E9%B8%A1%E6%9E%B6.jpg",
+  "artist": "Cie tsy-yin",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/shenyang-jijia/1": {
+  "spec": "File:Jijia at Lao Si Ji, Yunfeng St, Shenyang (20260121193148).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jijia at Lao Si Ji, Yunfeng St, Shenyang (20260121193148).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jijia_at_Lao_Si_Ji,_Yunfeng_St,_Shenyang_(20260121193148).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/shikumen": {
   "spec": "石库门",
@@ -14646,6 +15190,39 @@
   "w": 640,
   "h": 959
  },
+ "wiki/xingcheng-gucheng": {
+  "spec": "File:兴城古城 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "兴城古城 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%85%B4%E5%9F%8E%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
+  "artist": "周李",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xingcheng-gucheng/1": {
+  "spec": "File:Xingcheng Defensive wall 2010.09.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Xingcheng Defensive wall 2010.09.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Xingcheng_Defensive_wall_2010.09.JPG",
+  "artist": "猫猫的日记本",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/xingcheng-gucheng/2": {
+  "spec": "File:Wei Yuan Gate 2010-09.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Wei Yuan Gate 2010-09.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Wei_Yuan_Gate_2010-09.JPG",
+  "artist": "猫猫的日记本",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 853
+ },
  "wiki/xinjiang-jiaopei": {
   "spec": "File:East gate of the Ancient City of Kashi (20230923104429).jpg",
   "label": "",
@@ -15052,6 +15629,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/xunyu": {
+  "spec": "File:Portrait of Xun Yu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Portrait of Xun Yu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Yu.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 775
+ },
+ "wiki/xunyu/1": {
+  "spec": "File:20240826 Site of Xuchang City in the Eastern Han and Cao Wei Dynasty 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20240826 Site of Xuchang City in the Eastern Han and Cao Wei Dynasty 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20240826_Site_of_Xuchang_City_in_the_Eastern_Han_and_Cao_Wei_Dynasty_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/xunyu/2": {
+  "spec": "File:Xun Yu Reveals Secrets Through Astrology.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xun Yu Reveals Secrets Through Astrology.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xun_Yu_Reveals_Secrets_Through_Astrology.jpg",
+  "artist": "Luo Guanzhong (novel); Unknown (illustration)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1227
+ },
  "wiki/xuxiake": {
   "spec": "File:Xu Xiake.png",
   "label": "",
@@ -15085,6 +15695,28 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 576
+ },
+ "wiki/yalujiang": {
+  "spec": "File:Yalu River Short Bridge 2012.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yalu River Short Bridge 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yalu_River_Short_Bridge_2012.jpg",
+  "artist": "Suikotei",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yalujiang/1": {
+  "spec": "File:Bombing of Yalu River Bridges at Sinuiju - Dandong Nov.1950.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Bombing of Yalu River Bridges at Sinuiju - Dandong Nov.1950.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bombing_of_Yalu_River_Bridges_at_Sinuiju_-_Dandong_Nov.1950.jpg",
+  "artist": "U.S. Navy",
+  "license": "Public domain",
+  "w": 500,
+  "h": 419
  },
  "wiki/yaluzangbujiang": {
   "spec": "雅鲁藏布大峡谷",
@@ -15718,6 +16350,39 @@
   "w": 330,
   "h": 436
  },
+ "wiki/yuanchonghuan": {
+  "spec": "File:袁崇煥(Yuanchonghuan).jpg",
+  "label": "",
+  "desc": "",
+  "file": "袁崇煥(Yuanchonghuan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B4%87%E7%85%A5(Yuanchonghuan).jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 717
+ },
+ "wiki/yuanchonghuan/1": {
+  "spec": "File:袁崇焕墓（旁边的小墓是佘义士墓） - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "袁崇焕墓（旁边的小墓是佘义士墓） - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B4%87%E7%84%95%E5%A2%93%EF%BC%88%E6%97%81%E8%BE%B9%E7%9A%84%E5%B0%8F%E5%A2%93%E6%98%AF%E4%BD%98%E4%B9%89%E5%A3%AB%E5%A2%93%EF%BC%89_-_panoramio.jpg",
+  "artist": "风二中",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yuanchonghuan/2": {
+  "spec": "File:北京袁崇焕祠内部2023.5 (2).jpg",
+  "label": "",
+  "desc": "",
+  "file": "北京袁崇焕祠内部2023.5 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E8%A2%81%E5%B4%87%E7%84%95%E7%A5%A0%E5%86%85%E9%83%A82023.5_(2).jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 440
+ },
  "wiki/yuanlongping": {
   "spec": "袁隆平",
   "qid": "Q3141326",
@@ -16193,6 +16858,39 @@
   "w": 330,
   "h": 751
  },
+ "wiki/zhangxueliang": {
+  "spec": "File:Zhang Xueliang3.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Xueliang3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Xueliang3.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 963
+ },
+ "wiki/zhangxueliang/1": {
+  "spec": "File:张氏帅府小青楼2019.jpg",
+  "label": "",
+  "desc": "",
+  "file": "张氏帅府小青楼2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%B0%8F%E9%9D%92%E6%A5%BC2019.jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 412
+ },
+ "wiki/zhangxueliang/2": {
+  "spec": "File:Zhang Xueliang, Yang Hucheng and Chiang Kai-shek.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Xueliang, Yang Hucheng and Chiang Kai-shek.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Xueliang,_Yang_Hucheng_and_Chiang_Kai-shek.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 304
+ },
  "wiki/zhangzhidong": {
   "spec": "张之洞",
   "qid": "Q197344",
@@ -16226,6 +16924,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "wiki/zhangzuolin": {
+  "spec": "File:Zhang Zuolin3.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Zuolin3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Zuolin3.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 500,
+  "h": 629
+ },
+ "wiki/zhangzuolin/1": {
+  "spec": "File:Zhang Zuolin during Qing general.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhang Zuolin during Qing general.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhang_Zuolin_during_Qing_general.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 330
+ },
+ "wiki/zhangzuolin/2": {
+  "spec": "File:沈阳张氏帅府大青楼2024.10 (1).jpg",
+  "label": "",
+  "desc": "",
+  "file": "沈阳张氏帅府大青楼2024.10 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2024.10_(1).jpg",
+  "artist": "ScareCriterion12",
+  "license": "CC0",
+  "w": 640,
+  "h": 405
  },
  "wiki/zhantianyou": {
   "spec": "詹天佑",
