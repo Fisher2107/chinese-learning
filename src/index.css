@@ -32,6 +32,18 @@
   --map-landmark-ink: #94560a;
   --link: #1f63a8;
   --link-seen: #7b4fa6;
+  /* 看图考考我: the body pictures and the family trees */
+  --skin: #f6d2b4;
+  --skin-dark: #e7b48f;
+  --skin-line: #b7805a;
+  --hair: #3a2c25;
+  --body-ink: #3b3a36;
+  --organ-line: #8f4b3c;
+  --bone: #f3ecdc;
+  --bone-line: #9c8f74;
+  --fam-bg: #dcab7b;
+  --fam-line: #4b3427;
+  --fam-disc: #6aaba3;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -66,6 +78,17 @@
     --map-landmark-ink: #f2b66c;
     --link: #7fb6ea;
     --link-seen: #c3a6e6;
+    --skin: #e2b896;
+    --skin-dark: #c99773;
+    --skin-line: #8a5a3a;
+    --hair: #2a201b;
+    --body-ink: #d9d4c7;
+    --organ-line: #5c2a20;
+    --bone: #e6dcc6;
+    --bone-line: #7d7059;
+    --fam-bg: #9a7552;
+    --fam-line: #3a271d;
+    --fam-disc: #548f88;
     color-scheme: dark;
   }
 }
@@ -468,5 +491,64 @@
     text-overflow: ellipsis;
     background: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 24px);
     border-top-left-radius: 8px;
+  }
+}
+
+/* 看图考考我: what a question points at (red, pulsing), the answer (green), a wrong tap (dashed) */
+.spot-on {
+  fill: color-mix(in oklab, #ed5126 32%, transparent);
+  stroke: #ed5126;
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+  animation: spot-glow 1.4s ease-in-out infinite;
+}
+.spot-right {
+  fill: color-mix(in oklab, #2bae85 35%, transparent);
+  stroke: #2bae85;
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+.spot-wrong {
+  fill: color-mix(in oklab, #ed5126 28%, transparent);
+  stroke: #ed5126;
+  stroke-width: 2px;
+  stroke-dasharray: 4 3;
+  vector-effect: non-scaling-stroke;
+}
+.spot-ring {
+  fill: none;
+  stroke: #ed5126;
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spot-ring 1.6s ease-out infinite;
+}
+@keyframes spot-glow {
+  50% {
+    fill: color-mix(in oklab, #ed5126 12%, transparent);
+  }
+}
+@keyframes spot-ring {
+  from {
+    opacity: 0.9;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.8);
+  }
+}
+/* on faces (the family trees): a ring around the face, not a tint over it */
+.spot-outline {
+  fill: none !important;
+  stroke-width: 4.5px;
+}
+.spot-outline.spot-on {
+  animation: spot-blink 1.2s ease-in-out infinite;
+}
+@keyframes spot-blink {
+  50% {
+    stroke-opacity: 0.35;
   }
 }

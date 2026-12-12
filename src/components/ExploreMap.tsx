@@ -15,6 +15,14 @@ export type Area = { key: string; text: string; x: number; y: number; color: str
 type Box = [number, number, number, number]
 type LabelHit = { selection: Selection; box: Box }
 type CityHit = { id: string; x: number; y: number; r: number }
+
+/** 考考我: a map with no names on it, only the marks a quiz asks about (each can be tapped). */
+export interface QuizMarks {
+  /** city ids drawn as dots at every zoom; no other city shows */
+  cities?: ReadonlySet<string>
+  /** famous peaks (DETAIL.labels of kind peak) drawn as ▲ at every zoom */
+  peaks?: ReadonlySet<string>
+}
 /** a 百科 page pinned on the map (a sight, or where a person is remembered), in map coordinates */
 export type MapSight = { id: string; name: string; x: number; y: number; person?: boolean }
 /** sights show from this zoom on (all of China = 1) */
@@ -73,8 +81,11 @@ export function ExploreMap({
   layers = ALL_LAYERS,
   landmarks = [],
   geoTaps = false,
+  quiz,
   api,
 }: {
+  /** 考考我: draw no names at all, and only these cities and peaks */
+  quiz?: QuizMarks
   /** what to draw (see LAYERS); the selection always shows */
   layers?: ReadonlySet<LayerId>
   /** 名胜: tapping one with a 百科 page calls onSight, one without selects it as `geo` */
@@ -109,7 +120,7 @@ export function ExploreMap({
   const base = useRef<View>(undefined)
   const live = useRef<View>(undefined)
   const anim = useRef(0)
-  const hits = useRef<{ labels: LabelHit[]; cities: CityHit[]; sights: CityHit[]; landmarks: (CityHit & { page?: string })[] }>({ labels: [], cities: [], sights: [], landmarks: [] })
+  const hits = useRef<{ labels: LabelHit[]; cities: CityHit[]; sights: CityHit[]; landmarks: (CityHit & { page?: string })[]; peaks: CityHit[] }>({ labels: [], cities: [], sights: [], landmarks: [], peaks: [] })
   const insetsRef = useRef(insets)
   insetsRef.current = insets
 
@@ -158,7 +169,8 @@ export function ExploreMap({
     base.current = v
     setView(v)
     const { w, h } = size
-    if (w) remembered = { cx: (w / 2 - v.x) / v.k, cy: (h / 2 - v.y) / v.k, z: v.k / fitK(w, h) }
+    // a quiz moves its own map: the explore map stays where the user left it
+    if (w && !quiz) remembered = { cx: (w / 2 - v.x) / v.k, cy: (h / 2 - v.y) / v.k, z: v.k / fitK(w, h) }
   }
   useLayoutEffect(() => {
     if (svg.current) svg.current.style.transform = ''
@@ -232,7 +244,8 @@ export function ExploreMap({
   useEffect(() => {
     if (!api) return
     const value: MapApi = {
-      flyToBox: (b, maxZoom) => flyTo(boxView(b, maxZoom)),
+      // before the map knows its size there's nothing to fly: initialBox sets the first view
+      flyToBox: (b, maxZoom) => size.w && flyTo(boxView(b, maxZoom)),
       zoomBy: (f) => zoomAt(size.w / 2, insetsRef.current.top + (size.h - insetsRef.current.top - insetsRef.current.bottom) / 2, f, true),
       reset: () => flyTo(boxView([0, 0, W, H], 1)),
     }
@@ -417,6 +430,15 @@ export function ExploreMap({
       if (Math.hypot(h.x - x, h.y - y) / scale < h.r) return h.page && onSight ? onSight(h.page) : onSelect({ kind: 'geo', id: h.id })
     }
 
+    // 考考我: the nearest ▲ peak
+    let peak: string | undefined
+    let peakD = Infinity
+    for (const h of hits.current.peaks) {
+      const d = Math.hypot(h.x - x, h.y - y) / scale
+      if (d < h.r && d < peakD) [peak, peakD] = [h.id, d]
+    }
+    if (peak) return onSelect({ kind: 'geo', id: peak })
+
     // Then try the nearest city dot.
     let best: string | undefined
     let bestD = 20
@@ -480,7 +502,7 @@ export function ExploreMap({
 
     // cities visible at this zoom
     const minZ = (c: MapCity) => {
-      if (selected?.kind === 'city' && selected.id === c.id) return 0
+      if (quiz || (selected?.kind === 'city' && selected.id === c.id)) return 0
       if (c.rank === 1) return 0
       if (c.rank === 2) return 1.3
       if (c.rank === 3) return 1.7
@@ -490,7 +512,8 @@ export function ExploreMap({
     const labelZ = (c: MapCity) => (c.rank === 1 ? 0 : c.rank === 2 ? 1.45 : c.rank === 3 ? 2.1 : stories.has(c.id) ? 2.5 : 3.2)
     // 省会 is 北京 and the capitals (rank 1–2), 城市 the rest; a picked city shows either way.
     // 历史 draws none: the era's own capitals and places stand in for today's cities.
-    const shown = (c: MapCity) => (selected?.kind === 'city' && selected.id === c.id) || (!layer && layers.has(c.rank <= 2 ? 'capitals' : 'cities'))
+    const shown = (c: MapCity) =>
+      (selected?.kind === 'city' && selected.id === c.id) || (quiz ? !!quiz.cities?.has(c.id) : !layer && layers.has(c.rank <= 2 ? 'capitals' : 'cities'))
     const dots = CITIES.filter((c) => shown(c) && z >= minZ(c) && onScreen(sx(c.x), sy(c.y)))
     const selCity = selected?.kind === 'city' ? dots.find((c) => c.id === selected.id) : undefined
 
@@ -699,9 +722,17 @@ export function ExploreMap({
       if (l.kind === 'land' && z < 0.7) continue
       geoLabel(l.zh, labelSpec(l))
     }
-    return { z, dots, pins, marks, labels, selGeoSpec, hits: { labels: labelHits, cities: cityHits, sights: sightHits, landmarks: landmarkHits } }
+    // 考考我: famous peaks as bare ▲ marks, each tappable
+    const peaks = quiz?.peaks
+      ? DETAIL.labels
+          .filter((l) => l.kind === 'peak' && (quiz.peaks!.has(l.zh) || l.zh === selGeo) && onScreen(sx(l.x), sy(l.y)))
+          .map((l) => ({ id: l.zh, x: sx(l.x), y: sy(l.y), r: 16, on: l.zh === selGeo }))
+      : []
+    // a quiz shows no names: the names are what it asks about
+    if (quiz) return { z, dots, pins, marks, peaks, labels: [], selGeoSpec, hits: { labels: [], cities: cityHits, sights: sightHits, landmarks: landmarkHits, peaks } }
+    return { z, dots, pins, marks, peaks, labels, selGeoSpec, hits: { labels: labelHits, cities: cityHits, sights: sightHits, landmarks: landmarkHits, peaks } }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, stories, names, areas, sights, onSight, layer, layers, landmarks, geoTaps])
+  }, [view, size.w, size.h, insets.top, insets.bottom, selected?.kind, selected?.id, stories, names, areas, sights, onSight, layer, layers, landmarks, geoTaps, quiz])
 
   useLayoutEffect(() => {
     if (layout) hits.current = layout.hits
@@ -782,7 +813,8 @@ export function ExploreMap({
             {selRiver && (
               <g pointerEvents="none" fill="none" strokeLinecap="round">
                 <path d={selRiver.d} stroke="var(--map-halo)" strokeWidth={riverW(true) + 7} vectorEffect="non-scaling-stroke" />
-                <path d={selRiver.d} className="map-river-on" strokeWidth={riverW(true) + 2.5} vectorEffect="non-scaling-stroke" />
+                {/* 考考我: the river asked about is red, like everything else a quiz points at */}
+                <path d={selRiver.d} className="map-river-on" style={quiz ? { stroke: 'var(--color-zhu)' } : undefined} strokeWidth={riverW(true) + (quiz ? 3 : 2.5)} vectorEffect="non-scaling-stroke" />
               </g>
             )}
             {layer?.routes.map((r) => (
@@ -830,7 +862,7 @@ export function ExploreMap({
                         cx={cx}
                         cy={cy}
                         r={c.id === selCity ? r + 1.5 : r}
-                        fill={c.kind === 'spot' ? '#F7A43A' : 'var(--map-halo)'}
+                        fill={quiz && c.id === selCity ? '#ED5126' : c.kind === 'spot' ? '#F7A43A' : 'var(--map-halo)'}
                         stroke={c.rank <= 2 ? 'var(--text)' : 'var(--mute)'}
                         strokeWidth={c.rank <= 2 ? 2 : 1.5}
                       />
@@ -838,6 +870,16 @@ export function ExploreMap({
                   </g>
                 )
               })}
+              {layout.peaks.map((p) => (
+                <path
+                  key={`pk-${p.id}`}
+                  d={`M${p.x} ${p.y - (p.on ? 10 : 8)}L${p.x + (p.on ? 9 : 7.5)} ${p.y + (p.on ? 6 : 5)}L${p.x - (p.on ? 9 : 7.5)} ${p.y + (p.on ? 6 : 5)}Z`}
+                  fill={p.on ? 'var(--color-zhu)' : '#8a6d4c'}
+                  stroke="var(--map-halo)"
+                  strokeWidth={1.5}
+                  strokeLinejoin="round"
+                />
+              ))}
               {/* a picked lake, peak, landform or sea: a ring where it is */}
               {layout.selGeoSpec && !selRiver && !DETAIL.ranges.some((r) => r.zh === selGeo) && (
                 <circle cx={layout.selGeoSpec.x * v.k + v.x} cy={layout.selGeoSpec.y * v.k + v.y} r={13} className="map-pulse" />
