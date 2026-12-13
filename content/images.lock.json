@@ -105,6 +105,18 @@
   "w": 640,
   "h": 426
  },
+ "city/baicheng": {
+  "spec": "Q92381?",
+  "qid": "Q92381",
+  "label": "白城市",
+  "desc": "中国吉林省的地级市",
+  "file": "海明路步行街170157.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%98%8E%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97170157.jpg",
+  "artist": "Augoustoshai",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "city/baise": {
   "spec": "Q571949?",
   "qid": "Q571949",
@@ -114,6 +126,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BE%E8%89%B2%E5%B8%82%E5%8F%B3%E6%B1%9F%E5%8D%80%E4%B8%AD%E5%B1%B1%E6%A9%8B_2013.jpg",
   "artist": "PanShiBo",
   "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "city/baishan": {
+  "spec": "Q92348?",
+  "qid": "Q92348",
+  "label": "白山市",
+  "desc": "中国吉林省的地级市",
+  "file": "Changbai Korean Autonomous County.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Changbai_Korean_Autonomous_County.jpg",
+  "artist": "Ffggss",
+  "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
  },
@@ -1514,6 +1538,17 @@
   "w": 640,
   "h": 480
  },
+ "city/liaoyuan": {
+  "spec": "File:Aerial View of Liaoyuan City 20260128.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Aerial View of Liaoyuan City 20260128.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Liaoyuan_City_20260128.jpg",
+  "artist": "JacobLyu",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "city/lijiang": {
   "spec": "丽江古城",
   "qid": "Q618394",
@@ -2315,6 +2350,30 @@
   "w": 640,
   "h": 480
  },
+ "city/siping": {
+  "spec": "Q92297?",
+  "qid": "Q92297",
+  "label": "四平市",
+  "desc": "中国吉林省的地级市",
+  "file": "南河，四平2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B2%B3%EF%BC%8C%E5%9B%9B%E5%B9%B32017.jpg",
+  "artist": "Amarespeco",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
+ "city/songyuan": {
+  "spec": "Q92364?",
+  "qid": "Q92364",
+  "label": "松原市",
+  "desc": "中国吉林省的地级市",
+  "file": "Songyuan pedestrian.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Songyuan_pedestrian.JPG",
+  "artist": "Johnpeter2008",
+  "license": "Public domain",
+  "w": 640,
+  "h": 480
+ },
  "city/suining": {
   "spec": "Q426644?",
   "qid": "Q426644",
@@ -2481,6 +2540,18 @@
   "license": "CC0",
   "w": 640,
   "h": 426
+ },
+ "city/tonghua": {
+  "spec": "Q92324?",
+  "qid": "Q92324",
+  "label": "通化市",
+  "desc": "中国吉林省的地级市",
+  "file": "Views from Yuhuang Mountain, Tonghua 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Views_from_Yuhuang_Mountain,_Tonghua_1.jpg",
+  "artist": "EditQ",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
  },
  "city/tongliao": {
   "spec": "File:科尔沁草原 - Khorchin Grasslands - 2011.07 - panoramio.jpg",
@@ -2927,6 +2998,18 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 960
+ },
+ "city/yanbian": {
+  "spec": "Q714984?",
+  "qid": "Q714984",
+  "label": "延边朝鲜族自治州",
+  "desc": "吉林省的一个自治州",
+  "file": "延吉 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%90%89_(1).jpg",
+  "artist": "EditQ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "city/yancheng": {
   "spec": "Q57866?",
@@ -5060,6 +5143,17 @@
   "w": 640,
   "h": 480
  },
+ "wiki/bohaiguo": {
+  "spec": "File:渤海国上京龙泉府宫城遗址 7.jpg",
+  "label": "",
+  "desc": "",
+  "file": "渤海国上京龙泉府宫城遗址 7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%A4%E6%B5%B7%E5%9B%BD%E4%B8%8A%E4%BA%AC%E9%BE%99%E6%B3%89%E5%BA%9C%E5%AE%AB%E5%9F%8E%E9%81%97%E5%9D%80_7.jpg",
+  "artist": "호고호",
+  "license": "CC0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/budala-gong": {
   "spec": "布达拉宫",
   "qid": "Q71229",
@@ -5234,6 +5328,17 @@
   "w": 640,
   "h": 360
  },
+ "wiki/chaganhu": {
+  "spec": "File:Chagan Lake - 2025.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chagan Lake - 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chagan_Lake_-_2025.jpg",
+  "artist": "纳瓦拉的亨利",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/chama-gudao": {
   "spec": "File:A Hui Muslim mule caravan passing through a village in western Yunnan c.1905.jpg",
   "label": "",
@@ -5255,6 +5360,17 @@
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 958
+ },
+ "wiki/changbaishan": {
+  "spec": "File:Tianchi Lake of Changbai 20130714.jpeg",
+  "label": "",
+  "desc": "",
+  "file": "Tianchi Lake of Changbai 20130714.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake_of_Changbai_20130714.jpeg",
+  "artist": "颐园新居",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 360
  },
  "wiki/changcheng": {
   "spec": "File:The Mutianyu section of the Great Wall of China.jpg",
@@ -5609,6 +5725,17 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 478
+ },
+ "wiki/chongzhen": {
+  "spec": "File:Stele of Emperor Chongzhen's death place in Jingshan Park.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Stele of Emperor Chongzhen's death place in Jingshan Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stele_of_Emperor_Chongzhen%27s_death_place_in_Jingshan_Park.jpg",
+  "artist": "そらみみ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/choudoufu": {
   "spec": "臭豆腐",
@@ -6380,6 +6507,17 @@
   "w": 640,
   "h": 425
  },
+ "wiki/eerguna": {
+  "spec": "File:Argun River near Inner Mogolia.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Argun River near Inner Mogolia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Argun_River_near_Inner_Mogolia.jpg",
+  "artist": "Jack No1",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 425
+ },
  "wiki/ehu-zhihui": {
   "spec": "鹅湖书院",
   "qid": "Q11174595",
@@ -6909,6 +7047,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:Turpan-gaochang-d10.jpg",
   "artist": "Colegota",
   "license": "CC BY-SA 2.5 es",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/gaogouli": {
+  "spec": "File:Hwando Mountain Fortress 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Hwando Mountain Fortress 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hwando_Mountain_Fortress_2.jpg",
+  "artist": "Bart0278",
+  "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
  },
@@ -7451,6 +7600,17 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 426
+ },
+ "wiki/haotaiwang-bei": {
+  "spec": "File:20230605 Stela for Gwanggaeto.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20230605 Stela for Gwanggaeto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230605_Stela_for_Gwanggaeto.jpg",
+  "artist": "Yumeto",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 853
  },
  "wiki/helu": {
   "spec": "虎丘塔",
@@ -9828,6 +9988,17 @@
   "license": "CC BY 3.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/lengmian": {
+  "spec": "File:Yanji-style mul-naengmyeon at Qiaotou (20190610190649).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yanji-style mul-naengmyeon at Qiaotou (20190610190649).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yanji-style_mul-naengmyeon_at_Qiaotou_(20190610190649).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/leshan-dafo": {
   "spec": "乐山大佛",
@@ -12722,6 +12893,17 @@
   "w": 640,
   "h": 480
  },
+ "wiki/renshen": {
+  "spec": "File:Insam (ginseng).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Insam (ginseng).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Insam_(ginseng).jpg",
+  "artist": "국립국어원",
+  "license": "CC BY-SA 2.0 kr",
+  "w": 640,
+  "h": 634
+ },
  "wiki/roujiamo": {
   "spec": "肉夹馍",
   "qid": "Q5690018",
@@ -13364,6 +13546,17 @@
   "w": 330,
   "h": 337
  },
+ "wiki/siping-zhanyi": {
+  "spec": "File:四平战役纪念馆.jpg",
+  "label": "",
+  "desc": "",
+  "file": "四平战役纪念馆.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B9%B3%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86.jpg",
+  "artist": "Huanokinhejo",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 360
+ },
  "wiki/songgaozong": {
   "spec": "宋高宗",
   "qid": "Q7489",
@@ -13397,6 +13590,17 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/songhuajiang": {
+  "spec": "File:Songhua River in Jilin City 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Songhua River in Jilin City 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Songhua_River_in_Jilin_City_1.jpg",
+  "artist": "H2v5o68z",
+  "license": "CC0",
+  "w": 640,
+  "h": 360
  },
  "wiki/songqingling": {
   "spec": "宋庆龄",
@@ -13991,6 +14195,17 @@
   "w": 220,
   "h": 300
  },
+ "wiki/tumenjiang": {
+  "spec": "File:珲春 防川村之北图们江大弯处望向对面的朝鲜 05.jpg",
+  "label": "",
+  "desc": "",
+  "file": "珲春 防川村之北图们江大弯处望向对面的朝鲜 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%8F%B2%E6%98%A5_%E9%98%B2%E5%B7%9D%E6%9D%91%E4%B9%8B%E5%8C%97%E5%9B%BE%E4%BB%AC%E6%B1%9F%E5%A4%A7%E5%BC%AF%E5%A4%84%E6%9C%9B%E5%90%91%E5%AF%B9%E9%9D%A2%E7%9A%84%E6%9C%9D%E9%B2%9C_05.jpg",
+  "artist": "Liuxingy",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/waitan": {
   "spec": "外滩",
   "qid": "Q125474",
@@ -14139,6 +14354,17 @@
   "w": 640,
   "h": 396
  },
+ "wiki/wanyan-aguda": {
+  "spec": "File:Wanyan Aguda.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Wanyan Aguda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wanyan_Aguda.jpg",
+  "artist": "Slb nsk",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 477
+ },
  "wiki/washi-furen": {
   "spec": "File:Ming dynasty calvalry and officers from 倭寇图卷.jpg",
   "label": "",
@@ -14171,6 +14397,17 @@
   "license": "CC0",
   "w": 640,
   "h": 360
+ },
+ "wiki/weiman-huanggong": {
+  "spec": "File:25279-Changchun, Museum of the Imperial Palace of Manchukuo.jpg",
+  "label": "",
+  "desc": "",
+  "file": "25279-Changchun, Museum of the Imperial Palace of Manchukuo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:25279-Changchun,_Museum_of_the_Imperial_Palace_of_Manchukuo.jpg",
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/weiwuerzu": {
   "spec": "File:El muqam uyghur del Xinjiang.jpg",
@@ -14377,6 +14614,17 @@
   "w": 640,
   "h": 480
  },
+ "wiki/wudacheng": {
+  "spec": "File:吳大澂1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "吳大澂1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E5%A4%A7%E6%BE%821.jpg",
+  "artist": "不詳",
+  "license": "Public domain",
+  "w": 250,
+  "h": 365
+ },
  "wiki/wudai-shiguo": {
   "spec": "File:Five Dynasties Ten Kingdoms 923 CE.png",
   "label": "",
@@ -14563,6 +14811,17 @@
   "license": "Public domain",
   "w": 330,
   "h": 461
+ },
+ "wiki/wusong": {
+  "spec": "File:Rime Island Hantun Village 7 YHA Jilin Galaha youth hostel.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Rime Island Hantun Village 7 YHA Jilin Galaha youth hostel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rime_Island_Hantun_Village_7_YHA_Jilin_Galaha_youth_hostel.jpg",
+  "artist": "闫恩铭 / Enming Yan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 853
  },
  "wiki/wutai-shian": {
   "spec": "File:Su shi wearing Dongpo jin.jpg",
@@ -15764,6 +16023,17 @@
   "w": 640,
   "h": 427
  },
+ "wiki/yangjingyu": {
+  "spec": "File:Yang jingyu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yang jingyu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yang_jingyu.jpg",
+  "artist": "Smartiejl at English Wikipedia",
+  "license": "Public domain",
+  "w": 200,
+  "h": 257
+ },
  "wiki/yangliwei": {
   "spec": "杨利伟",
   "qid": "Q147581",
@@ -16203,6 +16473,17 @@
   "w": 500,
   "h": 375
  },
+ "wiki/yindongzhu": {
+  "spec": "File:Yun Dong-ju.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yun Dong-ju.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yun_Dong-ju.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 838
+ },
  "wiki/yingxian-muta": {
   "spec": "File:Fogong Pagoda 1.jpg",
   "label": "",
@@ -16291,6 +16572,17 @@
   "license": "CC0",
   "w": 640,
   "h": 480
+ },
+ "wiki/yiqi": {
+  "spec": "File:Jiefang CA10 at PRC70 Exhibition (20191203152134).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jiefang CA10 at PRC70 Exhibition (20191203152134).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_(20191203152134).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/yongdinghe": {
   "spec": "卢沟桥",
