@@ -16,6 +16,11 @@ sources:
   - { title: "新华网：哈尔滨旅游 为何能火出圈？（2024-01-05）", url: "https://www.news.cn/politics/20240105/22b7760daf89486d9820e25b37bcd099/c.html" }
   - { title: "中国新闻网：二次元游中国：哈尔滨，这泼天的富贵非你莫属（2024-01-07）", url: "https://www.chinanews.com.cn/shipin/cns/2024/01-07/news979502.shtml" }
   - { title: "澎湃新闻：冻梨摆盘与东北吃法之争", url: "https://www.thepaper.cn/newsDetail_forward_26167400" }
+  - { title: "Mark Gamsa: The Many Faces of Hotel Moderne in Harbin（East Asian History 37, 2011）", url: "https://eah.anu.edu.au/37/gamsa/index.html" }
+  - { title: "中国日报：Harbin Modern Hotel（2018-03-23）", url: "https://govt.chinadaily.com.cn/s/201803/23/WS5d1ac93e498e5314096b68ac/harbin-modern-hotel.html" }
+  - { title: "Wikipedia: Harbin Brewery", url: "https://en.wikipedia.org/wiki/Harbin_Brewery" }
+  - { title: "中国日报：Harbin Beer Group Co", url: "https://govt.chinadaily.com.cn/s/201711/24/WS5b783ffa498e855160e8cb49/harbin-beer-group-co.html" }
+  - { title: "Wikipedia: Tsingtao Brewery", url: "https://en.wikipedia.org/wiki/Tsingtao_Brewery" }
 inspiration:
   - https://www.instagram.com/p/DQw1-75DMSy/
 ---
