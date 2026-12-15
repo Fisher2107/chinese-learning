@@ -1940,16 +1940,15 @@
   "h": 480
  },
  "city/nantong": {
-  "spec": "Q57947?",
-  "qid": "Q57947",
-  "label": "南通市",
-  "desc": "中国江苏省的地级市",
-  "file": "南通.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%80%9A.jpg",
-  "artist": "Qingqing Chen",
-  "license": "Public domain",
+  "spec": "File:Dasheng Cotton Mill in Nantong, Jiangsu, China 20260220-2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Dasheng Cotton Mill in Nantong, Jiangsu, China 20260220-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dasheng_Cotton_Mill_in_Nantong,_Jiangsu,_China_20260220-2.jpg",
+  "artist": "4084470 0.smil",
+  "license": "CC BY 4.0",
   "w": 640,
-  "h": 480
+  "h": 427
  },
  "city/nanyang": {
   "spec": "File:20251004 Wolong Gang 01.jpg",
@@ -2518,16 +2517,15 @@
   "h": 480
  },
  "city/suqian": {
-  "spec": "Q57787?",
-  "qid": "Q57787",
-  "label": "宿迁市",
-  "desc": "中国江苏省的地级市",
-  "file": "Shuyang City View 01.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Shuyang_City_View_01.JPG",
-  "artist": "Sinopitt",
+  "spec": "File:宿迁运河风光带 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "宿迁运河风光带 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%BF%E8%BF%81%E8%BF%90%E6%B2%B3%E9%A3%8E%E5%85%89%E5%B8%A6_-_panoramio.jpg",
+  "artist": "WeelStone",
   "license": "CC BY-SA 3.0",
   "w": 640,
-  "h": 375
+  "h": 427
  },
  "city/suzhou": {
   "spec": "虎丘",
@@ -2614,16 +2612,15 @@
   "h": 960
  },
  "city/taizhou-jiangsu": {
-  "spec": "Q57931?",
-  "qid": "Q57931",
-  "label": "泰州市",
-  "desc": "中国江苏省的一个城市",
-  "file": "Jingcheng Subdistrict August 2025 Jingjiang.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jingcheng_Subdistrict_August_2025_Jingjiang.jpg",
-  "artist": "風雚流羽",
+  "spec": "File:Mei Lanfang Memorial Museum 20260610.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Mei Lanfang Memorial Museum 20260610.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mei_Lanfang_Memorial_Museum_20260610.jpg",
+  "artist": "JacobLyu",
   "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 474
+  "h": 480
  },
  "city/tangshan": {
   "spec": "Q58422?",
@@ -8634,6 +8631,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/huayuankou": {
+  "spec": "File:The Place of Dike Destruction in 1938 Huayuankou Incident 20200907.jpg",
+  "label": "",
+  "desc": "",
+  "file": "The Place of Dike Destruction in 1938 Huayuankou Incident 20200907.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Place_of_Dike_Destruction_in_1938_Huayuankou_Incident_20200907.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/huayuankou/1": {
+  "spec": "File:Japanese Forces Rescue Operation.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Japanese Forces Rescue Operation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_Forces_Rescue_Operation.jpg",
+  "artist": "Sweeper tamonten",
+  "license": "Public domain",
+  "w": 640,
+  "h": 441
+ },
+ "wiki/huayuankou/2": {
+  "spec": "File:Refugees of Yellow River Flood.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Refugees of Yellow River Flood.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Refugees_of_Yellow_River_Flood.JPG",
+  "artist": "Sweeper tamonten",
+  "license": "Public domain",
+  "w": 640,
+  "h": 438
+ },
  "wiki/hubilie": {
   "spec": "忽必烈",
   "qid": "Q7523",
@@ -10104,6 +10134,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 853
+ },
+ "wiki/kunqu": {
+  "spec": "File:Kunqu Mudanting Scene.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kunqu Mudanting Scene.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kunqu_Mudanting_Scene.jpg",
+  "artist": "Search255",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 372
+ },
+ "wiki/kunqu/1": {
+  "spec": "File:Kunqu-Chou.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Kunqu-Chou.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Kunqu-Chou.JPG",
+  "artist": "Marcushsu",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/kunqu/2": {
+  "spec": "File:Kunqu - Dan.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kunqu - Dan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kunqu_-_Dan.jpg",
+  "artist": "栾盛杰",
+  "license": "CC BY 2.5 cn",
+  "w": 640,
+  "h": 425
  },
  "wiki/lancangjiang": {
   "spec": "File:Mekong (Lancang Jiang) Yunnan.jpg",
@@ -12317,6 +12380,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:Jade_Burial_Suit_of_Zhao_Mo,_King_of_Nanyue.jpg",
   "artist": "Gary Todd",
   "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/nenjiang": {
+  "spec": "File:Nen River in the dusk, Aug 2019.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nen River in the dusk, Aug 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nen_River_in_the_dusk,_Aug_2019.jpg",
+  "artist": "颜邯",
+  "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 426
  },
@@ -17660,6 +17734,39 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 970
+ },
+ "wiki/zhangjian": {
+  "spec": "File:Statue of Zhang Jian at Tangzha Old Town in Chongchuan, Nantong, Jiangsu, China 20260220.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statue of Zhang Jian at Tangzha Old Town in Chongchuan, Nantong, Jiangsu, China 20260220.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Zhang_Jian_at_Tangzha_Old_Town_in_Chongchuan,_Nantong,_Jiangsu,_China_20260220.jpg",
+  "artist": "4084470 0.smil",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/zhangjian/1": {
+  "spec": "File:Facade of Dasheng Cotton Mill in 1915.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Facade of Dasheng Cotton Mill in 1915.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 357
+ },
+ "wiki/zhangjian/2": {
+  "spec": "File:Dasheng Cotton Mill in Nantong, Jiangsu, China 20260220-1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Dasheng Cotton Mill in Nantong, Jiangsu, China 20260220-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dasheng_Cotton_Mill_in_Nantong,_Jiangsu,_China_20260220-1.jpg",
+  "artist": "4084470 0.smil",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 800
  },
  "wiki/zhangqian": {
   "spec": "File:Statue of Zhang Qian.jpg",
