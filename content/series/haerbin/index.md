@@ -21,6 +21,15 @@ sources:
   - { title: "Wikipedia: Harbin Brewery", url: "https://en.wikipedia.org/wiki/Harbin_Brewery" }
   - { title: "中国日报：Harbin Beer Group Co", url: "https://govt.chinadaily.com.cn/s/201711/24/WS5b783ffa498e855160e8cb49/harbin-beer-group-co.html" }
   - { title: "Wikipedia: Tsingtao Brewery", url: "https://en.wikipedia.org/wiki/Tsingtao_Brewery" }
+  - { title: "新华网：中国之城丨黑龙江哈尔滨：一座露天“万国建筑博物馆”（2025-06-26）", url: "https://www.news.cn/photo/20250626/6839df83652b45f6aba533b101e44111/c.html" }
+  - { title: "投资界：哈尔滨城市史（1898年6月9日、田家烧锅）（2024-01）", url: "https://news.pedaily.cn/202401/528080.shtml" }
+  - { title: "维基百科：哈尔滨市", url: "https://zh.wikipedia.org/wiki/哈尔滨市" }
+  - { title: "Wikipedia: Harbin Russians（1913年人口、民族、语言）", url: "https://en.wikipedia.org/wiki/Harbin_Russians" }
+  - { title: "王瑞：民国初期哈尔滨国际移民与其城市化进程（绥化学院学报，2008）", url: "https://ims.sdu.edu.cn/__local/5/06/31/B92C0B88AB42FE4003A9F107590_D5D8976C_16F65.pdf" }
+  - { title: "Mara Moustafine：哈尔滨俄侨社区研究（International Journal of Diversity 9(6), 2010）", url: "https://opus.lib.uts.edu.au/bitstream/10453/10601/1/2009001014OK.pdf" }
+  - { title: "新华网：新华走笔丨坊巷百年（老道外、傅家甸）（2026-05-08）", url: "https://www.news.cn/20260508/fed018beb50f418fbcb9f2833e82327b/c.html" }
+  - { title: "新华网：哈尔滨：一城弦歌越百年（2026-09-11）", url: "https://www.news.cn/local/20260911/0cb3be6c9ae2445c98917cec4dfc2fe2/c.html" }
+  - { title: "中国新闻网：哈尔滨“音乐之城”尽显国际范儿（2023-11-22）", url: "https://www.chinanews.com.cn/sh/2023/11-22/10115823.shtml" }
 inspiration:
   - https://www.instagram.com/p/DQw1-75DMSy/
 ---
