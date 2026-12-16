@@ -4774,6 +4774,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/alibaba": {
+  "spec": "File:Alibaba Center in Binjiang Hangzhou2021.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Alibaba Center in Binjiang Hangzhou2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alibaba_Center_in_Binjiang_Hangzhou2021.jpg",
+  "artist": "Charlie fong",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/alibaba/1": {
+  "spec": "File:Jack Ma Yun, Tianjin, 2008 (cropped).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jack Ma Yun, Tianjin, 2008 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jack_Ma_Yun,_Tianjin,_2008_(cropped).jpg",
+  "artist": "World Economic Forum",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 904
+ },
+ "wiki/alibaba/2": {
+  "spec": "File:QR codes for mobile pay in China.jpg",
+  "label": "",
+  "desc": "",
+  "file": "QR codes for mobile pay in China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:QR_codes_for_mobile_pay_in_China.jpg",
+  "artist": "Harald Groven",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 370
+ },
  "wiki/anzhonggen": {
   "spec": "File:An Jung-geun.JPG",
   "label": "",
@@ -4806,6 +4839,39 @@
   "license": "Public domain",
   "w": 330,
   "h": 420
+ },
+ "wiki/aq-zhengzhuan": {
+  "spec": "File:Manuscript of The True Story of Ah Q - Beijing Lu Xun Museum.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Manuscript of The True Story of Ah Q - Beijing Lu Xun Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manuscript_of_The_True_Story_of_Ah_Q_-_Beijing_Lu_Xun_Museum.jpg",
+  "artist": "維基小霸王",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/aq-zhengzhuan/1": {
+  "spec": "File:Manuscript of The True Story of Ah Q - Beijing Lu Xun Museum.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Manuscript of The True Story of Ah Q - Beijing Lu Xun Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manuscript_of_The_True_Story_of_Ah_Q_-_Beijing_Lu_Xun_Museum.jpg",
+  "artist": "維基小霸王",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/aq-zhengzhuan/2": {
+  "spec": "File:1930 La Vera Historio de Ah Q.jpeg",
+  "label": "",
+  "desc": "",
+  "file": "1930 La Vera Historio de Ah Q.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:1930_La_Vera_Historio_de_Ah_Q.jpeg",
+  "artist": "Lu Shin",
+  "license": "Public domain",
+  "w": 640,
+  "h": 912
  },
  "wiki/baguo": {
   "spec": "File:Bronze halberd (ge) Eastern Zhou period (770-256 BCE) Sichuan Province probably Ba or Shu state China.jpg",
@@ -10065,6 +10131,39 @@
   "w": 640,
   "h": 426
  },
+ "wiki/kongyiji": {
+  "spec": "File:咸亨酒店2017.jpg",
+  "label": "",
+  "desc": "",
+  "file": "咸亨酒店2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%92%B8%E4%BA%A8%E9%85%92%E5%BA%972017.jpg",
+  "artist": "Amarespeco",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/kongyiji/1": {
+  "spec": "File:ShaoxingXianheng.jpg",
+  "label": "",
+  "desc": "",
+  "file": "ShaoxingXianheng.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ShaoxingXianheng.jpg",
+  "artist": "Jiong Sheng",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/kongyiji/2": {
+  "spec": "File:浙江绍兴咸亨酒店.jpg",
+  "label": "",
+  "desc": "",
+  "file": "浙江绍兴咸亨酒店.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%BB%8D%E5%85%B4%E5%92%B8%E4%BA%A8%E9%85%92%E5%BA%97.jpg",
+  "artist": "Camelliora",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 291
+ },
  "wiki/kongzi": {
   "spec": "孔子",
   "qid": "Q4604",
@@ -12148,6 +12247,39 @@
   "license": "Public domain",
   "w": 640,
   "h": 480
+ },
+ "wiki/mudanting": {
+  "spec": "File:Kunqu Mudanting Scene.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kunqu Mudanting Scene.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kunqu_Mudanting_Scene.jpg",
+  "artist": "Search255",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 372
+ },
+ "wiki/mudanting/1": {
+  "spec": "File:遂昌汤显祖纪念馆风光 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "遂昌汤显祖纪念馆风光 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%81%82%E6%98%8C%E6%B1%A4%E6%98%BE%E7%A5%96%E7%BA%AA%E5%BF%B5%E9%A6%86%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+  "artist": "江上清风1961",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/mudanting/2": {
+  "spec": "File:Statues of Tang Xianzu and William Shakespeare - geograph.org.uk - 7142281.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Statues of Tang Xianzu and William Shakespeare - geograph.org.uk - 7142281.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statues_of_Tang_Xianzu_and_William_Shakespeare_-_geograph.org.uk_-_7142281.jpg",
+  "artist": "Philip Halling",
+  "license": "CC BY-SA 2.0",
+  "w": 640,
+  "h": 958
  },
  "wiki/nadamu": {
   "spec": "File:Zhurihe Ranch at Naadam 1.jpg",
@@ -14539,6 +14671,40 @@
   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
   "artist": "Shujianyang",
   "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tianyige": {
+  "spec": "天一阁",
+  "qid": "Q2066117",
+  "label": "天一阁",
+  "desc": "明代兵部右侍郎范钦建造的藏书楼",
+  "file": "Ningbo Tianyige 2013.07.28 09-23-22.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_09-23-22.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tianyige/1": {
+  "spec": "File:Ningbo Tianyige 2013.07.28 09-20-40.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ningbo Tianyige 2013.07.28 09-20-40.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_09-20-40.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/tianyige/2": {
+  "spec": "File:Ningbo Tianyige 2013.07.28 09-05-47.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Ningbo Tianyige 2013.07.28 09-05-47.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_09-05-47.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 426
  },
