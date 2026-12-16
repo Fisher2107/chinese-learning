@@ -30,6 +30,13 @@ sources:
   - { title: "新华网：新华走笔丨坊巷百年（老道外、傅家甸）（2026-05-08）", url: "https://www.news.cn/20260508/fed018beb50f418fbcb9f2833e82327b/c.html" }
   - { title: "新华网：哈尔滨：一城弦歌越百年（2026-09-11）", url: "https://www.news.cn/local/20260911/0cb3be6c9ae2445c98917cec4dfc2fe2/c.html" }
   - { title: "中国新闻网：哈尔滨“音乐之城”尽显国际范儿（2023-11-22）", url: "https://www.chinanews.com.cn/sh/2023/11-22/10115823.shtml" }
+  - { title: "哈尔滨日报：中央大街：穿越百年之旅（2024-11-11）", url: "https://harbin.joyhua.cn/hebrb/20241111/mhtml/page_07_content_20241111008001.htm" }
+  - { title: "中国新闻网：文明的坐标丨“亚洲第一街”哈尔滨中央大街（2024-01-06）", url: "https://www.chinanews.com/m/tp/hd/2024/0106/164719.shtml" }
+  - { title: "搜狐（大话哈尔滨）：中央大街面包石的传说（引1926年市政报告书）（2020-03-04）", url: "https://www.sohu.com/a/377693611_350855" }
+  - { title: "维基百科：中央大街", url: "https://zh.wikipedia.org/wiki/中央大街" }
+  - { title: "新华网：第二十八届哈尔滨冰雪大世界开园（2026-12-16）", url: "https://www.news.cn/local/20261216/6ae4f341fdbb4a17be37ef9eb92a2013/c.html" }
+  - { title: "中国作家网：萧红《商市街》研究（商市街今红霞街）（2022-03-14）", url: "https://www.chinawriter.com.cn/n1/2022/0314/c419384-32374448.html" }
+  - { title: "搜狐：红专街早市（面包街旧名、油炸糕、蛋堡）", url: "https://www.sohu.com/a/1014682139_122358233" }
 inspiration:
   - https://www.instagram.com/p/DQw1-75DMSy/
 ---
