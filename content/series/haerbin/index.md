@@ -37,6 +37,15 @@ sources:
   - { title: "新华网：第二十八届哈尔滨冰雪大世界开园（2026-12-16）", url: "https://www.news.cn/local/20261216/6ae4f341fdbb4a17be37ef9eb92a2013/c.html" }
   - { title: "中国作家网：萧红《商市街》研究（商市街今红霞街）（2022-03-14）", url: "https://www.chinawriter.com.cn/n1/2022/0314/c419384-32374448.html" }
   - { title: "搜狐：红专街早市（面包街旧名、油炸糕、蛋堡）", url: "https://www.sohu.com/a/1014682139_122358233" }
+  - { title: "新华网：存冰启用 哈尔滨冰雪大世界冰建施工在即（2026-11-25）", url: "https://www.news.cn/20261125/5eb3ccfd5e134987948a9813d87cb342/c.html" }
+  - { title: "新华网：哈尔滨为下届冰雪大世界存冰进入尾声（2026-01-28）", url: "https://www.news.cn/photo/20260128/d08e9932c7a1428dba4445d4f4aecaff/c.html" }
+  - { title: "新华网：规模最大！第二十七届哈尔滨冰雪大世界开建（存冰的作用）（2025-11-25）", url: "https://www.news.cn/local/20251125/bcbef120a3924160b4e8cd192386dee1/c.html" }
+  - { title: "新华网：哈尔滨冰雪大世界2月21日正式闭园（2026-02-21）", url: "https://www.news.cn/local/20260221/65824c7f69b744c2a2da22fbecdaa0ed/c.html" }
+  - { title: "光明网（新闻晨报）：哈尔滨冰雪大世界正式闭园，全额退款（2026-02-22）", url: "https://m.gmw.cn/2026-02/22/content_1304351488.htm" }
+  - { title: "光明网（中国新闻网）：哈尔滨冰雪大世界公告：临时闭园（2026-02-19）", url: "https://m.gmw.cn/2026-02/19/content_1304348968.htm" }
+  - { title: "新华网：采冰节：打开冰城冬日惊喜（钻石海）（2026-12-09）", url: "https://www.xinhuanet.com/ci/20261209/43346bc045d344b8bc1eb788411d10aa/c.html" }
+  - { title: "中国作家网（北京晚报）：锅包肉的东北往事（2024-07-11）", url: "https://www.chinawriter.com.cn/n1/2024/0711/c442005-40275731.html" }
+  - { title: "维基百科：锅包肉", url: "https://zh.wikipedia.org/wiki/锅包肉" }
 inspiration:
   - https://www.instagram.com/p/DQw1-75DMSy/
 ---
