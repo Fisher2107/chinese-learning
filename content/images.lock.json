@@ -236,16 +236,15 @@
   "h": 800
  },
  "city/bengbu": {
-  "spec": "Q360069?",
-  "qid": "Q360069",
-  "label": "蚌埠市",
-  "desc": "中國安徽省的地級市",
-  "file": "Bengbu Huaishang Ave. and Beijing - Shanghai Railway 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaishang_Ave._and_Beijing_-_Shanghai_Railway_2.jpg",
-  "artist": "DKMcLaren",
-  "license": "CC BY-SA 4.0",
+  "spec": "File:Bengbu Huaihe Railway Bridge.JPG",
+  "label": "",
+  "desc": "",
+  "file": "Bengbu Huaihe Railway Bridge.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaihe_Railway_Bridge.JPG",
+  "artist": "个人",
+  "license": "Public domain",
   "w": 640,
-  "h": 480
+  "h": 309
  },
  "city/benxi": {
   "spec": "Q75091?",
@@ -284,16 +283,15 @@
   "h": 426
  },
  "city/bozhou": {
-  "spec": "Q360769?",
-  "qid": "Q360769",
-  "label": "亳州市",
-  "desc": "中国安徽省的地级市",
-  "file": "20260210 Guo River in Bozhou 03.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:20260210_Guo_River_in_Bozhou_03.jpg",
-  "artist": "Windmemories",
+  "spec": "File:花戏楼 山门.jpg",
+  "label": "",
+  "desc": "",
+  "file": "花戏楼 山门.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E6%88%8F%E6%A5%BC_%E5%B1%B1%E9%97%A8.jpg",
+  "artist": "三猎",
   "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 426
+  "h": 360
  },
  "city/cangzhou": {
   "spec": "File:沧州铁狮子2020 (4).jpg",
@@ -495,16 +493,15 @@
   "h": 480
  },
  "city/chuzhou": {
-  "spec": "Q114045?",
-  "qid": "Q114045",
-  "label": "滁州市",
-  "desc": "中国安徽省的地级市",
-  "file": "滁州清流河公园（明光路~扬子路段）.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E6%B8%85%E6%B5%81%E6%B2%B3%E5%85%AC%E5%9B%AD%EF%BC%88%E6%98%8E%E5%85%89%E8%B7%AF~%E6%89%AC%E5%AD%90%E8%B7%AF%E6%AE%B5%EF%BC%89.jpg",
-  "artist": "橙子木",
+  "spec": "File:醉翁亭.jpg",
+  "label": "",
+  "desc": "",
+  "file": "醉翁亭.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%86%89%E7%BF%81%E4%BA%AD.jpg",
+  "artist": "三猎",
   "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 293
+  "h": 426
  },
  "city/dali": {
   "spec": "崇圣寺三塔",
@@ -778,12 +775,11 @@
   "h": 360
  },
  "city/fuyang": {
-  "spec": "Q360584?",
-  "qid": "Q360584",
-  "label": "阜阳市",
-  "desc": "中国安徽省的地级市、安徽省区域中心城市之一",
-  "file": "Fuyang Anhui Downtown Area Walkway.jpeg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fuyang_Anhui_Downtown_Area_Walkway.jpeg",
+  "spec": "File:Anhui Fuyang West Lake.jpeg",
+  "label": "",
+  "desc": "",
+  "file": "Anhui Fuyang West Lake.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anhui_Fuyang_West_Lake.jpeg",
   "artist": "Huihermit",
   "license": "CC0",
   "w": 640,
@@ -1107,16 +1103,15 @@
   "h": 480
  },
  "city/huaibei": {
-  "spec": "Q360268?",
-  "qid": "Q360268",
-  "label": "淮北市",
-  "desc": "中国安徽省的地级市",
-  "file": "Huaibei easterly view.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Huaibei_easterly_view.jpg",
-  "artist": "Nickm57",
-  "license": "CC0",
+  "spec": "File:淮北藕香墅宾馆看相山 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "淮北藕香墅宾馆看相山 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E5%8C%97%E8%97%95%E9%A6%99%E5%A2%85%E5%AE%BE%E9%A6%86%E7%9C%8B%E7%9B%B8%E5%B1%B1_-_panoramio.jpg",
+  "artist": "luchangjiang~鲁昌江",
+  "license": "CC BY-SA 3.0",
   "w": 640,
-  "h": 478
+  "h": 465
  },
  "city/huaihua": {
   "spec": "File:洪江古商城.jpg",
@@ -1130,14 +1125,13 @@
   "h": 475
  },
  "city/huainan": {
-  "spec": "Q360178?",
-  "qid": "Q360178",
-  "label": "淮南市",
-  "desc": "中国安徽省的地级市",
-  "file": "Huainan June 2005 02.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Huainan_June_2005_02.jpg",
-  "artist": "Wikimedia Commons",
-  "license": "Public domain",
+  "spec": "File:Shou County City Wall Gate.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shou County City Wall Gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shou_County_City_Wall_Gate.jpg",
+  "artist": "超越宝宝",
+  "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
  },
@@ -1726,16 +1720,15 @@
   "h": 426
  },
  "city/luan": {
-  "spec": "Q360702?",
-  "qid": "Q360702",
-  "label": "六安市",
-  "desc": "中国安徽省的地级市",
-  "file": "Pihe River Waterway from train for Shanghai-Hongqiao Station.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pihe_River_Waterway_from_train_for_Shanghai-Hongqiao_Station.jpg",
-  "artist": "そらみみ",
+  "spec": "File:天堂寨山顶.jpg",
+  "label": "",
+  "desc": "",
+  "file": "天堂寨山顶.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%A0%82%E5%AF%A8%E5%B1%B1%E9%A1%B6.jpg",
+  "artist": "Jasonfang86",
   "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 480
+  "h": 426
  },
  "city/luohe": {
   "spec": "Q404599?",
@@ -1784,16 +1777,15 @@
   "h": 266
  },
  "city/maanshan": {
-  "spec": "Q360235?",
-  "qid": "Q360235",
-  "label": "马鞍山市",
-  "desc": "中国安徽省的地级市",
-  "file": "含山县含城太湖山路小公园景色 - panoramio (2).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E5%90%AB%E5%B1%B1%E5%8E%BF%E5%90%AB%E5%9F%8E%E5%A4%AA%E6%B9%96%E5%B1%B1%E8%B7%AF%E5%B0%8F%E5%85%AC%E5%9B%AD%E6%99%AF%E8%89%B2_-_panoramio_(2).jpg",
-  "artist": "luchangjiang~鲁昌江",
-  "license": "CC BY-SA 3.0",
+  "spec": "File:马鞍山采石矶, 2026-10-30 04.jpg",
+  "label": "",
+  "desc": "",
+  "file": "马鞍山采石矶, 2026-10-30 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6,_2026-10-30_04.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 480
+  "h": 427
  },
  "city/manzhouli": {
   "spec": "满洲里市",
@@ -3057,16 +3049,15 @@
   "h": 426
  },
  "city/xuancheng": {
-  "spec": "Q360942?",
-  "qid": "Q360942",
-  "label": "宣城市",
-  "desc": "中国安徽省的地级市",
-  "file": "Xuancheng City Skyline (2).JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Xuancheng_City_Skyline_(2).JPG",
-  "artist": "Zhousiyuan",
-  "license": "CC BY 2.0",
+  "spec": "File:Jing Ting Mountain.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jing Ting Mountain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jing_Ting_Mountain.jpg",
+  "artist": "Zhou Guanhuai",
+  "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 346
+  "h": 480
  },
  "city/xuchang": {
   "spec": "File:Baling Bridge Park 20240812 26.jpg",
@@ -5450,6 +5441,39 @@
   "w": 640,
   "h": 426
  },
+ "wiki/caishiji": {
+  "spec": "File:马鞍山采石矶, 2026-10-30 08.jpg",
+  "label": "",
+  "desc": "",
+  "file": "马鞍山采石矶, 2026-10-30 08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6,_2026-10-30_08.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/caishiji/1": {
+  "spec": "File:马鞍山采石矶, 2026-10-30 11.jpg",
+  "label": "",
+  "desc": "",
+  "file": "马鞍山采石矶, 2026-10-30 11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6,_2026-10-30_11.jpg",
+  "artist": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 427
+ },
+ "wiki/caishiji/2": {
+  "spec": "File:采石矶正门 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "采石矶正门 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%87%87%E7%9F%B3%E7%9F%B6%E6%AD%A3%E9%97%A8_-_panoramio.jpg",
+  "artist": "陈宏宇",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/caiyuanpei": {
   "spec": "蔡元培",
   "qid": "Q19796",
@@ -6433,6 +6457,39 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/dazexiang-qiyi": {
+  "spec": "File:20260130 Tomb of Chen Sheng 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20260130 Tomb of Chen Sheng 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260130_Tomb_of_Chen_Sheng_01.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/dazexiang-qiyi/1": {
+  "spec": "File:Eighteen Laws of Qin on Qin Bamboo Slips (10160622885).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Eighteen Laws of Qin on Qin Bamboo Slips (10160622885).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eighteen_Laws_of_Qin_on_Qin_Bamboo_Slips_(10160622885).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/dazexiang-qiyi/2": {
+  "spec": "File:20260130 Tomb of Chen Sheng 02.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20260130 Tomb of Chen Sheng 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260130_Tomb_of_Chen_Sheng_02.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
  },
  "wiki/dazhaosi": {
   "spec": "大昭寺",
@@ -11177,6 +11234,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liuchixiang": {
+  "spec": "File:桐城六尺巷 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "桐城六尺巷 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%A1%90%E5%9F%8E%E5%85%AD%E5%B0%BA%E5%B7%B7_-_panoramio.jpg",
+  "artist": "JtWang",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 853
+ },
+ "wiki/liuchixiang/1": {
+  "spec": "File:安徽名人馆中的六尺巷.jpg",
+  "label": "",
+  "desc": "",
+  "file": "安徽名人馆中的六尺巷.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%90%8D%E4%BA%BA%E9%A6%86%E4%B8%AD%E7%9A%84%E5%85%AD%E5%B0%BA%E5%B7%B7.jpg",
+  "artist": "HCCB3947",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/liuchixiang/2": {
+  "spec": "File:6cx1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "6cx1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:6cx1.jpg",
+  "artist": "Original uploader was Yellowye at zh.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/liugongdao": {
   "spec": "刘公岛",
   "qid": "Q842587",
@@ -13796,6 +13886,39 @@
   "license": "CC BY-SA 2.0",
   "w": 640,
   "h": 956
+ },
+ "wiki/shazi-guazi": {
+  "spec": "File:Shazi Melon Seeds Shop in Wuhu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shazi Melon Seeds Shop in Wuhu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shazi_Melon_Seeds_Shop_in_Wuhu.jpg",
+  "artist": "Charlie fong",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/shazi-guazi/1": {
+  "spec": "File:Sunflower seed.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Sunflower seed.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunflower_seed.jpg",
+  "artist": "Saosukham",
+  "license": "CC0",
+  "w": 640,
+  "h": 1136
+ },
+ "wiki/shazi-guazi/2": {
+  "spec": "File:Straat verkoper in Wuhu, Anhui, China.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Straat verkoper in Wuhu, Anhui, China.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Straat_verkoper_in_Wuhu,_Anhui,_China.jpg",
+  "artist": "LianIsland",
+  "license": "CC BY 4.0",
+  "w": 500,
+  "h": 667
  },
  "wiki/shencongwen": {
   "spec": "沈从文",
