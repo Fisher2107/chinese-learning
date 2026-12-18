@@ -1920,16 +1920,15 @@
   "h": 480
  },
  "city/nanping": {
-  "spec": "Q68534?",
-  "qid": "Q68534",
-  "label": "南平市",
-  "desc": "中国福建省的地级市",
-  "file": "202101 Buildings in Shunchang Chengguan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:202101_Buildings_in_Shunchang_Chengguan.jpg",
-  "artist": "赤阪風川",
-  "license": "CC BY-SA 4.0",
+  "spec": "File:Yanping, Nanping.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yanping, Nanping.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yanping,_Nanping.jpg",
+  "artist": "Dingar",
+  "license": "CC0",
   "w": 640,
-  "h": 480
+  "h": 360
  },
  "city/nantong": {
   "spec": "File:Dasheng Cotton Mill in Nantong, Jiangsu, China 20260220-2.jpg",
@@ -2259,15 +2258,15 @@
   "h": 320
  },
  "city/sanming": {
-  "spec": "File:大金湖之十里平湖.png",
+  "spec": "File:Along the Dajinhu (20170119093428).jpg",
   "label": "",
   "desc": "",
-  "file": "大金湖之十里平湖.png",
-  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%91%E6%B9%96%E4%B9%8B%E5%8D%81%E9%87%8C%E5%B9%B3%E6%B9%96.png",
-  "artist": "Liedward390",
+  "file": "Along the Dajinhu (20170119093428).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Along_the_Dajinhu_(20170119093428).jpg",
+  "artist": "N509FZ",
   "license": "CC BY-SA 4.0",
   "w": 640,
-  "h": 1138
+  "h": 426
  },
  "city/sanxingdui": {
   "spec": "Sanxingdui",
@@ -3387,16 +3386,15 @@
   "h": 332
  },
  "city/zhangzhou": {
-  "spec": "二宜楼",
-  "qid": "Q133311158",
-  "label": "二宜楼",
+  "spec": "File:Zhangzhou Shi Paifang 20120225-27.jpg",
+  "label": "",
   "desc": "",
-  "file": "二宜楼 - Eryi Lou - 2013.11 - panoramio.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E5%AE%9C%E6%A5%BC_-_Eryi_Lou_-_2013.11_-_panoramio.jpg",
-  "artist": "rheins",
-  "license": "CC BY 3.0",
+  "file": "Zhangzhou Shi Paifang 20120225-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhangzhou_Shi_Paifang_20120225-27.jpg",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
   "w": 640,
-  "h": 480
+  "h": 426
  },
  "city/zhanjiang": {
   "spec": "Q59144?",
@@ -7770,6 +7768,40 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 427
+ },
+ "wiki/gutian-huiyi": {
+  "spec": "File:古田会议会址 20210620 02.jpg",
+  "label": "",
+  "desc": "",
+  "file": "古田会议会址 20210620 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E7%94%B0%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80_20210620_02.jpg",
+  "artist": "FradonStar",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/gutian-huiyi/1": {
+  "spec": "File:古田会议会址 20210620 07.jpg",
+  "label": "",
+  "desc": "",
+  "file": "古田会议会址 20210620 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E7%94%B0%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80_20210620_07.jpg",
+  "artist": "FradonStar",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/gutian-huiyi/2": {
+  "spec": "陈毅",
+  "qid": "Q188408",
+  "label": "陈毅",
+  "desc": "中华人民共和国元帅",
+  "file": "Chen Yi(communist).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chen_Yi(communist).jpg",
+  "artist": "​《 新华社 》记者 齐观山",
+  "license": "Public domain",
+  "w": 250,
+  "h": 315
  },
  "wiki/haihe": {
   "spec": "海河",
@@ -12651,6 +12683,39 @@
   "w": 640,
   "h": 409
  },
+ "wiki/ningde-shidai": {
+  "spec": "File:CATL, IAA 2024, Hanover (P1190829).jpg",
+  "label": "",
+  "desc": "",
+  "file": "CATL, IAA 2024, Hanover (P1190829).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CATL,_IAA_2024,_Hanover_(P1190829).jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/ningde-shidai/1": {
+  "spec": "File:CATL Lifepo4 302Ah.jpg",
+  "label": "",
+  "desc": "",
+  "file": "CATL Lifepo4 302Ah.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg",
+  "artist": "Aeroid",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 774
+ },
+ "wiki/ningde-shidai/2": {
+  "spec": "File:CATL in Arnstadt 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "CATL in Arnstadt 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CATL_in_Arnstadt_2.jpg",
+  "artist": "Giorno2",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/nongzhigao": {
   "spec": "File:儂智高過關圖.jpg",
   "label": "",
@@ -13887,6 +13952,39 @@
   "w": 640,
   "h": 956
  },
+ "wiki/shaxian-xiaochi": {
+  "spec": "File:Banmian and Bianrou at a restaurant in Jingxi Houyu, Fuzhou (20250126091454).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Banmian and Bianrou at a restaurant in Jingxi Houyu, Fuzhou (20250126091454).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Banmian_and_Bianrou_at_a_restaurant_in_Jingxi_Houyu,_Fuzhou_(20250126091454).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
+ "wiki/shaxian-xiaochi/1": {
+  "spec": "File:Shaxian delicacies restaurant on arrival floor of Shanghai Hongqiao Station.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shaxian delicacies restaurant on arrival floor of Shanghai Hongqiao Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaxian_delicacies_restaurant_on_arrival_floor_of_Shanghai_Hongqiao_Station.jpg",
+  "artist": "Shwangtianyuan",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/shaxian-xiaochi/2": {
+  "spec": "File:Shaxian noodles (20170119120759).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Shaxian noodles (20170119120759).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaxian_noodles_(20170119120759).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 446
+ },
  "wiki/shazi-guazi": {
   "spec": "File:Shazi Melon Seeds Shop in Wuhu.jpg",
   "label": "",
@@ -14262,6 +14360,41 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "wiki/songci": {
+  "spec": "File:Xiyuanlu jizheng-1843-Bones.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Xiyuanlu jizheng-1843-Bones.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiyuanlu_jizheng-1843-Bones.jpg",
+  "artist": "Wolfgang Michel",
+  "license": "Public domain",
+  "w": 640,
+  "h": 540
+ },
+ "wiki/songci/1": {
+  "spec": "宋理宗",
+  "qid": "Q7497",
+  "label": "宋理宗",
+  "desc": "宋朝第14位皇帝",
+  "file": "Song Lizong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Song_Lizong.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1085
+ },
+ "wiki/songci/2": {
+  "spec": "朱熹",
+  "qid": "Q9397",
+  "label": "朱熹",
+  "desc": "中國南宋理學家 (1130–1200)",
+  "file": "至聖先賢半身像 冊-117-朱熹.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-117-%E6%9C%B1%E7%86%B9.jpg",
+  "artist": "Anonymous Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 897
  },
  "wiki/songgaozong": {
   "spec": "宋高宗",
@@ -17679,6 +17812,50 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 1338
+ },
+ "wiki/yuegang": {
+  "spec": "File:Swatow porcelain Wanli period 1573 1620.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Swatow porcelain Wanli period 1573 1620.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swatow_porcelain_Wanli_period_1573_1620.jpg",
+  "artist": "World Imaging",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/yuegang/1": {
+  "spec": "File:明穆宗画像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "明穆宗画像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%A9%86%E5%AE%97%E7%94%BB%E5%83%8F.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 640,
+  "h": 811
+ },
+ "wiki/yuegang/2": {
+  "spec": "File:17th Century Spanish Treasure Silver 8 Reales Cob Coin.jpg",
+  "label": "",
+  "desc": "",
+  "file": "17th Century Spanish Treasure Silver 8 Reales Cob Coin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
+  "artist": "Coin: Casa de Moneda de la Ciudad de México . Composite image: Centpacrr",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 422
+ },
+ "wiki/yuegang/3": {
+  "spec": "File:Selden map.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Selden map.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Selden_map.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1040
  },
  "wiki/yueju": {
   "spec": "粤剧",
