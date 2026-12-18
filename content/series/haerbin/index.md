@@ -46,7 +46,18 @@ sources:
   - { title: "新华网：采冰节：打开冰城冬日惊喜（钻石海）（2026-12-09）", url: "https://www.xinhuanet.com/ci/20261209/43346bc045d344b8bc1eb788411d10aa/c.html" }
   - { title: "中国作家网（北京晚报）：锅包肉的东北往事（2024-07-11）", url: "https://www.chinawriter.com.cn/n1/2024/0711/c442005-40275731.html" }
   - { title: "维基百科：锅包肉", url: "https://zh.wikipedia.org/wiki/锅包肉" }
+  - { title: "潮新闻（浙江在线）：“尔滨”火了！这种卖爆的东北冰棍竟是“浙江产”（2024-01-18）", url: "https://zjnews.zjol.com.cn/zjnews/202401/t20240118_26590195.shtml" }
+  - { title: "中国新闻网浙江：哈尔滨的百年网红，居然来自浙江？（2024-01-19）", url: "http://www.zj.chinanews.com.cn/nzxzl/2024-01-19/detail-ihcwwtex7964951.shtml" }
+  - { title: "经济日报：龙江饮品提振文旅消费（衢州是主要冰品基地）（2026-08-13）", url: "http://paper.ce.cn/pc/content/202608/13/content_337166.html" }
+  - { title: "黑龙江日报：马迭尔冰棍：“冰城符号”走向全国（2026-08-15）", url: "https://wap.hljnews.cn/template/100/6963614121280512.html" }
+  - { title: "澎湃新闻：哈尔滨非遗美食成冰城旅游最亮招牌（夏季日销量）（2023-08-24）", url: "https://m.thepaper.cn/newsDetail_forward_24359957" }
+  - { title: "新华网：哈尔滨啤酒节丰富夏日文旅体验（2026-07-07）", url: "https://www.news.cn/local/20260707/f1d297a797e04692ac8f53b3fc29b8e4/c.html" }
+  - { title: "新华网：哈尔滨：“冰城夏都”活力涌动（2026-07-23）", url: "https://www.news.cn/culture/20260723/3ff796a6a3d34864a99a027aba23f764/c.html" }
+  - { title: "澎湃新闻：歌声里的黑龙江《太阳岛上》（2022-09-26）", url: "https://m.thepaper.cn/baijiahao_20078971" }
+  - { title: "澎湃新闻：《太阳岛上》创作背后的故事（2022-08-09）", url: "https://m.thepaper.cn/baijiahao_19396091" }
+  - { title: "维基百科：太阳岛（哈尔滨）", url: "https://zh.wikipedia.org/wiki/太阳岛_(哈尔滨)" }
 inspiration:
   - https://www.instagram.com/p/DQw1-75DMSy/
+  - https://www.instagram.com/p/DgT018pBZfM/
 ---
 问一个哈尔滨人，来哈尔滨必须做什么？他说：冬天去中央大街，站在外面吃一根冰棍。他不是在开玩笑。
