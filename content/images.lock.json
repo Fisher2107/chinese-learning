@@ -623,14 +623,13 @@
   "h": 480
  },
  "city/dezhou": {
-  "spec": "Q162880?",
-  "qid": "Q162880",
-  "label": "德州市",
-  "desc": "中国山东省的地级市",
-  "file": "Dezhou6.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Dezhou6.jpg",
-  "artist": "Taken by Fanghong",
-  "license": "CC BY 2.5",
+  "spec": "File:德州苏禄王墓博物馆正门.jpg",
+  "label": "",
+  "desc": "",
+  "file": "德州苏禄王墓博物馆正门.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%B7%E5%B7%9E%E8%8B%8F%E7%A6%84%E7%8E%8B%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+  "artist": "Suginami",
+  "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 480
  },
@@ -5840,6 +5839,39 @@
   "w": 640,
   "h": 480
  },
+ "wiki/chairong": {
+  "spec": "File:Chai Rong (Zhou Shizong).jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chai Rong (Zhou Shizong).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chai_Rong_(Zhou_Shizong).jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 702
+ },
+ "wiki/chairong/1": {
+  "spec": "File:Zhou Yuan Tong Bao - Scott Semans 01.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Zhou Yuan Tong Bao - Scott Semans 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhou_Yuan_Tong_Bao_-_Scott_Semans_01.jpg",
+  "artist": "Scott Semans",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 337
+ },
+ "wiki/chairong/2": {
+  "spec": "File:20260226 Mausoleum of Chai Rong 02.jpg",
+  "label": "",
+  "desc": "",
+  "file": "20260226 Mausoleum of Chai Rong 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20260226_Mausoleum_of_Chai_Rong_02.jpg",
+  "artist": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 426
+ },
  "wiki/chama-gudao": {
   "spec": "File:A Hui Muslim mule caravan passing through a village in western Yunnan c.1905.jpg",
   "label": "",
@@ -6798,6 +6830,18 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 286
+ },
+ "wiki/dezhou-paji": {
+  "spec": "德州扒鸡",
+  "qid": "Q10296519",
+  "label": "德州扒鸡",
+  "desc": "扒鸡",
+  "file": "Single Dezhou braised chicken wrapped in paper (20170115132902).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Single_Dezhou_braised_chicken_wrapped_in_paper_(20170115132902).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 446
  },
  "wiki/di-qing": {
   "spec": "File:Ti Ching.jpg",
@@ -11671,6 +11715,39 @@
   "w": 330,
   "h": 476
  },
+ "wiki/liubowen": {
+  "spec": "File:Portrait of Liu Ji by Gu Jianlong.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Portrait of Liu Ji by Gu Jianlong.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Liu_Ji_by_Gu_Jianlong.jpg",
+  "artist": "顧見龍繪",
+  "license": "Public domain",
+  "w": 330,
+  "h": 393
+ },
+ "wiki/liubowen/1": {
+  "spec": "File:Liu Ji.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Liu Ji.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liu_Ji.jpg",
+  "artist": "Kuan-Shou（官周）",
+  "license": "Public domain",
+  "w": 500,
+  "h": 1084
+ },
+ "wiki/liubowen/2": {
+  "spec": "File:文成刘伯温纪念馆, 2008-10-03.jpg",
+  "label": "",
+  "desc": "",
+  "file": "文成刘伯温纪念馆, 2008-10-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%88%90%E5%88%98%E4%BC%AF%E6%B8%A9%E7%BA%AA%E5%BF%B5%E9%A6%86,_2008-10-03.jpg",
+  "artist": "江上清风1961",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
+ },
  "wiki/liuchao": {
   "spec": "File:Jiming Temple Nanjing - 南京 鸡鸣寺 (2024) - img 05.jpg",
   "label": "",
@@ -11918,6 +11995,39 @@
   "license": "Public domain",
   "w": 500,
   "h": 525
+ },
+ "wiki/liyuan": {
+  "spec": "File:TangGaozu.jpg",
+  "label": "",
+  "desc": "",
+  "file": "TangGaozu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TangGaozu.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 640,
+  "h": 1316
+ },
+ "wiki/liyuan/1": {
+  "spec": "File:101 S-312 Tang Kaiyuan, Gaozu, 618-626 ff, 25mm.jpg",
+  "label": "",
+  "desc": "",
+  "file": "101 S-312 Tang Kaiyuan, Gaozu, 618-626 ff, 25mm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:101_S-312_Tang_Kaiyuan,_Gaozu,_618-626_ff,_25mm.jpg",
+  "artist": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "w": 640,
+  "h": 338
+ },
+ "wiki/liyuan/2": {
+  "spec": "File:石犀-唐贞观九年（635）-三原县李渊（唐高祖）献陵-西安碑林石刻艺术室.jpg",
+  "label": "",
+  "desc": "",
+  "file": "石犀-唐贞观九年（635）-三原县李渊（唐高祖）献陵-西安碑林石刻艺术室.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E7%8A%80-%E5%94%90%E8%B4%9E%E8%A7%82%E4%B9%9D%E5%B9%B4%EF%BC%88635%EF%BC%89-%E4%B8%89%E5%8E%9F%E5%8E%BF%E6%9D%8E%E6%B8%8A%EF%BC%88%E5%94%90%E9%AB%98%E7%A5%96%EF%BC%89%E7%8C%AE%E9%99%B5-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E7%9F%B3%E5%88%BB%E8%89%BA%E6%9C%AF%E5%AE%A4.jpg",
+  "artist": "Kcx36",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/lizhi": {
   "spec": "荔枝",
@@ -15195,6 +15305,72 @@
   "license": "Public domain",
   "w": 500,
   "h": 783
+ },
+ "wiki/suluwangmu": {
+  "spec": "File:德州苏禄王墓.jpg",
+  "label": "",
+  "desc": "",
+  "file": "德州苏禄王墓.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%B7%E5%B7%9E%E8%8B%8F%E7%A6%84%E7%8E%8B%E5%A2%93.jpg",
+  "artist": "Suginami",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/suluwangmu/1": {
+  "spec": "File:Portrait of the King of Sulu, Dezhou 德州蘇祿王畫像.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Portrait of the King of Sulu, Dezhou 德州蘇祿王畫像.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_King_of_Sulu,_Dezhou_%E5%BE%B7%E5%B7%9E%E8%98%87%E7%A5%BF%E7%8E%8B%E7%95%AB%E5%83%8F.jpg",
+  "artist": "unknown artist",
+  "license": "Public domain",
+  "w": 500,
+  "h": 665
+ },
+ "wiki/suluwangmu/2": {
+  "spec": "File:德州苏禄王墓博物馆正门.jpg",
+  "label": "",
+  "desc": "",
+  "file": "德州苏禄王墓博物馆正门.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%B7%E5%B7%9E%E8%8B%8F%E7%A6%84%E7%8E%8B%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+  "artist": "Suginami",
+  "license": "CC BY-SA 4.0",
+  "w": 640,
+  "h": 480
+ },
+ "wiki/sunbin": {
+  "spec": "File:The Ancient Han book and Tomb Museum (2902253910).jpg",
+  "label": "",
+  "desc": "",
+  "file": "The Ancient Han book and Tomb Museum (2902253910).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ancient_Han_book_and_Tomb_Museum_(2902253910).jpg",
+  "artist": "kanegen from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 425
+ },
+ "wiki/sunbin/1": {
+  "spec": "File:The Ancient Han book and Tomb Museum (2902258472).jpg",
+  "label": "",
+  "desc": "",
+  "file": "The Ancient Han book and Tomb Museum (2902258472).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ancient_Han_book_and_Tomb_Museum_(2902258472).jpg",
+  "artist": "kanegen from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 425
+ },
+ "wiki/sunbin/2": {
+  "spec": "File:Yinqueshan Han tomb museum 2.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Yinqueshan Han tomb museum 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yinqueshan_Han_tomb_museum_2.jpg",
+  "artist": "kanegen",
+  "license": "CC BY 2.0",
+  "w": 640,
+  "h": 962
  },
  "wiki/sunwu": {
   "spec": "孙武",
