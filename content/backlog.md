@@ -2,6 +2,21 @@
 
 Researched or half-researched topics waiting to be written. Newest first. Reels are links only (inspiration, never copied).
 
+## 2026-12-20
+
+### 潮州 · 家乡必做（进行中）
+- 已写：第2集 揭晓“为什么是三个？”。来源：潮州市地方标准《潮州工夫茶艺技术规程》征求意见稿（DB4451/T 4—2023：传统数量3个、“品”字、第一轮一二三、第二轮二三四、第三轮三四五；没打开正式发布版，所以正文只写“起草”）；俞蛟《潮嘉风月》（维基文库：炉、壶、盘各一个，杯数看客人多少；俞蛟是浙江山阴人，1793–1800年在广东兴宁当典史，这个年份只看到搜索摘要）；新福建2022（刚好倒三杯、谦让）；广州日报2023（茶三酒四、吵架先喝茶）；南方+ 2025-11-16（“品”字、利他）。
+- 注意：标准里说如果有主客，主客先喝；没有主客就从泡茶人左边开始。泡茶的人一般不喝第一轮。邻居们的话、大叔和酒店都是讲故事的场景。“三个杯子什么时候变成规矩”没找到可靠来源，正文只写“可能”。
+- 没用的线索：天地人（地道风物）、“三生万物”（广州日报）；现在很多潮州人会按人数加杯子（新福建2022），可以放第6集反转；潮州人下南洋行李里带一套茶具（新福建2022），可以放第4集。
+- 第3集 深挖：第2集结尾已埋“鸭屎香”。线索见 12-19（怕人偷、土的颜色、2014年改名银花香），要打开原文核实。
+- 🎬 灵感同上（https://www.instagram.com/p/DdjKSdVSxHN/ ）。
+
+### 新的 刷一刷 选题
+- 老君山泡面和挑山工 → 已写（content/feed/laojunshan-paomian.md）。🎬 https://www.instagram.com/reel/DhIq2HzzEc2/ 。价格有出入：视频标题说六倍；游记写12元、12–15元，2026年一篇攻略说15–20元（只看到搜索摘要）；超市一桶约5元（虎嗅2026-11），所以正文只写“十几块”。工钱：一箱泡面2元（人民日报），钢管每斤4毛（大河网，凤凰转载），夫妻中的丈夫说每天三百多元（极目2025）。主人公虽然上过全国媒体，正文没写名字。没用的线索：2026年4月歌手吴克群送外骨骼设备（网易号）；2025年底大雪时有商铺把泡面卖到50元、被景区处罚（网易号一个来源）。
+- 冬至是12月22日：马来西亚华人过冬至、搓汤圆（Instagram 搜索里很多，比如 https://www.instagram.com/p/DhH2ZYxmm2t/ ），还没写，明天写最合适。
+- 只看到封面、没打开：广场舞、踩雷（chinesezerotohero）；傩戏；陌生人认三千年前的汉字；老外买回去的中国纪念品；特种兵旅游。
+- 本次看了 ur.chinese.unc、chinesezerotohero、pengpengxiaohui、joemi.in.chengdu 的主页，Instagram 搜索 冬至 汤圆 马来西亚、潮州 鸭屎香、中国冷知识。
+
 ## 2026-12-19
 
 ### 潮州 · 家乡必做（新系列，进行中：content/series/chaozhou）
@@ -443,3 +458,4 @@ Researched or half-researched topics waiting to be written. Newest first. Reels 
 - 2026-12-17 省油灯 → content/feed/shengyou-deng.md
 - 2026-12-18 苏州冬酿酒 → content/feed/dongniangjiu.md
 - 2026-12-19 从夯到拉 → content/feed/cong-hang-dao-la.md
+- 2026-12-20 老君山泡面和挑山工 → content/feed/laojunshan-paomian.md
