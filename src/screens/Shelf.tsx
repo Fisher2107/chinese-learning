@@ -1,5 +1,5 @@
 import { useLiveQuery } from '../lib/live.ts'
-import { BookOpenTextIcon, CaretRightIcon, ClipboardTextIcon, PlusIcon, ScrollIcon } from '@phosphor-icons/react'
+import { BookOpenTextIcon, CaretRightIcon, ClipboardTextIcon, MapTrifoldIcon, PersonIcon, PlusIcon, ScrollIcon, UsersThreeIcon } from '@phosphor-icons/react'
 import { deviceDb, db } from '../lib/db.ts'
 import { loadHistory, loadIndex, useLoad } from '../lib/content.ts'
 import { useHistoryProgress } from '../lib/history.ts'
@@ -45,6 +45,24 @@ export function Shelf() {
   return (
     <div className="mx-auto max-w-xl px-4">
       <h1 className="safe-top pt-5 text-[28px] font-black">书架</h1>
+
+      <Section title="看图考考我">
+        <div className="grid grid-cols-3 gap-2.5">
+          {(
+            [
+              ['map/test', '地图', '省市河山', MapTrifoldIcon, '#F7A43A'],
+              ['quiz/body', '认身体', '从头到脚', PersonIcon, 'var(--color-zhu)'],
+              ['quiz/family', '叫亲戚', '亲戚怎么叫', UsersThreeIcon, 'var(--color-lv)'],
+            ] as const
+          ).map(([route, name, sub, Icon, color]) => (
+            <button key={route} onClick={() => go(route)} className="tile flex flex-col items-center gap-1 px-1 pt-3 pb-2.5">
+              <Icon size={34} weight="fill" style={{ color }} />
+              <span className="text-[17px] font-black">{name}</span>
+              <span className="text-[12px] font-bold text-mute">{sub}</span>
+            </button>
+          ))}
+        </div>
+      </Section>
 
       <Section title="专题卡片">
         <div className="tile divide-y divide-line">{collections.map(c => (
