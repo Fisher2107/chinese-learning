@@ -2162,16 +2162,15 @@
   "h": 480
  },
  "city/puyang": {
-  "spec": "Q404484?",
-  "qid": "Q404484",
-  "label": "濮阳市",
-  "desc": "中国河南省的地级市",
-  "file": "京开大道-胜利路转盘 - panoramio.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E5%BC%80%E5%A4%A7%E9%81%93-%E8%83%9C%E5%88%A9%E8%B7%AF%E8%BD%AC%E7%9B%98_-_panoramio.jpg",
-  "artist": "wsklutz",
-  "license": "CC BY-SA 3.0",
+  "spec": "File:Puyang Dragon Burial.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Puyang Dragon Burial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puyang_Dragon_Burial.jpg",
+  "artist": "Gary Todd",
+  "license": "CC0",
   "w": 640,
-  "h": 480
+  "h": 426
  },
  "city/qingdao": {
   "spec": "File:Zhanqiao pier with Little Qingdao Isle.jpg",
@@ -3104,16 +3103,15 @@
   "h": 436
  },
  "city/xinxiang": {
-  "spec": "Q404362?",
-  "qid": "Q404362",
-  "label": "新乡市",
-  "desc": "中国河南省的地级市",
-  "file": "Xinxiang01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Xinxiang01.jpg",
-  "artist": "靠斯",
+  "spec": "File:郭亮村两侧的绝壁 - panoramio.jpg",
+  "label": "",
+  "desc": "",
+  "file": "郭亮村两侧的绝壁 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%83%AD%E4%BA%AE%E6%9D%91%E4%B8%A4%E4%BE%A7%E7%9A%84%E7%BB%9D%E5%A3%81_-_panoramio.jpg",
+  "artist": "山海风",
   "license": "CC BY-SA 3.0",
   "w": 640,
-  "h": 426
+  "h": 960
  },
  "city/xinyang": {
   "spec": "File:Jigongshan (Rooster Mountain).jpg",
@@ -5986,6 +5984,28 @@
   "w": 640,
   "h": 426
  },
+ "wiki/chanyuan-zhimeng": {
+  "spec": "File:Kou Zhun.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Kou Zhun.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kou_Zhun.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 250,
+  "h": 416
+ },
+ "wiki/chanyuan-zhimeng/1": {
+  "spec": "File:宋丞相寇莱公准.jpg",
+  "label": "",
+  "desc": "",
+  "file": "宋丞相寇莱公准.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E4%B8%9E%E7%9B%B8%E5%AF%87%E8%8E%B1%E5%85%AC%E5%87%86.jpg",
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "w": 330,
+  "h": 451
+ },
  "wiki/chenduxiu": {
   "spec": "陈独秀",
   "qid": "Q369681",
@@ -6633,6 +6653,28 @@
   "license": "CC BY-SA 3.0",
   "w": 640,
   "h": 480
+ },
+ "wiki/daying-bowuguan": {
+  "spec": "File:British Museum Great Court, London, UK - Diliff.jpg",
+  "label": "",
+  "desc": "",
+  "file": "British Museum Great Court, London, UK - Diliff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court,_London,_UK_-_Diliff.jpg",
+  "artist": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 628
+ },
+ "wiki/daying-bowuguan/1": {
+  "spec": "File:Admonitions Scroll Scene 12.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Admonitions Scroll Scene 12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Admonitions_Scroll_Scene_12.jpg",
+  "artist": "Gu Kaizhi (c.345-c.406)",
+  "license": "Public domain",
+  "w": 640,
+  "h": 405
  },
  "wiki/dayu": {
   "spec": "File:20070818 Statue of Yu in Zhengzhou.jpg",
@@ -11896,6 +11938,18 @@
   "w": 640,
   "h": 480
  },
+ "wiki/liuxiu": {
+  "spec": "汉光武帝",
+  "qid": "Q7268",
+  "label": "汉光武帝",
+  "desc": "中国汉朝皇帝、东汉开国皇帝",
+  "file": "Han Guangwu Di (cropped1to1) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Han_Guangwu_Di_(cropped1to1)_(cropped).jpg",
+  "artist": "Yan Li-pen",
+  "license": "Public domain",
+  "w": 330,
+  "h": 451
+ },
  "wiki/liuyong": {
   "spec": "File:柳永造像.jpg",
   "label": "",
@@ -12252,6 +12306,28 @@
   "license": "CC BY 2.0",
   "w": 640,
   "h": 960
+ },
+ "wiki/luobinwang": {
+  "spec": "File:Luo Binwang.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Luo Binwang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luo_Binwang.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "w": 500,
+  "h": 995
+ },
+ "wiki/luobinwang/1": {
+  "spec": "File:Nantong - Langshan - Luo Binwang's tomb 1.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Nantong - Langshan - Luo Binwang's tomb 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nantong_-_Langshan_-_Luo_Binwang%27s_tomb_1.jpg",
+  "artist": "This illustration was made by Peter Potrowl . Please credit this with : © Peter ",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 480
  },
  "wiki/luosifen": {
   "spec": "File:Luosifen at Guangya, Liuzhou (20190420141814).jpg",
@@ -15475,6 +15551,29 @@
   "license": "Public domain",
   "w": 400,
   "h": 553
+ },
+ "wiki/taibei-gugong": {
+  "spec": "国立故宫博物院",
+  "qid": "Q540668",
+  "label": "国立故宫博物院",
+  "desc": "位於臺灣的藝術品與文物博物館，古代中國藝術史與漢學研究機構",
+  "file": "NationalPalace MuseumFrontView.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NationalPalace_MuseumFrontView.jpg",
+  "artist": "Peellden",
+  "license": "CC BY 3.0",
+  "w": 640,
+  "h": 425
+ },
+ "wiki/taibei-gugong/1": {
+  "spec": "File:Jadeite Cabbage.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Jadeite Cabbage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jadeite_Cabbage.jpg",
+  "artist": ".mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;b",
+  "license": "CC0",
+  "w": 640,
+  "h": 852
  },
  "wiki/taihangshan": {
   "spec": "太行山",
@@ -19181,6 +19280,28 @@
   "license": "CC BY-SA 4.0",
   "w": 640,
   "h": 360
+ },
+ "wiki/zhangzhongjing": {
+  "spec": "File:南阳医圣祠.JPG",
+  "label": "",
+  "desc": "",
+  "file": "南阳医圣祠.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%98%B3%E5%8C%BB%E5%9C%A3%E7%A5%A0.JPG",
+  "artist": "Baiqitun at Chinese Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "w": 640,
+  "h": 287
+ },
+ "wiki/zhangzhongjing/1": {
+  "spec": "File:Chinese woodcut, Famous medical figures; Zhang Zhongjing Wellcome L0039319.jpg",
+  "label": "",
+  "desc": "",
+  "file": "Chinese woodcut, Famous medical figures; Zhang Zhongjing Wellcome L0039319.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_woodcut,_Famous_medical_figures;_Zhang_Zhongjing_Wellcome_L0039319.jpg",
+  "artist": "Gan Bozong (Tang period, 618-907)",
+  "license": "CC BY 4.0",
+  "w": 640,
+  "h": 960
  },
  "wiki/zhangzuolin": {
   "spec": "File:Zhang Zuolin3.jpg",
